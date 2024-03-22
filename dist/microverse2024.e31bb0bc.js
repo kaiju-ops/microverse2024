@@ -12299,16 +12299,16 @@ var scene2 = _gsap.gsap.timeline({
     scrub: 3,
     markers: true,
     trigger: "#quick-strike",
-    start: "top top",
+    start: "top center",
     end: "45% 100%"
   }
 });
 scene2.from(".qs-01", {
-  scale: 0.9,
+  scale: 1.6,
   y: 100
 }, 0);
 scene2.from(".qs-02", {
-  yPercent: -20.6,
+  yPercent: -80.6,
   x: -10,
   rotate: 30,
   scale: 0.5,
@@ -12339,7 +12339,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "61016" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "61851" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

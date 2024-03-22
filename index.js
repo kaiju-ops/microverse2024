@@ -82,9 +82,9 @@ const scene1 = gsap.timeline({
 	scene1.to(".gold-01", { yPercent: -20.6, x:-10, rotate:30, ease: "power1.in" }, 0.01);
 	scene1.to(".chrome-01", { yPercent: 40.6, rotate:-15, ease: "power1.in" }, 0);
 	scene1.to(".rose-01", { yPercent: 80.8, rotate:30, ease: "power1.in" }, 0);
-    scene1.to(".lr-01", { scale:1.5, ease: "power1.in" }, 0);
-    scene1.to(".lr-02", { yPercent: 10.6  }, 0);
-    scene1.to(".lr-03", { y: -89.7}, 0);
+  scene1.to(".lr-01", { scale:1.5, ease: "power1.in" }, 0);
+  scene1.to(".lr-02", { yPercent: 10.6  }, 0);
+  scene1.to(".lr-03", { y: -89.7}, 0);
 
 
 const scene2 = gsap.timeline({
@@ -92,10 +92,10 @@ const scene2 = gsap.timeline({
     scrub:3,
     markers:true,
     trigger:"#quick-strike",
-    start:"top top",
+    start:"top center",
     end:"45% 100%",
   },
 });
 
-scene2.from(".qs-01", {scale:0.9, y:100,},0);
-scene2.from(".qs-02", {yPercent: -20.6, x:-10, rotate:30, scale:0.5, ease: "power1.in"},0);
+scene2.from(".qs-01", {scale:1.6, y:100,},0);
+scene2.from(".qs-02", {yPercent: -80.6, x:-10, rotate:30, scale:0.5, ease: "power1.in"},0);
