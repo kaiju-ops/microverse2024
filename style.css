@@ -16,7 +16,7 @@ body{
   width: 100dvw;
   height: 100dvh;
   overflow-x: hidden;
-  font-size:1.125rem;
+  font-size: 1.35rem;
   font-family: Poppins;
   background-color: black;
 }
@@ -57,11 +57,29 @@ video{
   background-size: cover;
 }
 
+h1{
+  color: white;
+  font-weight: 800;
+  font-size: 8rem;
+  text-transform: uppercase;
+}
+
+
 h3{
   color: white;
   font-weight: 800;
   font-size: 4rem;
+  text-transform: uppercase;
 }
+
+h4{
+  color: white;
+  font-weight: 200;
+  font-size: 1.725rem;
+  text-transform: uppercase;
+}
+
+
 
 html.lenis, html.lenis body {
   height: auto;
@@ -211,19 +229,31 @@ line-height: normal;
 }
 
 #micro-welcome{
-  height: 280vh;
+  height: 320vh;
   width: 100vw;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
   background-color: #121212;
-  background-image: url("assets/microversebg.png");
+  background-image: url("assets/microversebg.jpg");
   filter: contrast(100%);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
   overflow:hidden;
+}
+
+#micro-welcome:after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0, 1) 90%);
+  width: 100%;
+  height: 14em;
 }
 
 .micro-01{
@@ -301,14 +331,26 @@ height: 22.75rem;
 
 #live-resin{
 position:relative;
-width: 100%;
-height: 260dvh;
+width: 100dvw;
+height: 300dvh;
 display: flex;
 justify-content: flex-start;
 flex-direction: column;
 align-items: center;
 overflow: hidden;
 pointer-events: none;
+}
+
+#live-resin:after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0, 1) 90%);
+  width: 100%;
+  height: 14em;
 }
 
 .lr-01{
@@ -409,10 +451,78 @@ pointer-events: none;
   height: 16em;
 }
 
-
 #quick-strike{
 position:relative;
-width: 100%;
+width: 100dvw;
+height: 250dvh;
+display: flex;
+justify-content: flex-start;
+flex-direction: column;
+align-items: center;
+overflow: hidden;
+pointer-events: none;
+}
+
+.qs-01{
+  position: absolute;
+  top: 500px;
+  left: 0;
+  width: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.qs-02{
+  position: relative;
+  top: 500px;
+  left: 0;
+  height: 650px;
+  object-fit: cover;
+  z-index: 2;
+  pointer-events: none;
+}
+.qs-03{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+/*.qs-03{
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+*/
+.flex-ctn-2{
+  position: relative;
+  bottom: -200px;
+  height: 100%;
+  display: flex;
+  flex-direction:row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-content: center;
+  align-items: center;
+}
+
+.flex-wrapper-2{
+  display: flex;
+  flex-direction: column;
+  color: white;
+  width: 50%;
+}
+
+.flex-ctn-2 img{
+  height: 16em;
+}
+
+#dual{
+position:relative;
+width: 100dvw;
 height: 500dvh;
 display: flex;
 justify-content: flex-start;
@@ -422,7 +532,213 @@ overflow: hidden;
 pointer-events: none;
 }
 
-/*.qs-01{
+#dual:after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255, 1) 90%);
+  width: 100%;
+  height: 4em;
+}
+
+.dual-wrapper{
+  overflow: hidden;
+}
+.dual-02{
+  object-fit: cover;
+}
+
+.dual-01{
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100dvw;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+
+.video-container-3{
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-content: center;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100dvw;
+}
+
+.flex-ctn-3{
+  position: relative;
+  top: 200px;
+  height: 100%;
+  display: flex;
+  flex-direction:row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+.flex-wrapper-3{
+  display: flex;
+  flex-direction: column;
+  color: white;
+  width: 40%;
+}
+
+.flex-ctn-3 img{
+  height: 16em;
+}
+
+#vid4{
+  position: relative;
+  z-index: 1;
+  top: -100px;
+}
+#map{
+  height: 100dvh;
+  width: 100dvw;
+}
+
+#mainline{
+  position:relative;
+  width: 100vw;
+  height:100vh;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  background-position: center;
+  background-size: cover;
+  background-color: #121212;
+  background-image: url("assets/6544097.jpg");
+}
+
+#mainline:before{
+  content: "";
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to top, rgba(0,0,0,0), rgba(0,0,0,1) 90%);
+  width: 100%;
+  height: 20em;
+}
+
+#mainline:after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,1) 90%);
+  width: 100%;
+  height: 20em;
+}
+
+.hero-title{
+   position:absolute;
+   bottom: 100px;
+   z-index: 3;
+
+}
+
+#mainline-block{
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  text-align: center;
+  background-position: center;
+  background-size: cover;
+  background-image: url("assets/6544097.jpg");
+}
+
+#mainline-block:after {
+  content: "";
+  position: absolute;
+  z-index:1;
+  bottom: 0;
+  right: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to left, rgb(255,0,128), rgba(0,0,0,1) 40%);
+  width: 40%;
+  height: 100%;
+  filter: blur(517px);
+}
+
+#mainline-block:before {
+  content: "";
+  position: absolute;
+  z-index:1;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to right, rgb(128,0,255), rgba(0,0,0,1) 40%);
+  width: 40%;
+  height: 100%;
+  filter: blur(517px);
+}
+
+#mainline-block:backdrop{
+  content: "";
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,1) 90%);
+  width: 100%;
+  height: 20em;
+}
+
+
+#mainline-block p{
+  color: white;
+}
+
+.ml-wrapper{
+display: flex;
+position: absolute;
+z-index: 2;
+width: 90%;
+height: 100%;
+flex-direction: column;
+flex-wrap: nowrap;
+align-content: center;
+justify-content: center;
+align-items: center;
+}
+
+#mainline-spec{
+  height: 400vh;
+  width: 100vw;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ml-01{
   position: absolute;
   top: 0;
   left: 0;
@@ -431,11 +747,78 @@ pointer-events: none;
   pointer-events: none;
 }
 
-.qs-02{
-  position: relative;
-  top: 0;
-  width: 20%;
-  object-fit: cover;
+.ml-02{
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   pointer-events: none;
 }
-*/
+.ml-03{
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.ml-04{
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.ml-05{
+  position: absolute;
+  bottom: 300px;
+  left: 380px;
+  height: 600px;
+  pointer-events: none;
+}
+
+
+#mainline-grid{
+  height: 100%;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.ml-product{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem
+}
+
+.ml-product h3{
+  font-size: 3rem;
+
+}
+
+.ml-bar{
+  height: 440px;
+}
+
+.image-wrapper{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  flex-wrap: wrap;
+}
+
+.flex-grid-halfs {
+  display: flex;
+  justify-content: space-between;
+}
+
+.flex-grid-halfs .ml-product{
+  width: %;
+}
+
