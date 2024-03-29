@@ -1,0 +1,157 @@
+import { gsap } from "gsap";
+import LocomotiveScroll from 'locomotive-scroll';
+import Lenis from '@studio-freight/lenis'
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { ScrollToPlugin } from "gsap/ScrollToPlugin";
+import { EaselPlugin } from "gsap/EaselPlugin";
+// Import Highway
+import Highway from '@dogstudio/highway';
+
+
+gsap.registerPlugin(ScrollTrigger,ScrollToPlugin,EaselPlugin);
+
+
+const lenis = new Lenis({
+  lerp:0.07,
+  duration:1.2,
+
+});
+
+lenis.on('scroll', (e) => {
+  console.log(e)
+})
+
+lenis.on('scroll', ScrollTrigger.update)
+
+gsap.ticker.add((time)=>{
+  lenis.raf(time * 1000)
+})
+
+gsap.ticker.lagSmoothing(0)
+
+gsap.to(".pl-b1", {
+    duration: 1.5,
+    y: -10,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut"
+});
+
+// When the user scrolls the page, execute myFunction
+window.onscroll = function() {myFunction()};
+
+// Get the navbar
+var navbar = document.getElementById("navbar");
+
+// Get the offset position of the navbar
+var sticky = navbar.offsetTop;
+
+// Add the sticky class to the navbar when you reach its scroll position. Remove "sticky" when you leave the scroll position
+function myFunction() {
+  if (window.pageYOffset >= sticky) {
+    navbar.classList.add("sticky")
+  } else {
+    navbar.classList.remove("sticky");
+  }
+}
+
+
+
+var tl = gsap.timeline({ defaults: { duration: .725, ease: "power2.inOut" } });
+tl.fromTo(".mb-01", { scale:0.3, opacity:1, delay:1}, {scale:1.8, opacity:0, delay:1}, "<") //child tweens will inherit the duration and from the parent timeline!
+.from(".pl-b2", { opacity:0, scale:1.4},)
+.from(".pl-b1", { opacity:0, scale:3,},)
+.from(".pl-01", { rotate:25, opacity:0, yPercent:-10,scale:1.8 },)
+.to(".pl-01", {y:-10, repeat:-1, yoyo:true, ease:"since.inOut"}, 0)
+
+const scene7 = gsap.timeline({
+  scrollTrigger:{
+    scrub:2,
+    ease: "power1.in",
+    trigger:"#pink-intro",
+    start:"top top",
+    end:"bottom +=200",
+  },
+});
+
+scene7.to("#pink-intro",{opacity:0},);
+scene7.to(".pl-b2",{scale:3, opacity:0},"<");
+
+gsap.to(".pl-b3", {
+    duration: 1.5,
+    y: -10,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut"
+});
+
+
+const pink = gsap.timeline({
+  scrollTrigger:{
+    scrub:1,
+    pin:true,
+    pinSpacing:false,
+    trigger:"#pink-sec2",
+    start:"top top",
+    end:"center+=2000 51%",
+  },
+});
+
+pink.fromTo(".pl-02",{opacity:0}, {scale:1.4, opacity:1, x:-200, duration:1,ease: "power2.inOut"}, 0);
+pink.fromTo(".pl-b3",{opacity:0,}, {opacity:1,duration:2, ease: "power2.inOut"});
+pink.fromTo(".pink-wrapper-text",{opacity:0}, {opacity:1, x:100, ease: "power2.inOut", duration:1},);
+pink.fromTo(".pink-wrapper-text",{opacity:1}, {opacity:0},);
+pink.to(".pl-02",{scale:0.8, x:-900, y:-100, rotate:45, duration:1, ease: "power2.inOut"},);
+pink.fromTo(".pink-wrapper-text-2",{opacity:0}, {y:100, opacity:1,ease: "power2.inOut", duration:1},);
+pink.to(".pl-02",{rotate:60, opacity:0},"+=1");
+pink.fromTo("#pink-sec2",{opacity:1,}, {opacity:0,});
+pink.to(".pink-wrapper-text-2",{duration:1},);
+
+
+const pink2 = gsap.timeline({
+  scrollTrigger:{
+    scrub:3,
+    pin:true,
+    trigger:"#pink-sec3",
+    start:"top top",
+    end:"bottom +=400",
+  },
+});
+
+gsap.to(".pl-05", {
+    duration: 1.5,
+    y: -10,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut"
+});
+
+pink2.fromTo(".pl-05",{opacity:0}, {scale:1, opacity:1, x:-200, duration:1,ease: "power2.inOut"});
+pink2.fromTo("#text-sec3",{opacity:0}, {opacity:1, y:-20, duration:1,});
+pink2.to(".pl-05",{duration:1});
+pink2.to(".pl-05",{y:-20, opacity:0, duration:1});
+pink2.to("#text-sec3",{y:-20, opacity:0, duration:1});
+
+
+const pink3 = gsap.timeline({
+  scrollTrigger:{
+    scrub:1,
+    pin:true,
+    trigger:"#pink-sec4",
+    start:"top top",
+    end:"center+=1000 51%",
+  },
+});
+
+pink3.fromTo(".pl-06",{opacity:0}, {scale:1, opacity:1, y:20, duration:1,ease: "power2.inOut"});
+pink3.fromTo("#text-sec4",{opacity:0}, {opacity:1, y:-20, duration:1,});
+pink3.to(".pl-06",{duration:1});
+pink3.to(".pl-06",{y:-20, opacity:0, duration:1});
+pink3.to("#text-sec4",{y:-20, opacity:0, duration:1});
+pink3.fromTo(".pl-07",{opacity:0}, {scale:1, opacity:1, x:-300,duration:1,ease: "power2.inOut"});
+pink3.fromTo(".pl-08",{opacity:0}, {scale:1, opacity:1, x:300,duration:1,ease: "power2.inOut"});
+pink3.to(".pl-07",{y:-20, opacity:0, duration:1});
+pink3.to(".pl-08",{y:20, opacity:0, duration:1});
+pink3.fromTo("#cta",{opacity:0}, {scale:1, opacity:1, y:20, duration:1,ease: "power2.inOut"});
+
+

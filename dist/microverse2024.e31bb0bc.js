@@ -12484,6 +12484,26 @@ _gsap.gsap.ticker.add(function (time) {
   lenis.raf(time * 1000);
 });
 _gsap.gsap.ticker.lagSmoothing(0);
+
+// When the user scrolls the page, execute myFunction
+window.onscroll = function () {
+  myFunction();
+};
+
+// Get the navbar
+var navbar = document.getElementById("navbar");
+
+// Get the offset position of the navbar
+var sticky = navbar.offsetTop;
+
+// Add the sticky class to the navbar when you reach its scroll position. Remove "sticky" when you leave the scroll position
+function myFunction() {
+  if (window.pageYOffset >= sticky) {
+    navbar.classList.add("sticky");
+  } else {
+    navbar.classList.remove("sticky");
+  }
+}
 var tl1 = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 3,
@@ -12664,7 +12684,6 @@ scene5.from(".block", {
 var scene6 = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 2,
-    markers: true,
     trigger: "#mainline-spec",
     start: "top bottom",
     end: "35% top"
@@ -12727,7 +12746,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "51550" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62252" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

@@ -30,6 +30,25 @@ gsap.ticker.add((time)=>{
 gsap.ticker.lagSmoothing(0)
 
 
+
+// When the user scrolls the page, execute myFunction
+window.onscroll = function() {myFunction()};
+
+// Get the navbar
+var navbar = document.getElementById("navbar");
+
+// Get the offset position of the navbar
+var sticky = navbar.offsetTop;
+
+// Add the sticky class to the navbar when you reach its scroll position. Remove "sticky" when you leave the scroll position
+function myFunction() {
+  if (window.pageYOffset >= sticky) {
+    navbar.classList.add("sticky")
+  } else {
+    navbar.classList.remove("sticky");
+  }
+}
+
 const tl1 = gsap.timeline({
   scrollTrigger:{
     scrub:3,
@@ -145,7 +164,6 @@ scene5.from(".block",{opacity:0, y:100, stagger:0.2}, 0);
 const scene6 = gsap.timeline({
   scrollTrigger:{
     scrub:2,
-    markers:true,
     trigger:"#mainline-spec",
     start:"top bottom",
     end:"35% top",
@@ -179,6 +197,7 @@ gsap.to(".ml-bar", {
     yoyo: true,
     ease: "sine.inOut"
 });
+
 
 
 
