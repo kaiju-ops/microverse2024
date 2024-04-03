@@ -13147,7 +13147,7 @@ mm.add("(max-width: 599px)", function () {
   }, {
     scale: 1.4,
     opacity: 1,
-    x: -200,
+    x: -240,
     duration: 1,
     ease: "power2.inOut"
   }, 0);
@@ -13262,7 +13262,6 @@ mm.add("(max-width: 599px)", function () {
     duration: 1
   });
   pink3.to(".pl-06", {
-    y: -20,
     opacity: 0,
     duration: 1
   });
@@ -13332,7 +13331,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "51338" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "53397" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

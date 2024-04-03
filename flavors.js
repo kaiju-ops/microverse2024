@@ -317,7 +317,7 @@ mm.add("(max-width: 599px)", () => {
   },
 });
 
-pink.fromTo(".pl-02",{opacity:0}, {scale:1.4, opacity:1, x:-200, duration:1,ease: "power2.inOut"}, 0);
+pink.fromTo(".pl-02",{opacity:0}, {scale:1.4, opacity:1, x:-240, duration:1,ease: "power2.inOut"}, 0);
 pink.fromTo(".pl-b3",{opacity:0,}, {opacity:1,duration:2, ease: "power2.inOut"});
 pink.fromTo(".pink-wrapper-text",{opacity:0}, {opacity:1,ease: "power2.inOut", duration:1},);
 pink.fromTo(".pink-wrapper-text",{opacity:1}, {opacity:0},);
@@ -358,14 +358,12 @@ const pink3 = gsap.timeline({
 pink3.fromTo(".pl-06",{opacity:0}, {scale:1, opacity:1, y:20, duration:1,ease: "power2.inOut"});
 pink3.fromTo("#text-sec4",{opacity:0}, {opacity:1, y:-20, duration:1,});
 pink3.to(".pl-06",{duration:1});
-pink3.to(".pl-06",{y:-20, opacity:0, duration:1});
+pink3.to(".pl-06",{opacity:0, duration:1});
 pink3.to("#text-sec4",{y:-20, opacity:0, duration:1});
 pink3.fromTo(".pl-07",{opacity:0}, {scale:1, opacity:1, duration:1,ease: "power2.inOut"});
 pink3.to(".pl-07",{y:-20, opacity:0, duration:1});
 pink3.fromTo(".pl-08",{opacity:0}, {scale:1, opacity:1, duration:1,ease: "power2.inOut"});
-
 pink3.to(".pl-08",{y:20, opacity:0, duration:1});
 pink3.fromTo("#cta",{opacity:0}, {scale:1, opacity:1, y:20, duration:1,ease: "power2.inOut"});
-
 
 });
