@@ -200,6 +200,16 @@ gsap.to(".ml-bar", {
 
 
 
+const resin = gsap.timeline({
+  scrollTrigger:{
+    scrub:2,
+    trigger:"#liveresin-block",
+    start:"top center",
+    end:"bottom 100%",
+  },
+});
 
+resin.from("#liveresin-block",{opacity:0,}, 0);
+resin.from(".block-lr",{opacity:0, y:100, stagger:0.2}, 0);
 
 

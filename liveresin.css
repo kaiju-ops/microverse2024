@@ -146,7 +146,7 @@ h1{
 h3{
   color: white;
   font-weight: 800;
-  font-size: 4rem;
+  font-size: 3.325rem;
   text-transform: uppercase;
   line-height: 1.225em;
 }
@@ -321,7 +321,7 @@ overflow: hidden;
 }
 
 
-#mainline-block{
+#liveresin-block{
   height: 100vh;
   width: 100vw;
   position: relative;
@@ -337,7 +337,7 @@ overflow: hidden;
   background-image: url("assets/6544097.jpg");
 }
 
-#mainline-block:after {
+#liveresin-block:after {
   content: "";
   position: absolute;
   z-index:1;
@@ -350,7 +350,7 @@ overflow: hidden;
   filter: blur(517px);
 }
 
-#mainline-block:before {
+#liveresin-block:before {
   content: "";
   position: absolute;
   z-index:1;
@@ -363,7 +363,7 @@ overflow: hidden;
   filter: blur(517px);
 }
 
-#mainline-block:backdrop{
+#liveresin-block:backdrop{
   content: "";
   position: absolute;
   z-index: 2;
@@ -376,11 +376,11 @@ overflow: hidden;
 }
 
 
-#mainline-block p{
+#liveresin-block p{
   color: white;
 }
 
-.ml-wrapper{
+.lr-wrapper{
 display: flex;
 position: absolute;
 z-index: 2;
@@ -391,6 +391,7 @@ flex-wrap: nowrap;
 align-content: center;
 justify-content: center;
 align-items: center;
+gap: 1rem;
 }
 
 #mainline-spec{
