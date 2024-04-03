@@ -159,6 +159,14 @@ h4{
   line-height: 1.525em;
 }
 
+h5{
+  color: white;
+  font-weight: 800;
+  font-size: 1.725rem;
+  text-transform: uppercase;
+  line-height: 1.525em;
+}
+
 
 
 html.lenis, html.lenis body {
@@ -392,6 +400,37 @@ align-content: center;
 justify-content: center;
 align-items: center;
 gap: 1rem;
+}
+
+#panda-block{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: nowrap;
+  height: 400vh;
+  width: 100vw;
+  color: white;
+  padding: 1rem;
+  gap: 5rem;
+}
+.panda-wrapper{
+  display: flex;
+  width: 100vw;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.panda-flex{ 
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
 #mainline-spec{

@@ -212,4 +212,25 @@ const resin = gsap.timeline({
 resin.from("#liveresin-block",{opacity:0,}, 0);
 resin.from(".block-lr",{opacity:0, y:100, stagger:0.2}, 0);
 
+const resin2 = gsap.timeline({
+  scrollTrigger:{
+    scrub:2,
+    trigger:"#panda-block",
+    start:"top center",
+    end:"bottom 100%",
+  },
+});
+
+resin2.from("#panda-block",{opacity:0,}, 0);
+resin2.from(".panda-wrapper",{opacity:0, y:100, stagger:0.2}, 0);
+
+gsap.to(".lr-a", {
+    duration: 1.5,
+    y: -10,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut"
+});
+
+
 
