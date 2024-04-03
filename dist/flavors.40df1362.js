@@ -12566,82 +12566,6 @@ _gsap.gsap.to(".pl-b3", {
   yoyo: true,
   ease: "sine.inOut"
 });
-var pink = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 1,
-    pin: true,
-    pinSpacing: false,
-    trigger: "#pink-sec2",
-    start: "top top",
-    end: "center+=2000 51%"
-  }
-});
-pink.fromTo(".pl-02", {
-  opacity: 0
-}, {
-  scale: 1.4,
-  opacity: 1,
-  x: -200,
-  duration: 1,
-  ease: "power2.inOut"
-}, 0);
-pink.fromTo(".pl-b3", {
-  opacity: 0
-}, {
-  opacity: 1,
-  duration: 2,
-  ease: "power2.inOut"
-});
-pink.fromTo(".pink-wrapper-text", {
-  opacity: 0
-}, {
-  opacity: 1,
-  x: 100,
-  ease: "power2.inOut",
-  duration: 1
-});
-pink.fromTo(".pink-wrapper-text", {
-  opacity: 1
-}, {
-  opacity: 0
-});
-pink.to(".pl-02", {
-  scale: 0.8,
-  x: -900,
-  y: -100,
-  rotate: 45,
-  duration: 1,
-  ease: "power2.inOut"
-});
-pink.fromTo(".pink-wrapper-text-2", {
-  opacity: 0
-}, {
-  y: 100,
-  opacity: 1,
-  ease: "power2.inOut",
-  duration: 1
-});
-pink.to(".pl-02", {
-  rotate: 60,
-  opacity: 0
-}, "+=1");
-pink.fromTo("#pink-sec2", {
-  opacity: 1
-}, {
-  opacity: 0
-});
-pink.to(".pink-wrapper-text-2", {
-  duration: 1
-});
-var pink2 = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 3,
-    pin: true,
-    trigger: "#pink-sec3",
-    start: "top top",
-    end: "bottom +=400"
-  }
-});
 _gsap.gsap.to(".pl-05", {
   duration: 1.5,
   y: -10,
@@ -12649,109 +12573,739 @@ _gsap.gsap.to(".pl-05", {
   yoyo: true,
   ease: "sine.inOut"
 });
-pink2.fromTo(".pl-05", {
-  opacity: 0
-}, {
-  scale: 1,
-  opacity: 1,
-  x: -200,
-  duration: 1,
-  ease: "power2.inOut"
+var mm = _gsap.gsap.matchMedia();
+
+// ULTRAWIDE BREAKPOINT GSAP CODE ---------------------------
+
+mm.add("(min-width: 3440px)", function () {
+  // desktop setup code here...
+  var pink = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 1,
+      pin: true,
+      pinSpacing: false,
+      trigger: "#pink-sec2",
+      start: "top top",
+      end: "center+=2000 51%"
+    }
+  });
+  pink.fromTo(".pl-02", {
+    opacity: 0
+  }, {
+    scale: 1.4,
+    opacity: 1,
+    x: -200,
+    duration: 1,
+    ease: "power2.inOut"
+  }, 0);
+  pink.fromTo(".pl-b3", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    duration: 2,
+    ease: "power2.inOut"
+  });
+  pink.fromTo(".pink-wrapper-text", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    ease: "power2.inOut",
+    duration: 1
+  });
+  pink.fromTo(".pink-wrapper-text", {
+    opacity: 1
+  }, {
+    opacity: 0
+  });
+  pink.to(".pl-02", {
+    scale: 0.8,
+    x: -1500,
+    y: -100,
+    rotate: 45,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink.fromTo(".pink-wrapper-text-2", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    ease: "power2.inOut",
+    duration: 1
+  });
+  pink.to(".pl-02", {
+    rotate: 60,
+    opacity: 0
+  }, "+=1");
+  pink.fromTo("#pink-sec2", {
+    opacity: 1
+  }, {
+    opacity: 0
+  });
+  pink.to(".pink-wrapper-text-2", {
+    duration: 1
+  });
+  var pink2 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 3,
+      pin: true,
+      trigger: "#pink-sec3",
+      start: "top top",
+      end: "bottom +=400"
+    }
+  });
+  pink2.fromTo(".pl-05", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: -200,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink2.fromTo("#text-sec3", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    y: -20,
+    duration: 1
+  });
+  pink2.to(".pl-05", {
+    duration: 1
+  });
+  pink2.to(".pl-05", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink2.to("#text-sec3", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  var pink3 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 1,
+      pin: true,
+      trigger: "#pink-sec4",
+      start: "top top",
+      end: "center+=1000 51%"
+    }
+  });
+  pink3.fromTo(".pl-06", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    y: 20,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.fromTo("#text-sec4", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    y: -20,
+    duration: 1
+  });
+  pink3.to(".pl-06", {
+    duration: 1
+  });
+  pink3.to(".pl-06", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.to("#text-sec4", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.fromTo(".pl-07", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: -300,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.fromTo(".pl-08", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: 300,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.to(".pl-07", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.to(".pl-08", {
+    y: 20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.fromTo("#cta", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    y: 20,
+    duration: 1,
+    ease: "power2.inOut"
+  });
 });
-pink2.fromTo("#text-sec3", {
-  opacity: 0
-}, {
-  opacity: 1,
-  y: -20,
-  duration: 1
+
+// MEDIUM DESKTOP BREAKPOINT GSAP CODE ---------------------------
+
+mm.add("(min-width: 1920px) and (max-width:3399px)", function () {
+  // desktop setup code here...
+  var pink = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 1,
+      pin: true,
+      pinSpacing: false,
+      trigger: "#pink-sec2",
+      start: "top top",
+      end: "center+=2000 51%"
+    }
+  });
+  pink.fromTo(".pl-02", {
+    opacity: 0
+  }, {
+    scale: 1.4,
+    opacity: 1,
+    x: -200,
+    duration: 1,
+    ease: "power2.inOut"
+  }, 0);
+  pink.fromTo(".pl-b3", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    duration: 2,
+    ease: "power2.inOut"
+  });
+  pink.fromTo(".pink-wrapper-text", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    ease: "power2.inOut",
+    duration: 1
+  });
+  pink.fromTo(".pink-wrapper-text", {
+    opacity: 1
+  }, {
+    opacity: 0
+  });
+  pink.to(".pl-02", {
+    scale: 0.8,
+    x: -800,
+    y: -100,
+    rotate: 45,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink.fromTo(".pink-wrapper-text-2", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    ease: "power2.inOut",
+    duration: 1
+  });
+  pink.to(".pl-02", {
+    rotate: 60,
+    opacity: 0
+  }, "+=1");
+  pink.fromTo("#pink-sec2", {
+    opacity: 1
+  }, {
+    opacity: 0
+  });
+  pink.to(".pink-wrapper-text-2", {
+    duration: 1
+  });
+  var pink2 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 3,
+      pin: true,
+      trigger: "#pink-sec3",
+      start: "top top",
+      end: "bottom +=400"
+    }
+  });
+  pink2.fromTo(".pl-05", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: -200,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink2.fromTo("#text-sec3", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    y: -20,
+    duration: 1
+  });
+  pink2.to(".pl-05", {
+    duration: 1
+  });
+  pink2.to(".pl-05", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink2.to("#text-sec3", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  var pink3 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 1,
+      pin: true,
+      trigger: "#pink-sec4",
+      start: "top top",
+      end: "center+=1000 51%"
+    }
+  });
+  pink3.fromTo(".pl-06", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    y: 20,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.fromTo("#text-sec4", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    y: -20,
+    duration: 1
+  });
+  pink3.to(".pl-06", {
+    duration: 1
+  });
+  pink3.to(".pl-06", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.to("#text-sec4", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.fromTo(".pl-07", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: -300,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.fromTo(".pl-08", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: 300,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.to(".pl-07", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.to(".pl-08", {
+    y: 20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.fromTo("#cta", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    y: 20,
+    duration: 1,
+    ease: "power2.inOut"
+  });
 });
-pink2.to(".pl-05", {
-  duration: 1
+
+// 1920PX BREAKPOINT GSAP CODE ---------------------------
+
+mm.add("(min-width: 600px) and (max-width:1919px)", function () {
+  // desktop setup code here...
+  var pink = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 1,
+      pin: true,
+      pinSpacing: false,
+      trigger: "#pink-sec2",
+      start: "top top",
+      end: "center+=2000 51%"
+    }
+  });
+  pink.fromTo(".pl-02", {
+    opacity: 0
+  }, {
+    scale: 1.4,
+    opacity: 1,
+    x: -200,
+    duration: 1,
+    ease: "power2.inOut"
+  }, 0);
+  pink.fromTo(".pl-b3", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    duration: 2,
+    ease: "power2.inOut"
+  });
+  pink.fromTo(".pink-wrapper-text", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    ease: "power2.inOut",
+    duration: 1
+  });
+  pink.fromTo(".pink-wrapper-text", {
+    opacity: 1
+  }, {
+    opacity: 0
+  });
+  pink.to(".pl-02", {
+    scale: 0.8,
+    x: -900,
+    y: -100,
+    rotate: 45,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink.fromTo(".pink-wrapper-text-2", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    ease: "power2.inOut",
+    duration: 1
+  });
+  pink.to(".pl-02", {
+    rotate: 60,
+    opacity: 0
+  }, "+=1");
+  pink.fromTo("#pink-sec2", {
+    opacity: 1
+  }, {
+    opacity: 0
+  });
+  pink.to(".pink-wrapper-text-2", {
+    duration: 1
+  });
+  var pink2 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 3,
+      pin: true,
+      trigger: "#pink-sec3",
+      start: "top top",
+      end: "bottom +=400"
+    }
+  });
+  pink2.fromTo(".pl-05", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: -200,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink2.fromTo("#text-sec3", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    y: -20,
+    duration: 1
+  });
+  pink2.to(".pl-05", {
+    duration: 1
+  });
+  pink2.to(".pl-05", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink2.to("#text-sec3", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  var pink3 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 1,
+      pin: true,
+      trigger: "#pink-sec4",
+      start: "top top",
+      end: "center+=1000 51%"
+    }
+  });
+  pink3.fromTo(".pl-06", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    y: 20,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.fromTo("#text-sec4", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    y: -20,
+    duration: 1
+  });
+  pink3.to(".pl-06", {
+    duration: 1
+  });
+  pink3.to(".pl-06", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.to("#text-sec4", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.fromTo(".pl-07", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: -300,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.fromTo(".pl-08", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: 300,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.to(".pl-07", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.to(".pl-08", {
+    y: 20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.fromTo("#cta", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    y: 20,
+    duration: 1,
+    ease: "power2.inOut"
+  });
 });
-pink2.to(".pl-05", {
-  y: -20,
-  opacity: 0,
-  duration: 1
-});
-pink2.to("#text-sec3", {
-  y: -20,
-  opacity: 0,
-  duration: 1
-});
-var pink3 = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 1,
-    pin: true,
-    trigger: "#pink-sec4",
-    start: "top top",
-    end: "center+=1000 51%"
-  }
-});
-pink3.fromTo(".pl-06", {
-  opacity: 0
-}, {
-  scale: 1,
-  opacity: 1,
-  y: 20,
-  duration: 1,
-  ease: "power2.inOut"
-});
-pink3.fromTo("#text-sec4", {
-  opacity: 0
-}, {
-  opacity: 1,
-  y: -20,
-  duration: 1
-});
-pink3.to(".pl-06", {
-  duration: 1
-});
-pink3.to(".pl-06", {
-  y: -20,
-  opacity: 0,
-  duration: 1
-});
-pink3.to("#text-sec4", {
-  y: -20,
-  opacity: 0,
-  duration: 1
-});
-pink3.fromTo(".pl-07", {
-  opacity: 0
-}, {
-  scale: 1,
-  opacity: 1,
-  x: -300,
-  duration: 1,
-  ease: "power2.inOut"
-});
-pink3.fromTo(".pl-08", {
-  opacity: 0
-}, {
-  scale: 1,
-  opacity: 1,
-  x: 300,
-  duration: 1,
-  ease: "power2.inOut"
-});
-pink3.to(".pl-07", {
-  y: -20,
-  opacity: 0,
-  duration: 1
-});
-pink3.to(".pl-08", {
-  y: 20,
-  opacity: 0,
-  duration: 1
-});
-pink3.fromTo("#cta", {
-  opacity: 0
-}, {
-  scale: 1,
-  opacity: 1,
-  y: 20,
-  duration: 1,
-  ease: "power2.inOut"
+
+// MOBILE GSAP CODE ---------------------------
+
+mm.add("(max-width: 599px)", function () {
+  // mobile setup code here...
+
+  var pink = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 1,
+      pin: true,
+      pinSpacing: false,
+      trigger: "#pink-sec2",
+      start: "top top",
+      end: "center+=2000 51%"
+    }
+  });
+  pink.fromTo(".pl-02", {
+    opacity: 0
+  }, {
+    scale: 1.4,
+    opacity: 1,
+    x: -200,
+    duration: 1,
+    ease: "power2.inOut"
+  }, 0);
+  pink.fromTo(".pl-b3", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    duration: 2,
+    ease: "power2.inOut"
+  });
+  pink.fromTo(".pink-wrapper-text", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    ease: "power2.inOut",
+    duration: 1
+  });
+  pink.fromTo(".pink-wrapper-text", {
+    opacity: 1
+  }, {
+    opacity: 0
+  });
+  pink.to(".pl-02", {
+    y: 100,
+    rotate: 45,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink.fromTo(".pink-wrapper-text-2", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    ease: "power2.inOut",
+    duration: 1
+  });
+  pink.to(".pl-02", {
+    rotate: 60,
+    opacity: 0
+  }, "+=1");
+  pink.fromTo("#pink-sec2", {
+    opacity: 1
+  }, {
+    opacity: 0
+  });
+  pink.to(".pink-wrapper-text-2", {
+    duration: 1
+  });
+  var pink2 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 3,
+      pin: true,
+      trigger: "#pink-sec3",
+      start: "top top",
+      end: "bottom +=400"
+    }
+  });
+  pink2.fromTo(".pl-05", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    x: -200,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink2.fromTo("#text-sec3", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    y: -20,
+    duration: 1
+  });
+  pink2.to(".pl-05", {
+    duration: 1
+  });
+  pink2.to(".pl-05", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink2.to("#text-sec3", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  var pink3 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 1,
+      pin: true,
+      trigger: "#pink-sec4",
+      start: "top top",
+      end: "center+=1000 51%"
+    }
+  });
+  pink3.fromTo(".pl-06", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    y: 20,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.fromTo("#text-sec4", {
+    opacity: 0
+  }, {
+    opacity: 1,
+    y: -20,
+    duration: 1
+  });
+  pink3.to(".pl-06", {
+    duration: 1
+  });
+  pink3.to(".pl-06", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.to("#text-sec4", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.fromTo(".pl-07", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.to(".pl-07", {
+    y: -20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.fromTo(".pl-08", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    duration: 1,
+    ease: "power2.inOut"
+  });
+  pink3.to(".pl-08", {
+    y: 20,
+    opacity: 0,
+    duration: 1
+  });
+  pink3.fromTo("#cta", {
+    opacity: 0
+  }, {
+    scale: 1,
+    opacity: 1,
+    y: 20,
+    duration: 1,
+    ease: "power2.inOut"
+  });
 });
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
@@ -12778,7 +13332,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62252" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "51338" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
