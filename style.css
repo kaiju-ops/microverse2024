@@ -25,30 +25,7 @@ body{
   --fs-xxl: clamp(2.44rem, 2.38vi + 1.85rem, 3.75rem);
   --fs-xxxl: clamp(3.05rem, 3.54vi + 2.17rem, 5rem);
 }
-/* ===== Scrollbar CSS ===== */
-  /* Firefox */
-  * {
-    scrollbar-width: auto;
-    scrollbar-color: #8f54a0 #ffffff;
-  }
 
-  /* Chrome, Edge, and Safari */
-  *::-webkit-scrollbar {
-    width: 16px;
-    opacity: 0.1;
-  }
-
-  *::-webkit-scrollbar-track {
-    background: #333;
-    opacity: 0.1;
-  }
-
-  *::-webkit-scrollbar-thumb {
-    background-color: #8f54a0;
-    border-radius: 10px;
-    border: 3px solid #ffffff;
-    opacity: 0.1;
-  }
 .nav-links {
     display: flex;
     list-style: none;
