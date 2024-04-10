@@ -38,6 +38,14 @@ gsap.to(".lr-a", {
     ease: "sine.inOut"
 });
 
+gsap.to(".lr-b", {
+    duration: 1.5,
+    y: -10,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut"
+});
+
 
 const resin = gsap.timeline({
   scrollTrigger:{
@@ -51,18 +59,16 @@ const resin = gsap.timeline({
 resin.from("#liveresin-block",{opacity:0,}, 0);
 resin.from(".block-lr",{opacity:0, y:100, stagger:0.2}, 0);
 
-// const resin2 = gsap.timeline({
-//   scrollTrigger:{
-//     scrub:3.6,
-//     markers:true,
-//     trigger:".live-flavors",
-//     start:"top bottom",
-//     end:"bottom 100%",
-//   },
-// });
+const resin2 = gsap.timeline({
+  scrollTrigger:{
+    scrub:3.6,
+    markers:true,
+    trigger:"#live-flavors",
+    start:"top bottom",
+    end:"bottom 100%",
+  },
+});
 
-// resin2.from("#panda-block",{opacity:0,}, 0);
-// resin2.from("#fullspec-block",{opacity:0,y:10,}, 0);
-// resin2.from("#freddy-block",{opacity:0,y:10,}, 0);
-// resin2.fromTo(".orbs",{opacity:0, x:50}, {opacity:1, x:60, stagger:0., ease: "power2.inOut"}, 0);
+resin2.from("#panda-block",{opacity:0,}, 0);
+resin2.fromTo(".orbs",{opacity:0, x:150}, {opacity:1, x:60, stagger:0.2, ease: "power2.inOut"}, 0);
 

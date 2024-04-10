@@ -12491,6 +12491,13 @@ _gsap.gsap.to(".lr-a", {
   yoyo: true,
   ease: "sine.inOut"
 });
+_gsap.gsap.to(".lr-b", {
+  duration: 1.5,
+  y: -10,
+  repeat: -1,
+  yoyo: true,
+  ease: "sine.inOut"
+});
 var resin = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 2,
@@ -12507,21 +12514,27 @@ resin.from(".block-lr", {
   y: 100,
   stagger: 0.2
 }, 0);
-
-// const resin2 = gsap.timeline({
-//   scrollTrigger:{
-//     scrub:3.6,
-//     markers:true,
-//     trigger:".live-flavors",
-//     start:"top bottom",
-//     end:"bottom 100%",
-//   },
-// });
-
-// resin2.from("#panda-block",{opacity:0,}, 0);
-// resin2.from("#fullspec-block",{opacity:0,y:10,}, 0);
-// resin2.from("#freddy-block",{opacity:0,y:10,}, 0);
-// resin2.fromTo(".orbs",{opacity:0, x:50}, {opacity:1, x:60, stagger:0., ease: "power2.inOut"}, 0);
+var resin2 = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 3.6,
+    markers: true,
+    trigger: "#live-flavors",
+    start: "top bottom",
+    end: "bottom 100%"
+  }
+});
+resin2.from("#panda-block", {
+  opacity: 0
+}, 0);
+resin2.fromTo(".orbs", {
+  opacity: 0,
+  x: 150
+}, {
+  opacity: 1,
+  x: 60,
+  stagger: 0.2,
+  ease: "power2.inOut"
+}, 0);
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12547,7 +12560,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62525" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "51280" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

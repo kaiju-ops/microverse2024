@@ -50,6 +50,18 @@ const phat = gsap.timeline({
 
 phat.fromTo(".bg-img",{opacity:0,scale:1.2}, {opacity:1, scale:1, ease: "none", duration:2}, 0);
 
+const resin = gsap.timeline({
+  scrollTrigger:{
+    scrub:2,
+    trigger:"#liveresin-block",
+    start:"top center",
+    end:"bottom 100%",
+  },
+});
+
+resin.from("#liveresin-block",{opacity:0,}, 0);
+resin.from(".block-lr",{opacity:0, y:100, stagger:0.2}, 0);
+
 
 const phat2 = gsap.timeline({
   scrollTrigger:{

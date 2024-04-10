@@ -12507,6 +12507,22 @@ phat.fromTo(".bg-img", {
   ease: "none",
   duration: 2
 }, 0);
+var resin = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 2,
+    trigger: "#liveresin-block",
+    start: "top center",
+    end: "bottom 100%"
+  }
+});
+resin.from("#liveresin-block", {
+  opacity: 0
+}, 0);
+resin.from(".block-lr", {
+  opacity: 0,
+  y: 100,
+  stagger: 0.2
+}, 0);
 var phat2 = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 2,
@@ -12550,7 +12566,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62525" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "55090" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
