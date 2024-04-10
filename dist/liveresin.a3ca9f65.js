@@ -12507,81 +12507,21 @@ resin.from(".block-lr", {
   y: 100,
   stagger: 0.2
 }, 0);
-var resin2 = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 3.6,
-    markers: true,
-    trigger: ".live-flavors",
-    start: "top bottom",
-    end: "bottom 100%"
-  }
-});
-resin2.from("#panda-block", {
-  opacity: 0
-}, 0);
-resin2.from(".panda-wrapper", {
-  opacity: 0,
-  y: 300,
-  stagger: 0.2
-}, 0);
-resin2.from("#fullspec-block", {
-  opacity: 0,
-  y: 100
-}, 0);
-resin2.from("#freddy-block", {
-  opacity: 0,
-  y: 100
-}, 0);
-resin2.fromTo(".orbs", {
-  opacity: 0,
-  x: 50
-}, {
-  opacity: 1,
-  x: 60,
-  stagger: 0.,
-  ease: "power2.inOut"
-}, 0);
-_gsap.gsap.from(".hero-title", {
-  duration: 1,
-  opacity: 0,
-  y: 100,
-  ease: "sine.inOut"
-});
-var phat = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 2,
-    trigger: "#lr-section-01",
-    start: "top center",
-    end: "bottom 100%"
-  }
-});
-phat.fromTo(".bg-img", {
-  opacity: 0,
-  scale: 1.2
-}, {
-  opacity: 1,
-  scale: 1,
-  ease: "none",
-  duration: 2
-}, 0);
-var phat2 = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 2,
-    trigger: "#lr-section-02",
-    start: "top center",
-    end: "bottom 100%"
-  }
-});
-phat2.fromTo(".lr-wrapper-2", {
-  opacity: 0,
-  y: 100
-}, {
-  opacity: 1,
-  scale: 1,
-  y: 0,
-  ease: "none",
-  duration: 2
-}, 0);
+
+// const resin2 = gsap.timeline({
+//   scrollTrigger:{
+//     scrub:3.6,
+//     markers:true,
+//     trigger:".live-flavors",
+//     start:"top bottom",
+//     end:"bottom 100%",
+//   },
+// });
+
+// resin2.from("#panda-block",{opacity:0,}, 0);
+// resin2.from("#fullspec-block",{opacity:0,y:10,}, 0);
+// resin2.from("#freddy-block",{opacity:0,y:10,}, 0);
+// resin2.fromTo(".orbs",{opacity:0, x:50}, {opacity:1, x:60, stagger:0., ease: "power2.inOut"}, 0);
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12607,7 +12547,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "61467" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62525" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
