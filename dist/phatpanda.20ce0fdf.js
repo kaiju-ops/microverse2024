@@ -12484,10 +12484,11 @@ _gsap.gsap.ticker.add(function (time) {
   lenis.raf(time * 1000);
 });
 _gsap.gsap.ticker.lagSmoothing(0);
-_gsap.gsap.from(".hero-title", {
-  duration: 1,
+_gsap.gsap.from(".phat1", {
+  duration: 1.8,
   opacity: 0,
-  y: 100,
+  stagger: 0.2,
+  y: 30,
   ease: "sine.inOut"
 });
 var phat = _gsap.gsap.timeline({
@@ -12510,12 +12511,12 @@ phat.fromTo(".bg-img", {
 var resin = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 2,
-    trigger: "#liveresin-block",
+    trigger: "#phat-block",
     start: "top center",
     end: "bottom 100%"
   }
 });
-resin.from("#liveresin-block", {
+resin.from("#phat-block", {
   opacity: 0
 }, 0);
 resin.from(".block-lr", {
@@ -12541,6 +12542,95 @@ phat2.fromTo(".lr-wrapper-2", {
   ease: "none",
   duration: 2
 }, 0);
+var resin2 = _gsap.gsap.timeline({
+  scrollTrigger: {
+    pin: true,
+    scrub: 1.6,
+    trigger: "#lr-section-03",
+    start: "top top",
+    end: "bottom top"
+  }
+});
+
+// resin2.from("#lr-section-03",{opacity:0,}, 0);
+resin2.fromTo(".lr-p-3", {
+  opacity: 0,
+  y: 100
+}, {
+  opacity: 1,
+  scale: 1,
+  y: 0,
+  ease: "none",
+  duration: 1
+});
+resin2.to(".lr-p-3", {
+  duration: 1
+}, 0);
+resin2.to(".lr-p-3", {
+  opacity: 0,
+  duration: 1
+});
+resin2.to(".bg-img-2", {
+  opacity: 0
+});
+resin2.from(".bg-img-3", {
+  scale: 1.2,
+  opacity: 0
+});
+resin2.from(".lr-img-1", {
+  opacity: 0,
+  y: 100,
+  duration: 1,
+  ease: "none"
+});
+resin2.from(".lr-img-2", {
+  opacity: 0,
+  y: 100,
+  ease: "none"
+});
+resin2.to(".lr-img-1", {
+  opacity: 0,
+  y: -100,
+  duration: 1,
+  ease: "none"
+});
+resin2.from(".bg-img-4", {
+  scale: 1.2,
+  opacity: 0
+});
+resin2.to(".lr-img-1", {
+  opacity: 0,
+  y: -100,
+  duration: 1,
+  ease: "none"
+});
+resin2.from(".lr-img-3", {
+  opacity: 0,
+  y: 100,
+  duration: 1,
+  ease: "none"
+});
+resin2.from(".bg-img-5", {
+  scale: 1.2,
+  opacity: 0
+});
+resin2.to(".lr-img-3", {
+  opacity: 0,
+  y: -100,
+  duration: 1,
+  ease: "none"
+});
+resin2.from(".lr-img-4", {
+  opacity: 0,
+  y: 100,
+  duration: 1,
+  ease: "none"
+});
+resin2.to("#lr-section-03", {
+  opacity: 0,
+  duration: 1,
+  ease: "none"
+});
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12566,7 +12656,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "55090" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "58144" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
