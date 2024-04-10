@@ -5,9 +5,6 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<title>Microbar: Welcome To The Microverse</title>
-		<style>
-			body { margin: 0; }
-		</style>
 		<link rel="stylesheet" href="liveresin.css">
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,20 +12,6 @@
 
 	</head>
 	<body>
-
-		<nav id = "navbar" class="navbar">
-			<!-- <h2 class="nav-brand">My Website</h2> -->
-			<ul class="nav-links">
-				<li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-				<li class="nav-item"><a href="mainline.html" class="nav-link">Mainline</a></li>
-				<li class="nav-item"><a href="liveresin.html" class="nav-link">Live Resin</a></li>
-				<li class="nav-item"><a href="pinklemonade.html" class="nav-link">Pink Lemonade</a></li>
-				<li class="nav-item"><a href="blueberrykush.html" class="nav-link">Blueberry Kush</a></li>
-				<li class="nav-item">
-				<a href="https://www.instagram.com/thecapsulecollection/?hl=en" target ="_blank" class="nav-link fa fa-instagram"></a>
-				</li>
-			</ul>
-		</nav>
 
 		<section id="live-resin">
 			<div class = "hero-title"><h1>LIVE RESIN</h1></div>
@@ -46,48 +29,56 @@
 		</div>
 	</section>
 
-	<section id ="panda-block">
+
+	<section class = "live-flavors">
+		<div class = "div-wrapper">
+		<img class= "orbs live-orb-gold" src = "assets/lr-orb.png">
+		<img class= "orbs live-orb-chrome" src = "assets/lr-orb2.png">
+		<img class= "live-orb-rose" src = "assets/lr-orb3.png">
+	</div>
+	<div id ="panda-block">
 		<div class = "panda-wrapper">
-			<img src = "assets/lr-panda.png" >
 			<div class = "panda-flex">
 				<h4>PHASE 1</h4>
+				<img src = "assets/lr-panda.png" >
+				<img class = "lr-b" src = "assets/lr-panda-01.png" >
 				<h3>MICROBAR x PHAT PANDA</h3>
-				<img class = "lr-a" src = "assets/lr-panda-01.png" >
 				<p>After years of development, it has become one of the outstanding brands in the international vaping category and enjoys a worldwide reputation.</p>
+				<button class = "button-39"><a href="phatpanda.html">LEARN MORE</a></button>
 			</div>
+			<img class = "lr-a" src = "assets/lr-panda-01.png" >
 		</div>
-			<div class = "panda-wrapper">
-			<img src = "assets/lr-fullspec.png" >
+	</div>
+	<div id ="fullspec-block">
+		<div class = "panda-wrapper">
 			<div class = "panda-flex">
 				<h4>PHASE 2</h4>
+				<img src = "assets/lr-fullspec.png" >
+				<img class = "lr-b" src = "assets/lr-fullspec-01.png" >
 				<h3>MICROBAR x FULL SPEC</h3>
-				<img class = "lr-a" src = "assets/lr-fullspec-01.png" >
 				<p>After years of development, it has become one of the outstanding brands in the international vaping category and enjoys a worldwide reputation.</p>
+				<button class = "button-39"><a href="phatpanda.html">LEARN MORE</a></button>
 			</div>
+			<img class = "lr-a" src = "assets/lr-fullspec-01.png" >
 		</div>
+	</div>
+	<div id ="freddy-block">
 		<div class = "panda-wrapper">
-			<img src = "assets/lr-freddy.png" >
 			<div class = "panda-flex">
 				<h4>PHASE 3</h4>
+				<img src = "assets/lr-freddy.png" >
+				<img class = "lr-b" src = "assets/lr-freddy-01.png" >
 				<h3>MICROBAR x FREDDY FUEGO</h3>
-				<img class = "lr-a" src = "assets/lr-freddy-01.png" >
 				<p>After years of development, it has become one of the outstanding brands in the international vaping category and enjoys a worldwide reputation.</p>
+				<button class = "button-39"><a href="phatpanda.html">LEARN MORE</a></button>
 			</div>
+			<img class = "lr-a" src = "assets/lr-freddy-01.png" >
 		</div>
-	</section>
-	<!-- <section id = "mainline-spec">
-		<img class = "ml-01" src="assets/ml-01.png">
-		<div class = "spec-wrapper">
-			<img class = "ml-02" src="assets/ml-02.png">
-			<img class = "ml-03" src="assets/ml-03.png">
-		</div>
-		<img class = "ml-04" src="assets/ml-04.png">
-		<div class = "img-wrapper-2">
-			<img class = "ml-05" src="assets/ml-05.png">
-		</div>
-			</section>
+	</div>
+</section>
 
-			<section id="mainline-grid">
+
+<!-- 			<section id="mainline-grid">
 
 				<div class = "flex-grid-halfs">
 					<div class = "ml-product">
@@ -110,7 +101,7 @@
 			</div>
 		</section> -->
 
-			<script type="module" src="/index.js"></script>
+			<script type="module" src="/liveresin.js"></script>
 		<!-- <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.71/build/spline-viewer.js"></script> -->
 		<script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.75/build/spline-viewer.js"></script>
 	</body>

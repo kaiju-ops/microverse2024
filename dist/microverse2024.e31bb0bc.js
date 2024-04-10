@@ -12635,21 +12635,21 @@ var scene3 = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 3,
     trigger: "#dual",
-    start: "top center",
+    start: "top bottom",
     end: "bottom +=1000"
   }
 });
+scene3.from(".fade", {
+  opacity: 0,
+  stagger: 0.1,
+  ease: "power1.in"
+}, "<");
 scene3.to(".dual-02", {
   scale: 1.3,
   ease: "power1.in"
 }, 0);
 scene3.to(".dual-01", {
   scale: 0.9
-}, 0);
-scene3.from(".fade", {
-  opacity: 0,
-  stagger: 0.1,
-  ease: "power1.in"
 }, 0);
 var scene4 = _gsap.gsap.timeline({
   scrollTrigger: {
@@ -12721,45 +12721,6 @@ _gsap.gsap.to(".ml-bar", {
   yoyo: true,
   ease: "sine.inOut"
 });
-var resin = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 2,
-    trigger: "#liveresin-block",
-    start: "top center",
-    end: "bottom 100%"
-  }
-});
-resin.from("#liveresin-block", {
-  opacity: 0
-}, 0);
-resin.from(".block-lr", {
-  opacity: 0,
-  y: 100,
-  stagger: 0.2
-}, 0);
-var resin2 = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 2,
-    trigger: "#panda-block",
-    start: "top center",
-    end: "bottom 100%"
-  }
-});
-resin2.from("#panda-block", {
-  opacity: 0
-}, 0);
-resin2.from(".panda-wrapper", {
-  opacity: 0,
-  y: 100,
-  stagger: 0.2
-}, 0);
-_gsap.gsap.to(".lr-a", {
-  duration: 1.5,
-  y: -10,
-  repeat: -1,
-  yoyo: true,
-  ease: "sine.inOut"
-});
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12785,7 +12746,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "54980" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62983" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
