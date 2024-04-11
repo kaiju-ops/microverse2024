@@ -39,17 +39,16 @@ gsap.from(".phat1", {
     ease: "sine.inOut"
 });
 
-
-const phat = gsap.timeline({
+const hero = gsap.timeline({
   scrollTrigger:{
-    scrub:2,
-    trigger:"#lr-section-01",
-    start:"top center",
-    end:"bottom 100%",
+    scrub:1,
+    trigger:"#phat-panda-hero",
+    start:"top top",
+    end:"bottom +=100",
   },
 });
 
-phat.fromTo(".bg-img",{opacity:0,scale:1.2}, {opacity:1, scale:1, ease: "none", duration:2}, 0);
+hero.to(".hero-title",{opacity:0,scale:1.8});
 
 
 const resin = gsap.timeline({
@@ -65,17 +64,6 @@ resin.from("#phat-block",{opacity:0,}, 0);
 resin.from(".block-lr",{opacity:0, y:100, stagger:0.2}, 0);
 
 
-const phat2 = gsap.timeline({
-  scrollTrigger:{
-    scrub:2,
-    trigger:"#lr-section-02",
-    start:"top center",
-    end:"bottom 100%",
-  },
-});
-
-phat2.fromTo(".lr-wrapper-2",{opacity:0,y:100}, {opacity:1, scale:1,y:0, ease: "none", duration:2}, 0);
-
 const resin2 = gsap.timeline({
   scrollTrigger:{
     pin:true,
@@ -86,7 +74,7 @@ const resin2 = gsap.timeline({
   },
 });
 
-// resin2.from("#lr-section-03",{opacity:0,}, 0);
+resin2.from("#lr-section-03",{opacity:0,}, 0);
 resin2.fromTo(".lr-p-3",{opacity:0,y:100}, {opacity:1, scale:1,y:0, ease: "none", duration:1});
 resin2.to(".lr-p-3",{duration:1}, 0);
 resin2.to(".lr-p-3",{opacity:0, duration:1, });

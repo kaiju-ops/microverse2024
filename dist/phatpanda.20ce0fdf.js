@@ -12491,23 +12491,18 @@ _gsap.gsap.from(".phat1", {
   y: 30,
   ease: "sine.inOut"
 });
-var phat = _gsap.gsap.timeline({
+var hero = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 2,
-    trigger: "#lr-section-01",
-    start: "top center",
-    end: "bottom 100%"
+    scrub: 1,
+    trigger: "#phat-panda-hero",
+    start: "top top",
+    end: "bottom +=100"
   }
 });
-phat.fromTo(".bg-img", {
+hero.to(".hero-title", {
   opacity: 0,
-  scale: 1.2
-}, {
-  opacity: 1,
-  scale: 1,
-  ease: "none",
-  duration: 2
-}, 0);
+  scale: 1.8
+});
 var resin = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 2,
@@ -12524,24 +12519,6 @@ resin.from(".block-lr", {
   y: 100,
   stagger: 0.2
 }, 0);
-var phat2 = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 2,
-    trigger: "#lr-section-02",
-    start: "top center",
-    end: "bottom 100%"
-  }
-});
-phat2.fromTo(".lr-wrapper-2", {
-  opacity: 0,
-  y: 100
-}, {
-  opacity: 1,
-  scale: 1,
-  y: 0,
-  ease: "none",
-  duration: 2
-}, 0);
 var resin2 = _gsap.gsap.timeline({
   scrollTrigger: {
     pin: true,
@@ -12551,8 +12528,9 @@ var resin2 = _gsap.gsap.timeline({
     end: "bottom top"
   }
 });
-
-// resin2.from("#lr-section-03",{opacity:0,}, 0);
+resin2.from("#lr-section-03", {
+  opacity: 0
+}, 0);
 resin2.fromTo(".lr-p-3", {
   opacity: 0,
   y: 100
@@ -12650,7 +12628,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60595" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "51830" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
