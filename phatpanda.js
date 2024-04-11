@@ -96,10 +96,9 @@ resin2.from(".lr-img-1",{opacity:0, y:100, duration:1, ease:"none"});
 resin2.from(".lr-img-2",{opacity:0, y:100, ease:"none"});
 resin2.to(".lr-img-1",{opacity:0, y:-100, duration:1, ease:"none",});
 resin2.from(".bg-img-4",{scale:1.2, opacity:0,});
-resin2.to(".lr-img-1",{opacity:0, y:-100, duration:1, ease:"none",});
 resin2.from(".lr-img-3",{opacity:0, y:100, duration:1, ease:"none"});
-resin2.from(".bg-img-5",{scale:1.2, opacity:0,});
 resin2.to(".lr-img-3",{opacity:0, y:-100, duration:1, ease:"none",})
+resin2.from(".bg-img-5",{scale:1.2, opacity:0,});
 resin2.from(".lr-img-4",{opacity:0, y:100, duration:1, ease:"none"});
 resin2.to("#lr-section-03",{opacity:0, duration:1, ease:"none"});
 

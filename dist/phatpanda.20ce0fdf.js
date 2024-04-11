@@ -12598,27 +12598,21 @@ resin2.from(".bg-img-4", {
   scale: 1.2,
   opacity: 0
 });
-resin2.to(".lr-img-1", {
-  opacity: 0,
-  y: -100,
-  duration: 1,
-  ease: "none"
-});
 resin2.from(".lr-img-3", {
   opacity: 0,
   y: 100,
   duration: 1,
   ease: "none"
 });
-resin2.from(".bg-img-5", {
-  scale: 1.2,
-  opacity: 0
-});
 resin2.to(".lr-img-3", {
   opacity: 0,
   y: -100,
   duration: 1,
   ease: "none"
+});
+resin2.from(".bg-img-5", {
+  scale: 1.2,
+  opacity: 0
 });
 resin2.from(".lr-img-4", {
   opacity: 0,
@@ -12656,7 +12650,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "58144" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "51780" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
