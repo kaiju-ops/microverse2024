@@ -296,9 +296,6 @@ padding:4rem;
   height: 800px;
 }
 
-
-
-
 .image-wrapper{
   width: 100%;
   display: flex;
@@ -702,11 +699,10 @@ gap: 1rem;
   justify-content: center;
   align-items: center;
   overflow: hidden;
-  pointer-events: none;
   background-position: center;
   background-size: cover;
   background-color: #121212;
-  background-image: url("/lr-01.d7444e21.png");
+  background-image: url("/000LG.4ba60000.jpg");
 }
 
 #live-resin:before{
