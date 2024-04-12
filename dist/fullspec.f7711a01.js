@@ -12508,12 +12508,12 @@ var resin = _gsap.gsap.timeline({
     scrub: 1.2,
     pin: true,
     ease: "none",
-    trigger: "#fullspec-block",
+    trigger: "#fullspec-story",
     start: "top top",
     end: "bottom +=100"
   }
 });
-resin.from("#fullspec-block", {
+resin.from("#fullspec-story", {
   opacity: 0,
   duration: 1
 });
@@ -12522,12 +12522,19 @@ resin.from(".block-lr", {
   y: 100,
   stagger: 0.2
 });
+resin.from(".block-lr-2", {
+  opacity: 0,
+  y: 100
+});
 resin.to(".lr-wrapper", {
   opacity: 0,
   y: 100
 });
 resin.from(".block-video", {
   opacity: 0
+});
+resin.to(".block-video", {
+  duration: 1
 });
 var resin3 = _gsap.gsap.timeline({
   scrollTrigger: {
@@ -12576,7 +12583,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "61904" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "56244" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

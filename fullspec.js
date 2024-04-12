@@ -50,22 +50,23 @@ const hero = gsap.timeline({
 hero.to(".hero-title",{opacity:0,scale:1.8});
 
 
-
 const resin = gsap.timeline({
   scrollTrigger:{
     scrub:1.2,
     pin:true,
     ease:"none",
-    trigger:"#fullspec-block",
+    trigger:"#fullspec-story",
     start:"top top",
     end:"bottom +=100",
   },
 });
 
-resin.from("#fullspec-block",{opacity:0,duration:1});
+resin.from("#fullspec-story",{opacity:0,duration:1});
 resin.from(".block-lr",{opacity:0, y:100, stagger:0.2});
+resin.from(".block-lr-2",{opacity:0, y:100,});
 resin.to(".lr-wrapper",{opacity:0, y:100,});
 resin.from(".block-video",{opacity:0,});
+resin.to(".block-video",{duration:1});
 
 const resin3 = gsap.timeline({
   scrollTrigger:{
