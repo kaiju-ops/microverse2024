@@ -6,6 +6,15 @@
   overflow: hidden;
 }
 
+#qs-highlight{
+  height:200vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
 .blackberry-slush{
   background: rgb(54,51,147);
   background: linear-gradient(180deg, rgba(54,51,147,1) 0%, rgba(0,0,0,1) 100%);
@@ -145,4 +154,21 @@
   height: 100vh;
   width: 100vw;
   overflow: hidden;
+}
+
+.qs-content-1{
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.qs-content-img{
+  max-width: 50%;
+}
+.qs-content-img-2{
+  max-width: 50%;
+  position: absolute;
 }

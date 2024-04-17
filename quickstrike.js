@@ -37,7 +37,15 @@ gsap.from(".phat1", {
     ease: "sine.inOut"
 });
 
-gsap.from("#title-bg", {
+gsap.from("#title-bg-slush", {
+    duration: 1.8,
+    opacity:0,
+    stagger:0.2,
+    y: 30,
+    ease: "sine.inOut"
+});
+
+gsap.from("#title-bg-dragon", {
     duration: 1.8,
     opacity:0,
     stagger:0.2,
@@ -141,3 +149,18 @@ quick3.from(".qs-vid-2",{opacity:0, y:100,});
 quick2.to(".qs-vid-2",{duration:1});
 quick3.from(".qs-vid-3",{opacity:0, y:100,});
 quick3.from(".qs-vid-4",{opacity:0, y:100,});
+
+const quick4 = gsap.timeline({
+  scrollTrigger:{
+    scrub:1.2,
+    pin:true,
+    ease:"none",
+    trigger:".qs-content-1",
+    start:"top top",
+    end:"bottom +=500",
+  },
+});
+
+quick4.from(".qs-content-img",{opacity:0,scale:1.5, duration:1});
+quick4.to(".qs-content-img",{opacity:0, duration:1})
+quick4.from(".qs-content-img-2",{opacity:0, scale:0.9,duration:1});

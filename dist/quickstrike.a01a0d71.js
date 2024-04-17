@@ -12491,7 +12491,14 @@ _gsap.gsap.from(".phat1", {
   y: 30,
   ease: "sine.inOut"
 });
-_gsap.gsap.from("#title-bg", {
+_gsap.gsap.from("#title-bg-slush", {
+  duration: 1.8,
+  opacity: 0,
+  stagger: 0.2,
+  y: 30,
+  ease: "sine.inOut"
+});
+_gsap.gsap.from("#title-bg-dragon", {
   duration: 1.8,
   opacity: 0,
   stagger: 0.2,
@@ -12631,6 +12638,30 @@ quick3.from(".qs-vid-4", {
   opacity: 0,
   y: 100
 });
+var quick4 = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 1.2,
+    pin: true,
+    ease: "none",
+    trigger: ".qs-content-1",
+    start: "top top",
+    end: "bottom +=500"
+  }
+});
+quick4.from(".qs-content-img", {
+  opacity: 0,
+  scale: 1.5,
+  duration: 1
+});
+quick4.to(".qs-content-img", {
+  opacity: 0,
+  duration: 1
+});
+quick4.from(".qs-content-img-2", {
+  opacity: 0,
+  scale: 0.9,
+  duration: 1
+});
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12656,7 +12687,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "52667" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "59573" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
