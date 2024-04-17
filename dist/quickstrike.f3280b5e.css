@@ -1,0 +1,150 @@
+#qs-intro{
+  height:230vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.blackberry-slush{
+  background: rgb(54,51,147);
+  background: linear-gradient(180deg, rgba(54,51,147,1) 0%, rgba(0,0,0,1) 100%);
+}
+.yotd{
+  background: rgb(222,31,38);
+  background: linear-gradient(180deg, rgba(222,31,38,1) 0%, rgba(0,0,0,1) 100%);
+}
+
+#title-bg-slush{
+  background-image: url("/slush-b1.b3e0a276.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 2;
+}
+
+#title-bg-dragon{
+  background-image: url("/df-b1.18ea24a2.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 2;
+}
+
+.qs-img-1{
+  max-height: 800px;
+}
+.qs-img-2{
+  width: 50%;
+}
+.qs-img-3{
+  max-width: 80%;
+}
+
+.qs-title{
+}
+
+.qs-pattern-bg{
+  height: 230vh;
+  width: 100vw;
+  position: absolute;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  z-index: 1;
+  background-image: url('/slush-b2.a4f5b9ed.png');
+}
+
+.qs-pattern-bg-df{
+  height: 230vh;
+  width: 100vw;
+  position: absolute;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  z-index: 1;
+  background-image: url('/df-pattern.a2fa6ee7.png');
+}
+
+
+
+.qs-hero{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  padding: 3.25em 0 0 0;
+  gap: 2em;
+  z-index: 2;
+}
+
+#qs-section-01{
+  display: flex;
+  align-items:flex-end;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.video-container:after{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,1) 90%);
+  width: 100%;
+  height: 15em;
+}
+
+.video-container:before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to top, rgba(0,0,0,0), rgba(0,0,0,1) 90%);
+  width: 100%;
+  height: 10em;
+}
+
+.qs-vid-container{
+  position: absolute;
+  z-index: 2;
+  width:70%;
+  height: 300px;
+  color: white;
+}
+
+.qs-vid-1{
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+.qs-vid-2{
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+.qs-vid-3{
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+.qs-vid-4{
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/*# sourceMappingURL=/quickstrike.f3280b5e.css.map */

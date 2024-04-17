@@ -1,0 +1,143 @@
+import { gsap } from "gsap";
+import LocomotiveScroll from 'locomotive-scroll';
+import Lenis from '@studio-freight/lenis'
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { ScrollToPlugin } from "gsap/ScrollToPlugin";
+import { EaselPlugin } from "gsap/EaselPlugin";
+// Import Highway
+import Highway from '@dogstudio/highway';
+
+
+gsap.registerPlugin(ScrollTrigger,ScrollToPlugin,EaselPlugin);
+
+
+const lenis = new Lenis({
+  lerp:0.07,
+  duration:1.2,
+
+});
+
+lenis.on('scroll', (e) => {
+  console.log(e)
+})
+
+lenis.on('scroll', ScrollTrigger.update)
+
+gsap.ticker.add((time)=>{
+  lenis.raf(time * 1000)
+})
+
+gsap.ticker.lagSmoothing(0)
+
+gsap.from(".phat1", {
+    duration: 1.8,
+    opacity:0,
+    stagger:0.2,
+    y: 30,
+    ease: "sine.inOut"
+});
+
+gsap.from("#title-bg", {
+    duration: 1.8,
+    opacity:0,
+    stagger:0.2,
+    y: 30,
+    ease: "sine.inOut"
+});
+
+gsap.from(".qs-img-1", {
+    duration: 1.8,
+    opacity:0,
+    y: 30,
+    ease: "sine.inOut"
+});
+
+gsap.from(".qs-pattern-bg", {
+    duration: 3.8,
+    opacity:0,
+    y: -100,
+    ease: "sine.inOut"
+});
+
+
+gsap.to(".qs-img-1", {
+    duration: 1.5,
+    y: -10,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut"
+});
+
+gsap.to(".wiggle", {
+    duration: 1.5,
+    y: 10,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut"
+});
+
+const hero = gsap.timeline({
+  scrollTrigger:{
+    scrub:1,
+    trigger:"#quick-strike",
+    start:"top top",
+    end:"bottom 50%",
+  },
+});
+
+hero.to(".quick-01",{opacity:0,scale:1.8});
+
+
+const quick = gsap.timeline({
+  scrollTrigger:{
+    scrub:1.6,
+    ease:"none",
+    trigger:"#qs-intro",
+    start:"top top",
+    end:"bottom 85%",
+  },
+});
+
+quick.to(".qs-img-1",{yPercent:-10}), 0; 
+quick.from(".qs-img-2",{opacity:0}),0;
+quick.from(".qs-img-3",{opacity:0}), 0;
+
+
+const quick2 = gsap.timeline({
+  scrollTrigger:{
+    scrub:1.2,
+    pin:true,
+    ease:"none",
+    trigger:"#quickstrike-block",
+    start:"top top",
+    end:"bottom +=100",
+  },
+});
+
+quick2.from("#quickstrike-block",{opacity:0,duration:1});
+quick2.from(".block-lr",{opacity:0, y:100, stagger:0.2});
+quick2.from(".block-lr-2",{opacity:0, y:100,});
+quick2.to(".lr-wrapper",{opacity:0, y:100,});
+quick2.from(".block-video",{opacity:0,});
+quick2.from(".block-video-p",{opacity:0,});
+quick2.to(".block-video",{duration:1});
+quick2.to("#quickstrike-block",{opacity:0,duration:1});
+
+const quick3 = gsap.timeline({
+  scrollTrigger:{
+    scrub:1.2,
+    pin:true,
+    ease:"none",
+    trigger:"#qs-section-01",
+    start:"top top",
+    end:"bottom +=100",
+  },
+});
+
+quick3.from(".qs-vid-1",{opacity:0,duration:1});
+quick3.from(".qs-section-header",{opacity:0,duration:1});
+quick3.from(".qs-section-p",{opacity:0, y:100,});
+quick3.from(".qs-vid-2",{opacity:0, y:100,});
+quick2.to(".qs-vid-2",{duration:1});
+quick3.from(".qs-vid-3",{opacity:0, y:100,});
+quick3.from(".qs-vid-4",{opacity:0, y:100,});
