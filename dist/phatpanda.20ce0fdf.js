@@ -12506,9 +12506,10 @@ hero.to(".hero-title", {
 var resin = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 2,
+    pin: true,
     trigger: "#phat-block",
-    start: "top center",
-    end: "bottom 100%"
+    start: "top top",
+    end: "bottom +=100"
   }
 });
 resin.from("#phat-block", {
@@ -12628,7 +12629,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "52412" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "50393" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

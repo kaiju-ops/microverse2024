@@ -163,4 +163,5 @@ const quick4 = gsap.timeline({
 
 quick4.from(".qs-content-img",{opacity:0,scale:1.5, duration:1});
 quick4.to(".qs-content-img",{opacity:0, duration:1})
+quick4.to(".qs-content-img-3",{opacity:0, scale:0.9,duration:1});
 quick4.from(".qs-content-img-2",{opacity:0, scale:0.9,duration:1});

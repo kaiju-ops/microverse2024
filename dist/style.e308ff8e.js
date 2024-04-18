@@ -121,7 +121,7 @@ parcelRequire = (function (modules, cache, entry, globalName) {
 var reloadCSS = require('_css_loader');
 module.hot.dispose(reloadCSS);
 module.hot.accept(reloadCSS);
-},{"./assets/microversebg.jpg":[["microversebg.491ab7f5.jpg","assets/microversebg.jpg"],"assets/microversebg.jpg"],"./assets/6544097.jpg":[["6544097.2b39cd26.jpg","assets/6544097.jpg"],"assets/6544097.jpg"],"_css_loader":"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/css-loader.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
+},{"./assets/ml-bg-04.png":[["ml-bg-04.0508af5b.png","assets/ml-bg-04.png"],"assets/ml-bg-04.png"],"./assets/6544097.jpg":[["6544097.2b39cd26.jpg","assets/6544097.jpg"],"assets/6544097.jpg"],"_css_loader":"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/css-loader.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
 var OldModule = module.bundle.Module;
@@ -146,7 +146,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "52412" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "50393" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

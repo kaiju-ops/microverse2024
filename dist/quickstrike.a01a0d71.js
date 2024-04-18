@@ -12657,6 +12657,11 @@ quick4.to(".qs-content-img", {
   opacity: 0,
   duration: 1
 });
+quick4.to(".qs-content-img-3", {
+  opacity: 0,
+  scale: 0.9,
+  duration: 1
+});
 quick4.from(".qs-content-img-2", {
   opacity: 0,
   scale: 0.9,
@@ -12687,7 +12692,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "58460" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60003" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
