@@ -54,9 +54,10 @@ hero.to(".hero-title",{opacity:0,scale:1.8});
 const resin = gsap.timeline({
   scrollTrigger:{
     scrub:2,
+    pin:true,
     trigger:"#phat-block",
-    start:"top center",
-    end:"bottom 100%",
+    start:"top top",
+    end:"bottom +=100",
   },
 });
 
