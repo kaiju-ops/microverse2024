@@ -15,6 +15,15 @@
   overflow: hidden;
 }
 
+#qs-highlight-2{
+  height:150vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
 .blackberry-slush{
   background: rgb(54,51,147);
   background: linear-gradient(180deg, rgba(54,51,147,1) 0%, rgba(0,0,0,1) 100%);
@@ -156,7 +165,33 @@
   overflow: hidden;
 }
 
-.qs-content-1{
+.qs-vid-5{
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+
+.df-content-1{
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.bs-content-1{
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.qs-content-2{
   position: absolute;
   display: flex;
   align-items: center;
@@ -175,4 +210,29 @@
 .qs-content-img-3{
   position: absolute;
   max-width: 70%;
+}
+.qs-content-img-4{
+  position: absolute;
+  max-width: 100%;
+}
+.qs-content-img-5{
+  position: absolute;
+  max-width: 100%;
+}
+.qs-content-img-6{
+  width: 100vw;
+}
+
+.bs-img-1{
+  width: 50%;
+}
+
+.bs-img-2{
+  position: absolute;
+  width: 60%;
+}
+
+.bs-img-3{
+  position: absolute;
+  width: 64%;
 }

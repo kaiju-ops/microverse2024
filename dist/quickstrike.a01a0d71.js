@@ -12643,7 +12643,7 @@ var quick4 = _gsap.gsap.timeline({
     scrub: 1.2,
     pin: true,
     ease: "none",
-    trigger: ".qs-content-1",
+    trigger: ".df-content-1",
     start: "top top",
     end: "bottom +=500"
   }
@@ -12667,6 +12667,49 @@ quick4.from(".qs-content-img-2", {
   scale: 0.9,
   duration: 1
 });
+quick4.from(".qs-content-img-4", {
+  opacity: 0,
+  scale: 0.9,
+  duration: 1
+});
+quick4.from(".qs-content-img-5", {
+  opacity: 0,
+  duration: 1
+});
+quick4.from(".qs-vid-5", {
+  opacity: 0,
+  duration: 1
+});
+var quick5 = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 1.2,
+    pin: true,
+    ease: "none",
+    trigger: ".bs-content-1",
+    start: "top top",
+    end: "bottom +=500"
+  }
+});
+quick5.to(".bs-img-1", {
+  scale: 0.5,
+  duration: 1
+});
+quick5.from(".bs-img-2", {
+  opacity: 0,
+  duration: 1
+});
+quick5.to(".bs-img-1", {
+  opacity: 0,
+  duration: 1
+});
+quick5.from(".bs-img-3", {
+  opacity: 0,
+  duration: 1
+});
+quick5.to(".bs-img-2", {
+  opacity: 0,
+  duration: 1
+}, "-=1");
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12692,7 +12735,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60003" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60955" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
