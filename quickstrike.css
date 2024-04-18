@@ -32,6 +32,10 @@
   background: rgb(222,31,38);
   background: linear-gradient(180deg, rgba(222,31,38,1) 0%, rgba(0,0,0,1) 100%);
 }
+.allstar-apple{
+  background: rgb(0,176,200);
+  background: linear-gradient(180deg, rgba(0,176,200,1) 0%, rgba(32,33,152,1) 100%);
+}
 
 #title-bg-slush{
   background-image: url("assets/slush-b1.png");
@@ -46,6 +50,17 @@
 
 #title-bg-dragon{
   background-image: url("assets/df-b1.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 2;
+}
+
+#title-bg-allstar{
+  background-image: url("assets/aa-b1.png");
   background-position: center;
   background-size: cover;
   display: flex;
@@ -86,6 +101,16 @@
   background-repeat: no-repeat;
   z-index: 1;
   background-image: url('assets/df-pattern.png');
+}
+
+.qs-pattern-bg-aa{
+  height: 230vh;
+  width: 100vw;
+  position: absolute;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  z-index: 1;
+  background-image: url('assets/aa-pattern.png');
 }
 
 
