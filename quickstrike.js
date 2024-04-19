@@ -185,4 +185,35 @@ quick5.from(".bs-img-2",{opacity:0, duration:1});
 quick5.to(".bs-img-1",{opacity:0, duration:1});
 quick5.from(".bs-img-3",{opacity:0, duration:1});
 quick5.to(".bs-img-2",{opacity:0, duration:1},"-=1");
+quick5.to(".bs-content-1",{opacity:0, duration:1});
+
+const quick6 = gsap.timeline({
+  scrollTrigger:{
+    scrub:1.2,
+    ease:"none",
+    trigger:"#qs-highlight-2",
+    start:"top top",
+    end:"bottom 70%",
+  },
+});
+
+quick6.from(".qs-content-img-6",{opacity:0, duration:1},0);
+
+const quick7 = gsap.timeline({
+  scrollTrigger:{
+    scrub:1.2,
+    pin:true,
+    ease:"none",
+    trigger:".sc-content-1",
+    start:"top top",
+    end:"bottom +=500",
+  },
+});
+
+quick7.to(".sc-img-1",{scale:0.5, duration:1});
+quick7.from(".sc-img-2",{opacity:0, duration:1});
+quick7.to(".sc-img-1",{opacity:0, duration:1});
+quick7.from(".sc-img-3",{opacity:0, duration:1});
+quick7.to(".sc-img-2",{opacity:0, duration:1},"-=1");
+quick7.to(".sc-content-1",{opacity:0, duration:1});
 

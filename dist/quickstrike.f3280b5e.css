@@ -36,6 +36,10 @@
   background: rgb(0,176,200);
   background: linear-gradient(180deg, rgba(0,176,200,1) 0%, rgba(32,33,152,1) 100%);
 }
+.strawberry-cake{
+  background: rgb(253,63,62);
+  background: linear-gradient(180deg, rgba(253,63,62,1) 0%, rgba(249,203,215,1) 100%);
+}
 
 #title-bg-slush{
   background-image: url("/slush-b1.b3e0a276.png");
@@ -70,6 +74,17 @@
   z-index: 2;
 }
 
+#title-bg-cake{
+  background-image: url("/sc-b2.2861e8d6.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 2;
+}
+
 .qs-img-1{
   max-height: 800px;
 }
@@ -80,8 +95,6 @@
   max-width: 80%;
 }
 
-.qs-title{
-}
 
 .qs-pattern-bg{
   height: 230vh;
@@ -111,6 +124,16 @@
   background-repeat: no-repeat;
   z-index: 1;
   background-image: url('/aa-pattern.78442390.png');
+}
+
+.qs-pattern-bg-sc{
+  height: 230vh;
+  width: 100vw;
+  position: absolute;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  z-index: 1;
+  background-image: url('/sc-pattern.c4e17c6a.png');
 }
 
 
@@ -216,6 +239,15 @@
   width: 100vw;
 }
 
+.sc-content-1{
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
 .qs-content-2{
   position: absolute;
   display: flex;
@@ -260,6 +292,21 @@
 .bs-img-3{
   position: absolute;
   width: 64%;
+}
+
+.sc-img-1{
+  position: absolute;
+}
+
+.sc-img-2{
+  position: absolute;
+  width: 50%;
+}
+
+.sc-img-3{
+  position: absolute;
+  width: 100vw;
+
 }
 
 /*# sourceMappingURL=/quickstrike.f3280b5e.css.map */

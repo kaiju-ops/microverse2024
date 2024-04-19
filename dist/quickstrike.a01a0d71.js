@@ -12710,6 +12710,57 @@ quick5.to(".bs-img-2", {
   opacity: 0,
   duration: 1
 }, "-=1");
+quick5.to(".bs-content-1", {
+  opacity: 0,
+  duration: 1
+});
+var quick6 = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 1.2,
+    ease: "none",
+    trigger: "#qs-highlight-2",
+    start: "top top",
+    end: "bottom 70%"
+  }
+});
+quick6.from(".qs-content-img-6", {
+  opacity: 0,
+  duration: 1
+}, 0);
+var quick7 = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 1.2,
+    pin: true,
+    ease: "none",
+    trigger: ".sc-content-1",
+    start: "top top",
+    end: "bottom +=500"
+  }
+});
+quick7.to(".sc-img-1", {
+  scale: 0.5,
+  duration: 1
+});
+quick7.from(".sc-img-2", {
+  opacity: 0,
+  duration: 1
+});
+quick7.to(".sc-img-1", {
+  opacity: 0,
+  duration: 1
+});
+quick7.from(".sc-img-3", {
+  opacity: 0,
+  duration: 1
+});
+quick7.to(".sc-img-2", {
+  opacity: 0,
+  duration: 1
+}, "-=1");
+quick7.to(".sc-content-1", {
+  opacity: 0,
+  duration: 1
+});
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12735,7 +12786,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "56582" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "65479" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
