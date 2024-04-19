@@ -172,7 +172,7 @@ module.exports = reloadCSS;
 var reloadCSS = require('_css_loader');
 module.hot.dispose(reloadCSS);
 module.hot.accept(reloadCSS);
-},{"./assets/slush-b1.png":[["slush-b1.b3e0a276.png","assets/slush-b1.png"],"assets/slush-b1.png"],"./assets/df-b1.png":[["df-b1.18ea24a2.png","assets/df-b1.png"],"assets/df-b1.png"],"./assets/aa-b1.png":[["aa-b1.ea1fe178.png","assets/aa-b1.png"],"assets/aa-b1.png"],"./assets/sc-b2.png":[["sc-b2.2861e8d6.png","assets/sc-b2.png"],"assets/sc-b2.png"],"./assets/slush-b2.png":[["slush-b2.a4f5b9ed.png","assets/slush-b2.png"],"assets/slush-b2.png"],"./assets/df-pattern.png":[["df-pattern.a2fa6ee7.png","assets/df-pattern.png"],"assets/df-pattern.png"],"./assets/aa-pattern.png":[["aa-pattern.78442390.png","assets/aa-pattern.png"],"assets/aa-pattern.png"],"./assets/sc-pattern.png":[["sc-pattern.c4e17c6a.png","assets/sc-pattern.png"],"assets/sc-pattern.png"],"_css_loader":"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/css-loader.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
+},{"./assets/slush-b1.png":[["slush-b1.b3e0a276.png","assets/slush-b1.png"],"assets/slush-b1.png"],"./assets/df-b1.png":[["df-b1.18ea24a2.png","assets/df-b1.png"],"assets/df-b1.png"],"./assets/aa-b1.png":[["aa-b1.ea1fe178.png","assets/aa-b1.png"],"assets/aa-b1.png"],"./assets/sc-b2.png":[["sc-b2.2861e8d6.png","assets/sc-b2.png"],"assets/sc-b2.png"],"./assets/zt-b1.png":[["zt-b1.ea849831.png","assets/zt-b1.png"],"assets/zt-b1.png"],"./assets/slush-b2.png":[["slush-b2.a4f5b9ed.png","assets/slush-b2.png"],"assets/slush-b2.png"],"./assets/df-pattern.png":[["df-pattern.a2fa6ee7.png","assets/df-pattern.png"],"assets/df-pattern.png"],"./assets/aa-pattern.png":[["aa-pattern.78442390.png","assets/aa-pattern.png"],"assets/aa-pattern.png"],"./assets/sc-pattern.png":[["sc-pattern.c4e17c6a.png","assets/sc-pattern.png"],"assets/sc-pattern.png"],"./assets/zt-pattern.png":[["zt-pattern.0a809546.png","assets/zt-pattern.png"],"assets/zt-pattern.png"],"_css_loader":"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/css-loader.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
 var OldModule = module.bundle.Module;
@@ -197,7 +197,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "65479" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "58653" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

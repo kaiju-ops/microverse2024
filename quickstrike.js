@@ -53,6 +53,30 @@ gsap.from("#title-bg-dragon", {
     ease: "sine.inOut"
 });
 
+gsap.from("#title-bg-allstar", {
+    duration: 1.8,
+    opacity:0,
+    stagger:0.2,
+    y: 30,
+    ease: "sine.inOut"
+});
+
+gsap.from("#title-bg-cake", {
+    duration: 1.8,
+    opacity:0,
+    stagger:0.2,
+    y: 30,
+    ease: "sine.inOut"
+});
+
+gsap.from("#title-bg-zhirley", {
+    duration: 1.8,
+    opacity:0,
+    stagger:0.2,
+    y: 30,
+    ease: "sine.inOut"
+});
+
 gsap.from(".qs-img-1", {
     duration: 1.8,
     opacity:0,
@@ -216,4 +240,20 @@ quick7.to(".sc-img-1",{opacity:0, duration:1});
 quick7.from(".sc-img-3",{opacity:0, duration:1});
 quick7.to(".sc-img-2",{opacity:0, duration:1},"-=1");
 quick7.to(".sc-content-1",{opacity:0, duration:1});
+
+const zhirley = gsap.timeline({
+  scrollTrigger:{
+    scrub:1.2,
+    pin:true,
+    ease:"none",
+    trigger:".zt-content-1",
+    start:"top top",
+    end:"bottom +=500",
+  },
+});
+
+zhirley.to(".zt-img-1",{scale:0.5, duration:1});
+zhirley.from(".zt-vid-bg",{opacity:0, duration:1}, "-=1");
+zhirley.to(".zt-img-1",{opacity:0, duration:1});
+zhirley.from(".zt-img-2",{opacity:0, scale:0.5, duration:1});
 
