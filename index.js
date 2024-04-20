@@ -29,25 +29,37 @@ gsap.ticker.add((time)=>{
 
 gsap.ticker.lagSmoothing(0)
 
+document.addEventListener('DOMContentLoaded', function () {
+            const toggleButton = document.querySelector('.toggle button');
+            const container = document.querySelector('.container');
+            const links = document.querySelectorAll('.link');
+            let isOpen = false;
 
+            const timeline = gsap.timeline({ paused: true });
 
-// When the user scrolls the page, execute myFunction
-window.onscroll = function() {myFunction()};
+            timeline.to(container, {
+                duration: 1,
+                ease: "power3.inOut",
+                clipPath: 'polygon(0 0, 0 100%, 100% 100%, 100% 0)',
+            });
 
-// Get the navbar
-var navbar = document.getElementById("navbar");
+            timeline.to(links, {
+                duration: 1,
+                top: 0,
+                opacity: 1,
+                stagger: 0.05,
+                ease: "power3.inOut",
+            }, "-=1"); 
 
-// Get the offset position of the navbar
-var sticky = navbar.offsetTop;
-
-// Add the sticky class to the navbar when you reach its scroll position. Remove "sticky" when you leave the scroll position
-function myFunction() {
-  if (window.pageYOffset >= sticky) {
-    navbar.classList.add("sticky")
-  } else {
-    navbar.classList.remove("sticky");
-  }
-}
+            toggleButton.addEventListener('click', function() {
+                if (isOpen) {
+                    timeline.reverse();
+                } else {
+                    timeline.play();
+                }
+            isOpen = !isOpen;
+            });
+        });
 
 const tl1 = gsap.timeline({
   scrollTrigger:{

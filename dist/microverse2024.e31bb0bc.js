@@ -12484,26 +12484,35 @@ _gsap.gsap.ticker.add(function (time) {
   lenis.raf(time * 1000);
 });
 _gsap.gsap.ticker.lagSmoothing(0);
-
-// When the user scrolls the page, execute myFunction
-window.onscroll = function () {
-  myFunction();
-};
-
-// Get the navbar
-var navbar = document.getElementById("navbar");
-
-// Get the offset position of the navbar
-var sticky = navbar.offsetTop;
-
-// Add the sticky class to the navbar when you reach its scroll position. Remove "sticky" when you leave the scroll position
-function myFunction() {
-  if (window.pageYOffset >= sticky) {
-    navbar.classList.add("sticky");
-  } else {
-    navbar.classList.remove("sticky");
-  }
-}
+document.addEventListener('DOMContentLoaded', function () {
+  var toggleButton = document.querySelector('.toggle button');
+  var container = document.querySelector('.container');
+  var links = document.querySelectorAll('.link');
+  var isOpen = false;
+  var timeline = _gsap.gsap.timeline({
+    paused: true
+  });
+  timeline.to(container, {
+    duration: 1,
+    ease: "power3.inOut",
+    clipPath: 'polygon(0 0, 0 100%, 100% 100%, 100% 0)'
+  });
+  timeline.to(links, {
+    duration: 1,
+    top: 0,
+    opacity: 1,
+    stagger: 0.05,
+    ease: "power3.inOut"
+  }, "-=1");
+  toggleButton.addEventListener('click', function () {
+    if (isOpen) {
+      timeline.reverse();
+    } else {
+      timeline.play();
+    }
+    isOpen = !isOpen;
+  });
+});
 var tl1 = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 3,
@@ -12746,7 +12755,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "50393" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "57803" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

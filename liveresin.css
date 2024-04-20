@@ -6,11 +6,6 @@
   box-sizing: border-box;
 }
 
-
-html{
-  height:100vh;
-}
-
 body{
   overflow-x: hidden;
   font-size: 1.35rem;
@@ -25,66 +20,6 @@ body{
   --fs-xxxl: clamp(3.05rem, 3.54vi + 2.17rem, 5rem);
 }
 
-
-.nav-links {
-    display: flex;
-    list-style: none;
-    text-align: center;
-    align-items: center;
-}
-.nav-item:not(:first-of-type) {
-    margin-left: 3.5em;
-}
-
-.nav-link {
-    color: #fff;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-weight: 500;
-}
-
-
-.navbar {
-    position: absolute;
-    top:110px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100vw;
-    height: 7.5vh;
-    background: transparent;
-    color: #fff;
-    padding: 0 5vw;
-    z-index: 6;
-
-}
-.nav-btn {
-    height: fit-content;
-    padding: 1em 1.5em;
-    background-color: transparent;
-    border: 1px solid #fff;
-    color: #fff;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-/* The sticky class is added to the navbar with JS when it reaches its scroll position */
-.sticky {
-  position: fixed;
-  top: 0;
-  left:0;
-  right: 0;
-  width: 100%;
-}
-
-/* Add some top padding to the page content to prevent sudden quick movement (as the navigation bar gets a new position at the top of the page (position:fixed and top:0) */
-.sticky + .content {
-  padding-top: 60px;
-}
-
-ul,li{
-  list-style: none;
-}
 
 /*section
 {
@@ -179,41 +114,6 @@ html.lenis, html.lenis body {
   justify-content: space-between;
   pointer-events: none;
 }
-
-/* CSS */
-button{
-  background-color: transparent;
-  border: 1px solid rgb(209,213,219);
-  border-radius: .5rem;
-  box-sizing: border-box;
-  color: #fff;
-  font-size: .875rem;
-  font-weight: 600;
-  line-height: 1.25rem;
-  padding: 1rem 3rem;
-  text-align: center;
-  text-decoration: none;
-  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  cursor: pointer;
-  user-select: none;
-  -webkit-user-select: none;
-  touch-action: manipulation;
-  transition: .5s;
-}
-a{
-  text-decoration: none;
-  color: white;
-}
-
-button:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-}
-button:focus { 
-  background-color: rgba(255,255, 255, 0.4);
-}
-button:active {
-background-color: rgba(0, 0, 0, 0.8); }
-button:visited { } /* Maybe less so */
 
 
 @media (min-aspect-ratio: 16/9) {
