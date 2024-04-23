@@ -121,7 +121,7 @@ parcelRequire = (function (modules, cache, entry, globalName) {
 var reloadCSS = require('_css_loader');
 module.hot.dispose(reloadCSS);
 module.hot.accept(reloadCSS);
-},{"./assets/dual-arcade.png":[["dual-arcade.b6951695.png","assets/dual-arcade.png"],"assets/dual-arcade.png"],"_css_loader":"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/css-loader.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
+},{"./assets/dual-arcade.png":[["dual-arcade.b6951695.png","assets/dual-arcade.png"],"assets/dual-arcade.png"],"./assets/dual-clouds.png":[["dual-clouds.573a417c.png","assets/dual-clouds.png"],"assets/dual-clouds.png"],"./assets/dual-fruits.png":[["dual-fruits.ee148546.png","assets/dual-fruits.png"],"assets/dual-fruits.png"],"_css_loader":"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/css-loader.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
 var OldModule = module.bundle.Module;
@@ -146,7 +146,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "50006" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "64454" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

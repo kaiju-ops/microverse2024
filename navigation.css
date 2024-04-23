@@ -168,9 +168,15 @@ button:visited { } /* Maybe less so */
   width: 100vw;
   height: 100%;
   background: rgba(0, 0, 0, -0.5);
-  backdrop-filter: blur(20px);
+  backdrop-filter: blur(0px);
+  transition: 0.5s;
   clip-path: polygon(0 0, 0 125px, 100% 125px, 100% 0);
   z-index: 8;
+}
+
+.container:hover{
+  backdrop-filter: blur(20px);
+  transition: 0.5s;
 }
 
 .overlay {
@@ -195,6 +201,10 @@ button:visited { } /* Maybe less so */
   padding: 1em;
   font-family: "Poppins";
   font-weight: 400;
+}
+
+.item-span{
+  margin-left:1em;
 }
 
 .col-1 {
