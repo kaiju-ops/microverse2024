@@ -30,6 +30,15 @@ gsap.ticker.add((time)=>{
 gsap.ticker.lagSmoothing(0)
 
 
+gsap.to(".dual-clouds", {
+    duration: 1.5,
+    x: 100,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut"
+});
+
+
 const dual = gsap.timeline({
   scrollTrigger:{
     scrub:1.2,

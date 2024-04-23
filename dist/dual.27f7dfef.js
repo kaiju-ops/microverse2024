@@ -12484,6 +12484,13 @@ _gsap.gsap.ticker.add(function (time) {
   lenis.raf(time * 1000);
 });
 _gsap.gsap.ticker.lagSmoothing(0);
+_gsap.gsap.to(".dual-clouds", {
+  duration: 1.5,
+  x: 100,
+  repeat: -1,
+  yoyo: true,
+  ease: "sine.inOut"
+});
 var dual = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 1.2,
@@ -12527,7 +12534,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "57803" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "50006" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
