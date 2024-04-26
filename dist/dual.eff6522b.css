@@ -239,6 +239,41 @@ pointer-events: none;
   100% {background-position: 0% 0%}
 }
 
+#dual-sec-6{
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: rgb(20,255,0);
+  background: linear-gradient(180deg, rgba(20,255,0,1) 0%, rgba(255,101,222,1) 100%);
+}
+
+#dual-sec-6:before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-image: url('/dual-clouds.573a417c.png');
+  background-repeat: no-repeat;
+  animation-name: backgroundEffect4;
+  animation-duration: 15s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes backgroundEffect4 {
+  0% {background-position: 0% 0%}
+  25% {background-position: 30% 10%}
+  50% {background-position: 0 30%}
+  75% {background-position: 30% 30%}
+  100% {background-position: 0% 0%}
+}
+
 #dual-end{
   display: flex;
   align-items: center;
@@ -313,6 +348,10 @@ pointer-events: none;
 
 .dual-sec-p h3{
   font-size: 2rem;
+}
+
+.dual-6-blister{
+  height: 120%;
 }
 
 .dual-wrapper{

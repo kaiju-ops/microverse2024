@@ -117,3 +117,23 @@ dual4.to(".dual-5-ground",{y:220,duration:1,opactiy:0},);
 dual4.to(".dual-5-blister",{opacity:0},);
 dual4.from(".dual-5-fb",{opacity:0},);
 dual4.to("#dual-sec-5",{opacity:0},);
+
+const dual5 = gsap.timeline({
+  scrollTrigger:{
+    scrub:3,
+    pin:true,
+    ease:"none",
+    trigger:"#dual-sec-6",
+    start:"top top",
+    end:"bottom 35%%",
+  },
+});
+
+dual5.from("#dual-sec-6",{opacity:0,duration:2});
+dual5.from(".dual-6",{opacity:0, duration:2});
+dual5.from(".dual-6-ground",{y:100,duration:2}, "-=1");
+dual5.to(".dual-6-bar",{y:100,opacity:0, duration:2},);
+dual5.from(".dual-6-blister",{y:100,opacity:0,duration:2});
+dual5.to(".dual-6-ground",{y:220,duration:1,opactiy:0},);
+dual5.to(".dual-6-blister",{opacity:0},);
+dual5.from(".dual-6-fb",{opacity:0},);

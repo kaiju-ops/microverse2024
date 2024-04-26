@@ -12650,6 +12650,49 @@ dual4.from(".dual-5-fb", {
 dual4.to("#dual-sec-5", {
   opacity: 0
 });
+var dual5 = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 3,
+    pin: true,
+    ease: "none",
+    trigger: "#dual-sec-6",
+    start: "top top",
+    end: "bottom 35%%"
+  }
+});
+dual5.from("#dual-sec-6", {
+  opacity: 0,
+  duration: 2
+});
+dual5.from(".dual-6", {
+  opacity: 0,
+  duration: 2
+});
+dual5.from(".dual-6-ground", {
+  y: 100,
+  duration: 2
+}, "-=1");
+dual5.to(".dual-6-bar", {
+  y: 100,
+  opacity: 0,
+  duration: 2
+});
+dual5.from(".dual-6-blister", {
+  y: 100,
+  opacity: 0,
+  duration: 2
+});
+dual5.to(".dual-6-ground", {
+  y: 220,
+  duration: 1,
+  opactiy: 0
+});
+dual5.to(".dual-6-blister", {
+  opacity: 0
+});
+dual5.from(".dual-6-fb", {
+  opacity: 0
+});
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12675,7 +12718,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "64454" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "56438" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
