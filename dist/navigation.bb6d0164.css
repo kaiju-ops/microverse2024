@@ -166,7 +166,7 @@ button:visited { } /* Maybe less so */
   top: 0;
   left: 0;
   width: 100vw;
-  height: 100%;
+  height: 100dvh;
   background: rgba(0, 0, 0, -0.5);
   backdrop-filter: blur(0px);
   transition: 0.5s;
