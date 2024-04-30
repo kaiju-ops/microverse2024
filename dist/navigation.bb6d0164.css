@@ -175,7 +175,8 @@ button:visited { } /* Maybe less so */
 }
 
 .container:hover{
-  backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px)!important;
+  -webkit-backdrop-filter: blur(20px)!important;
   transition: 0.5s;
 }
 
@@ -262,7 +263,15 @@ button:visited { } /* Maybe less so */
     flex: 2;
   }
   .col-2 .link a {
-    font-size: 20px;
+    font-size: 14px;
+  }
+
+  .discover, .item,  p{
+    font-size: 12px !important;
+  }
+
+  .logo{
+    height: 40px;
   }
 }
 
