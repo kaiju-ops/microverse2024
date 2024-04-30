@@ -94,6 +94,8 @@ dual3.from(".dual-4-blister",{y:100,opacity:0,duration:2});
 dual3.to(".dual-4-ground",{y:220,duration:1,opactiy:0},);
 dual3.to(".dual-4-blister",{opacity:0},);
 dual3.from(".dual-4-fb",{opacity:0},);
+dual3.to(".dual-4-fb",{opacity:0, duration:1},);
+dual3.from(".dual-4-ca",{opacity:0, duration:1},);
 dual3.to("#dual-sec-4",{opacity:0},);
 
 
@@ -116,6 +118,7 @@ dual4.from(".dual-5-blister",{y:100,opacity:0,duration:2});
 dual4.to(".dual-5-ground",{y:220,duration:1,opactiy:0},);
 dual4.to(".dual-5-blister",{opacity:0},);
 dual4.from(".dual-5-fb",{opacity:0},);
+dual4.to(".dual-5-blister",{opacity:0},);
 dual4.to("#dual-sec-5",{opacity:0},);
 
 const dual5 = gsap.timeline({

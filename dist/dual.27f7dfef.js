@@ -12601,6 +12601,14 @@ dual3.to(".dual-4-blister", {
 dual3.from(".dual-4-fb", {
   opacity: 0
 });
+dual3.to(".dual-4-fb", {
+  opacity: 0,
+  duration: 1
+});
+dual3.from(".dual-4-ca", {
+  opacity: 0,
+  duration: 1
+});
 dual3.to("#dual-sec-4", {
   opacity: 0
 });
@@ -12645,6 +12653,9 @@ dual4.to(".dual-5-blister", {
   opacity: 0
 });
 dual4.from(".dual-5-fb", {
+  opacity: 0
+});
+dual4.to(".dual-5-blister", {
   opacity: 0
 });
 dual4.to("#dual-sec-5", {
@@ -12718,7 +12729,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "56438" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "64551" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
