@@ -315,7 +315,7 @@
 }
 .qs-content-img-4{
   position: absolute;
-  width: auto;
+  width: 100vw;
   height: 100vh;
 }
 .qs-content-img-5{
@@ -324,7 +324,7 @@
 }
 .qs-content-img-6{
   width: 100vw;
-  height: 130vh;
+  height: 170vh;
 }
 
 .mobile{
