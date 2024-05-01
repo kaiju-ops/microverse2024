@@ -224,6 +224,7 @@ quick4.from(".qs-content-img-2",{opacity:0, scale:0.9,duration:1});
 quick4.from(".qs-content-img-4",{opacity:0, scale:0.9,duration:1});
 quick4.from(".qs-content-img-5",{opacity:0, duration:1});
 quick4.from(".qs-vid-5",{opacity:0, duration:1});
+quick4.to (".df-content-1",{opacity:0, duration:1});
 
 const quick5 = gsap.timeline({
   scrollTrigger:{
@@ -241,11 +242,11 @@ quick5.from(".bs-img-2",{opacity:0, duration:1});
 quick5.to(".bs-img-1",{opacity:0, duration:1});
 quick5.from(".bs-img-3",{opacity:0, duration:1});
 quick5.to(".bs-img-2",{opacity:0, duration:1},"-=1");
-quick5.to(".bs-content-1",{opacity:0, duration:1});
 
 const quick6 = gsap.timeline({
   scrollTrigger:{
     scrub:1.2,
+    pin:true,
     ease:"none",
     trigger:"#qs-highlight-2",
     start:"top 35%",

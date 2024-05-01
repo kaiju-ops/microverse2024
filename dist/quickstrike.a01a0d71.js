@@ -12730,6 +12730,10 @@ quick4.from(".qs-vid-5", {
   opacity: 0,
   duration: 1
 });
+quick4.to(".df-content-1", {
+  opacity: 0,
+  duration: 1
+});
 var quick5 = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 1.2,
@@ -12760,13 +12764,10 @@ quick5.to(".bs-img-2", {
   opacity: 0,
   duration: 1
 }, "-=1");
-quick5.to(".bs-content-1", {
-  opacity: 0,
-  duration: 1
-});
 var quick6 = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 1.2,
+    pin: true,
     ease: "none",
     trigger: "#qs-highlight-2",
     start: "top 35%",
@@ -12897,7 +12898,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60609" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "54333" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
