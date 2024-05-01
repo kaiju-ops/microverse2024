@@ -175,8 +175,8 @@ button:visited { } /* Maybe less so */
 }
 
 .container:hover{
-  backdrop-filter: blur(20px)!important;
-  -webkit-backdrop-filter: blur(20px)!important;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   transition: 0.5s;
 }
 
