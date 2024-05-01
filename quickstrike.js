@@ -289,3 +289,21 @@ zhirley.from(".zt-vid-bg",{opacity:0, duration:1}, "-=1");
 zhirley.to(".zt-img-1",{opacity:0, duration:1});
 zhirley.from(".zt-img-2",{opacity:0, scale:0.5, duration:1});
 
+const apple = gsap.timeline({
+  scrollTrigger:{
+    scrub:1.2,
+    pin:true,
+    ease:"none",
+    trigger:".aa-content-1",
+    start:"top top",
+    end:"bottom +=500",
+  },
+});
+
+apple.to(".aa-img-1",{scale:0.5, duration:1});
+apple.from(".aa-img-2",{opacity:0, duration:1});
+apple.to(".aa-img-1",{opacity:0, duration:1});
+apple.from(".aa-img-3",{opacity:0, duration:1});
+apple.to(".aa-img-2",{opacity:0, duration:1},"-=1");
+apple.to(".aa-content-1",{opacity:0, duration:1});
+
