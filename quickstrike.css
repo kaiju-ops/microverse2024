@@ -320,11 +320,12 @@
 }
 .qs-content-img-5{
   position: absolute;
-  max-width: 100%;
+  width: 100vw;
+  height: 100vh;
 }
 .qs-content-img-6{
   width: 100vw;
-  height: 170vh;
+  height: 100vh;
 }
 
 .mobile{
