@@ -795,16 +795,18 @@
 
 .sc-img-1{
   position: absolute;
+  height: 70vh;
 }
 
 .sc-img-2{
   position: absolute;
-  width: 50%;
+  width: 70vh;
 }
 
 .sc-img-3{
   position: absolute;
-  width: 100vw;
+  width: auto;
+  height: 70vh;
 }
 
 .zt-img-1{
