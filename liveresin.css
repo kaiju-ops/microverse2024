@@ -854,13 +854,17 @@ gap: 1rem;
 
 /* --------------------- MOBILE STYLES -------------------- */
 
-@media (min-width: 320px) and (max-width: 800px) {
+@media (max-width: 799px) {
 
 h1{
   font-size:13vw;
 }
 h3{
-  font-size: 24px;
+  font-size: 7vw;
+}
+
+h4{
+  font-size: 4vw;
 }
 
 img.block-lr{
@@ -872,6 +876,11 @@ p{
   font-size: 16px;
 }
 
+.ml-product h3{
+  font-size: 7vw;
+
+}
+
 .hero-title{
    position:absolute;
    bottom: 100px;
@@ -879,16 +888,64 @@ p{
 }
 
 
+img.phat1{
+   width: 50%;
+}
+
+img.block-lr-2{
+width: 90%;
+}
+
+img.lr-packaging{
+  width: 70%;
+}
+
+.lr-img-2{
+  width: 80%;
+}
+
+.ml-bar {
+    height: 300px;
+}
+
+.flex-grid-halfs .ml-product {
+  width: 100%;
+}
+
+.flex-grid-halfs {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ml-product {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: .125rem;
+    padding: .125rem;
+}
+
+#mainline-grid{
+
+  height: 400vh;
+  width: 100vw;
+  display: flex;
+  grid-template-columns: 1fr;
+  color: white;
+  padding:0;
+  flex-direction: column;
+}
+
 #live-flavors{
  width: 100%;
- height: auto;
+ height: 320vh;
  display: flex;
  overflow: hidden;
  position: absolute;
  z-index: 1;
  flex-direction: column;
- align-items: center;
- justify-content: center;
  align-content: center;
  gap: 1em;
 }
@@ -1007,7 +1064,7 @@ p{
   display: none !important;
 }
 .lr-b{
-  width: 90%;
+  width: 80%;
   height: auto;
 }
 

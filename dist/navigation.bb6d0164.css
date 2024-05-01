@@ -145,7 +145,7 @@ button:visited { } /* Maybe less so */
 }
 
 .logo {
-  height: 70px;
+  width: 100px;
   margin: 0;
 }
 
@@ -271,7 +271,11 @@ button:visited { } /* Maybe less so */
   }
 
   .logo{
-    height: 40px;
+    width: 60px !important;
+  }
+
+  .fa{
+    font-size: 20px !important;
   }
 }
 

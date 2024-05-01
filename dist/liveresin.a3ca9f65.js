@@ -12545,25 +12545,26 @@ resin.from(".block-lr", {
 }, 0);
 var resin2 = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 3.6,
+    scrub: 1.6,
     markers: true,
-    trigger: "#live-flavors",
-    start: "top bottom",
+    trigger: ".div-wrapper",
+    start: "top top",
     end: "bottom 100%"
   }
 });
 resin2.from("#panda-block", {
   opacity: 0
-}, 0);
+});
 resin2.fromTo(".orbs", {
   opacity: 0,
   x: 150
 }, {
   opacity: 1,
   x: 60,
-  stagger: 0.2,
-  ease: "power2.inOut"
-}, 0);
+  stagger: 0.5,
+  ease: "power3.inOut",
+  duration: 1
+});
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12589,7 +12590,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "63957" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62567" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
