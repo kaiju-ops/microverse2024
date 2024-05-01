@@ -95,12 +95,12 @@ const resin2 = gsap.timeline({
   scrollTrigger:{
     scrub:1.6,
     markers:true,
-    trigger:".div-wrapper",
-    start:"top top",
+    trigger:"#live-flavors",
+    start:"top 35%",
     end:"bottom 100%",
   },
 });
 
-resin2.from("#panda-block",{opacity:0,});
-resin2.fromTo(".orbs",{opacity:0, x:150}, {opacity:1, x:60, stagger:0.5, ease: "power3.inOut",duration:1});
+resin2.from("#panda-block",{opacity:0,},0 );
+resin2.fromTo(".orbs",{opacity:0, x:150}, {opacity:1, x:60, stagger:0.5, ease: "power3.inOut",duration:4},0);
 

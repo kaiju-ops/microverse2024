@@ -532,7 +532,6 @@ gap: 1rem;
   align-items: center;
   height:100vh;
   width: 100vw;
-  background-color: red;
   object-fit: cover;
 }
 
@@ -542,7 +541,6 @@ gap: 1rem;
   align-items: center;
   height:100vh;
   width: 100vw;
-  background-color: red;
   object-fit: cover;
 }
 
@@ -910,6 +908,7 @@ img.lr-packaging{
 
 .flex-grid-halfs .ml-product {
   width: 100%;
+  padding: 0 1em;
 }
 
 .flex-grid-halfs {
@@ -929,7 +928,7 @@ img.lr-packaging{
 
 #mainline-grid{
 
-  height: 400vh;
+  height: 380vh;
   width: 100vw;
   display: flex;
   grid-template-columns: 1fr;
@@ -1270,7 +1269,7 @@ gap: 1rem;
   align-items: center;
   height:100vh;
   width: 100vw;
-  background-color: red;
+  overflow: clip;
   object-fit: cover;
 }
 
@@ -1279,7 +1278,8 @@ gap: 1rem;
   position: absolute;
   z-index: 3;
   color: white;
-  max-width: 80%;
+  max-width: 90%;
+  font-size: 5vw !important;
 }
 
 .lr-img-1{

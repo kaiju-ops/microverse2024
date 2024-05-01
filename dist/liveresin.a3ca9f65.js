@@ -12547,14 +12547,14 @@ var resin2 = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 1.6,
     markers: true,
-    trigger: ".div-wrapper",
-    start: "top top",
+    trigger: "#live-flavors",
+    start: "top 35%",
     end: "bottom 100%"
   }
 });
 resin2.from("#panda-block", {
   opacity: 0
-});
+}, 0);
 resin2.fromTo(".orbs", {
   opacity: 0,
   x: 150
@@ -12563,8 +12563,8 @@ resin2.fromTo(".orbs", {
   x: 60,
   stagger: 0.5,
   ease: "power3.inOut",
-  duration: 1
-});
+  duration: 4
+}, 0);
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
