@@ -146,8 +146,8 @@ padding:4rem;
   justify-content: center;
   align-items: center;
   position: absolute;
-  min-width: 100%;
-  height: 100%;
+  width: 100vw;
+  height: 100vh;
   overflow: hidden;
 }
 
@@ -940,6 +940,10 @@ img.lr-packaging{
   padding: 0 1em;
 }
 
+img.quick-01{
+  width: 100%;
+}
+
 .flex-grid-halfs {
   display: flex;
   gap: 3rem;
@@ -958,12 +962,13 @@ img.lr-packaging{
 
 #mainline-grid{
 
-  height: 380vh;
+  height: 420vh;
   width: 100vw;
   display: flex;
   grid-template-columns: 1fr;
   color: white;
   padding:0;
+  gap: 1em;
   flex-direction: column;
 }
 

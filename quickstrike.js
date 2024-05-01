@@ -194,7 +194,7 @@ const quick3 = gsap.timeline({
     ease:"none",
     trigger:"#qs-section-01",
     start:"top top",
-    end:"bottom +=100",
+    end:"100%",
   },
 });
 
@@ -248,12 +248,12 @@ const quick6 = gsap.timeline({
     scrub:1.2,
     ease:"none",
     trigger:"#qs-highlight-2",
-    start:"top top",
-    end:"bottom 70%",
+    start:"top 35%",
+    end:"bottom bottom",
   },
 });
 
-quick6.from(".qs-content-img-6",{opacity:0, duration:1},0);
+quick6.from(".qs-content-img-6",{opacity:0, duration:1});
 
 const quick7 = gsap.timeline({
   scrollTrigger:{
