@@ -157,7 +157,7 @@ const quick = gsap.timeline({
     scrub:1.6,
     ease:"none",
     trigger:"#qs-intro",
-    start:"top top",
+    start:"top 35%",
     end:"bottom 85%",
   },
 });

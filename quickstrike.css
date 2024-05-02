@@ -524,15 +524,26 @@
   z-index: 2;
 }
 
-#title-bg-dragon{
-  background-image: url("assets/df-b1.png");
+#title-bg-slush-mobile{
+  background-image: url("assets/bs-b1-mobile.png");
   background-position: center;
   background-size: cover;
   display: flex;
   position: absolute;
   height: 100vh;
   width: 100vw;
-  z-index: 2;
+  z-index: 1;
+}
+
+#title-bg-dragon-mobile{
+  background-image: url("assets/df-b1-mobile.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 1;
 }
 
 #title-bg-allstar{
@@ -546,6 +557,17 @@
   z-index: 2;
 }
 
+#title-bg-allstar-mobile{
+  background-image: url("assets/aa-b1-mobile.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 1;
+}
+
 #title-bg-cake{
   background-image: url("assets/sc-b2.png");
   background-position: center;
@@ -557,6 +579,17 @@
   z-index: 2;
 }
 
+#title-bg-cake-mobile{
+  background-image: url("assets/sc-b1-mobile.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 1;
+}
+
 #title-bg-zhirley{
   background-image: url("assets/zt-b1.png");
   background-position: center;
@@ -566,6 +599,17 @@
   height: 100vh;
   width: 100vw;
   z-index: 2;
+}
+
+#title-bg-zhirley-mobile{
+  background-image: url("assets/zt-b1-mobile.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 1;
 }
 
 
