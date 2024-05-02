@@ -457,8 +457,6 @@
   background-image: url('assets/slush-b2.png');
 }
 
-
-
 #qs-intro{
   height:230vh;
   width: 100vw;
@@ -468,7 +466,7 @@
 }
 
 #qs-highlight{
-  height:200vh;
+  height:100vh;
   width: 100vw;
   display: flex;
   align-items: center;
