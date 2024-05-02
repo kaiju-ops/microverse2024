@@ -36,6 +36,10 @@
   overflow: hidden;
 }
 
+.qs-section-p{
+  font-size: 1.325vw;
+}
+
 .blackberry-slush{
   background: rgb(54,51,147);
   background: linear-gradient(180deg, rgba(54,51,147,1) 0%, rgba(0,0,0,1) 100%);
@@ -130,6 +134,14 @@
   background-size: 100%;
   background-repeat: no-repeat;
   z-index: 1;
+  background-image: url('/slush-b2.a4f5b9ed.png');
+}
+
+.hl-pattern-bg{
+  height: 100vh;
+  width: 100vw;
+  background-size: 100%;
+  background-repeat: no-repeat;
   background-image: url('/slush-b2.a4f5b9ed.png');
 }
 
@@ -342,7 +354,7 @@
   height: 100vh;
 }
 .qs-content-img-6{
-  width: 100vw;
+  width: auto;
   height: 100vh;
 }
 
@@ -361,7 +373,7 @@
 
 .bs-img-3{
   position: absolute;
-  width: 64%;
+  width: 50vh;
 }
 
 .aa-img-1{
@@ -697,6 +709,7 @@
 .bs-content-1{
   position: absolute;
   display: flex;
+  overflow: hidden;
   align-items: center;
   justify-content: center;
   height: 100vh;
