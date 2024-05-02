@@ -138,7 +138,7 @@ class MyHeader extends HTMLElement {
                     <div class="link"><a href="strawberryfields.html">strawberry fields</a></div>
                     <div class="link"><a href="mangosunset.html">mango sunset</a></div>
                     <div class="link"><a href="blueberrykush.html">blueberry kush</a></div>
-                    <div class="link"><a href="pinklemonade.html">pinklemonade</a></div>
+                    <div class="link"><a href="pinklemonade.html">pink lemonade</a></div>
                     <div class="link"><a href="watermelonmimosa.html">watermelon mimosa</a></div>
                     <div class="link"><a href="pinklychee.html">pink lychee</a></div>
                 </div>
