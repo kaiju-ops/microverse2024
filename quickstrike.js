@@ -289,6 +289,8 @@ zhirley.to(".zt-img-1",{scale:0.5, duration:1});
 zhirley.from(".zt-vid-bg",{opacity:0, duration:1}, "-=1");
 zhirley.to(".zt-img-1",{opacity:0, duration:1});
 zhirley.from(".zt-img-2",{opacity:0, scale:0.5, duration:1});
+zhirley.from(".zt-img-3",{opacity:0, scale:0.5, duration:1});
+zhirley.to(".zt-img-2",{opacity:0, duration:1}, "-=1");
 
 const apple = gsap.timeline({
   scrollTrigger:{

@@ -36,8 +36,8 @@
   overflow: hidden;
 }
 
-.qs-section-p{
-  font-size: 1.325vw;
+ p{
+  font-size: 1.125vw;
 }
 
 .blackberry-slush{
@@ -95,7 +95,7 @@
 }
 
 #title-bg-cake{
-  background-image: url("assets/sc-b2.png");
+  background-image: url("assets/sc-b1.png");
   background-position: center;
   background-size: cover;
   display: flex;
@@ -868,7 +868,7 @@
 .zt-img-1{
   position: absolute;
   z-index: 2;
-  width: 50%;
+  width: 100vw;
 }
 
 .zt-vid-bg{
@@ -881,7 +881,13 @@
 .zt-img-2{
   position: absolute;
   z-index: 2;
-  width:50%
+  width:100vw;
+}
+
+.zt-img-3{
+  position: absolute;
+  z-index: 2;
+  width:80vw;
 }
 
 .qs-vid-container {

@@ -12839,6 +12839,15 @@ zhirley.from(".zt-img-2", {
   scale: 0.5,
   duration: 1
 });
+zhirley.from(".zt-img-3", {
+  opacity: 0,
+  scale: 0.5,
+  duration: 1
+});
+zhirley.to(".zt-img-2", {
+  opacity: 0,
+  duration: 1
+}, "-=1");
 var apple = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 1.2,
@@ -12898,7 +12907,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "50229" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "53554" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

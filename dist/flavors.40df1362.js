@@ -13204,6 +13204,10 @@ mm.add("(max-width: 599px)", function () {
   pink.to(".pink-wrapper-text-2", {
     duration: 1
   });
+  pink.to("#pink-sec2", {
+    opacity: 0,
+    duration: 1
+  });
   var pink2 = _gsap.gsap.timeline({
     scrollTrigger: {
       scrub: 3,
@@ -13218,7 +13222,6 @@ mm.add("(max-width: 599px)", function () {
   }, {
     scale: 1,
     opacity: 1,
-    x: -200,
     duration: 1,
     ease: "power2.inOut"
   });
@@ -13340,7 +13343,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62567" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60369" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

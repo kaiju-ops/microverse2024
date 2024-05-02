@@ -266,8 +266,12 @@ button:visited { } /* Maybe less so */
     font-size: 14px;
   }
 
-  .discover, .item,  p{
+  .discover, .item,{
     font-size: 12px !important;
+  }
+
+  .discover-p{
+    font-size:12px !important;
   }
 
   .logo{

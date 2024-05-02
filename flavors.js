@@ -340,6 +340,7 @@ pink.fromTo(".pink-wrapper-text-2",{opacity:0}, {opacity:1,ease: "power2.inOut",
 pink.to(".pl-02",{rotate:60, opacity:0},"+=1");
 pink.fromTo("#pink-sec2",{opacity:1,}, {opacity:0,});
 pink.to(".pink-wrapper-text-2",{duration:1},);
+pink.to("#pink-sec2",{opacity:0, duration:1},);
 
 
 const pink2 = gsap.timeline({
@@ -352,7 +353,7 @@ const pink2 = gsap.timeline({
   },
 });
 
-pink2.fromTo(".pl-05",{opacity:0}, {scale:1, opacity:1, x:-200, duration:1,ease: "power2.inOut"});
+pink2.fromTo(".pl-05",{opacity:0}, {scale:1, opacity:1,duration:1,ease: "power2.inOut"});
 pink2.fromTo("#text-sec3",{opacity:0}, {opacity:1, y:-20, duration:1,});
 pink2.to(".pl-05",{duration:1});
 pink2.to(".pl-05",{y:-20, opacity:0, duration:1});
