@@ -7,7 +7,6 @@
 }
 
 body{
-  overflow-x: hidden;
   font-size: 1vw;
   font-family: Poppins;
   background-color: black;
@@ -854,6 +853,10 @@ gap: 1rem;
 /* --------------------- MOBILE STYLES -------------------- */
 
 @media (max-width: 799px) {
+
+.desktop{
+  display: none;
+}
 
 #liveresin-block p{
   color: white;

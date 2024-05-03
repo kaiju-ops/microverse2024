@@ -1,4 +1,4 @@
-body{
+wbody{
   overflow: hidden;
 }
 
@@ -418,10 +418,12 @@ right: -5rem;
 }
 
 .pl-b1{
-  max-width: 50rem;
+  width: 50rem;
   height: auto;
   z-index: 3;
 }
+
+
 .pl-b2{
   max-width: 50rem;
   height: auto;

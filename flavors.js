@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 var tl = gsap.timeline({ defaults: { duration: .725, ease: "power2.inOut" } });
-tl.fromTo(".mb-01", { scale:0.3, opacity:1, delay:1}, {scale:1.8, opacity:0, delay:1}, "<") //child tweens will inherit the duration and from the parent timeline!
+tl.fromTo(".mb-01", { scale:0.3, opacity:1, delay:1}, {scale:1, opacity:0, delay:1}, "<") //child tweens will inherit the duration and from the parent timeline!
 .from(".pl-b2", { opacity:0, scale:1.4},)
 .from(".pl-b1", { opacity:0, scale:3,},)
 .from(".pl-01", { rotate:25, opacity:0, yPercent:-10,scale:1.8 },)

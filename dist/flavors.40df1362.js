@@ -12531,7 +12531,7 @@ tl.fromTo(".mb-01", {
   opacity: 1,
   delay: 1
 }, {
-  scale: 1.8,
+  scale: 1,
   opacity: 0,
   delay: 1
 }, "<") //child tweens will inherit the duration and from the parent timeline!
@@ -13343,7 +13343,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "58479" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "51550" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
