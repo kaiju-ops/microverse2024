@@ -1,9 +1,13 @@
 body{
-  overflow-x: hidden;
+  overflow: hidden;
 }
 
 h1{
  line-height: 0.7em;
+}
+
+p{
+  font-size: 5vw;
 }
 
 #pink-lemonade{
@@ -114,6 +118,7 @@ h1{
   justify-content: center;
   justify-items: center;
   align-items: center;
+  overflow: hidden;
 /*  background-image: url("assets/pl-b2.png");
   background-size: containe;
   background-repeat: no-repeat ;
