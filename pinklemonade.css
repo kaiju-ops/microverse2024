@@ -43,7 +43,7 @@ h1{
 }
 
 
-#mango-sunset p{
+#mango-sunset{
   height: 900vh;
   width: 100vw;
   overflow: hidden;
@@ -67,7 +67,6 @@ h1{
 
 #watermelon-mimosa p{
   font-size: 1.25vw;
-
 }
 
 #pink-lychee{
@@ -221,7 +220,6 @@ h1{
 
 .pl-05{
   position: relative;
-  right: -170px;
   width:50rem;
 }
 
@@ -440,28 +438,154 @@ right: -5rem;
 
 
 
+
+
 @media (min-width: 320px) and (max-width: 800px) {
 
- #strawberry-fields p{
+#pink-lemonade{
+  height: 780vh;
+  width: 100vw;
+  overflow-x: hidden;
+  justify-content: center;
+  background: rgb(228,64,151);
+  background: linear-gradient(to bottom, rgba(228,64,151,1) 0%, rgba(255,214,0,1) 100%);
+}
+
+#pink-lemonade p{
   font-size: 4vw;
 }
+
+#blueberry-kush{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(0,51,161);
+  font-size: 1.25vw;
+  background: linear-gradient(180deg, rgba(0,51,161,1) 0%, rgba(60,180,229,1) 100%);
+}
+
 #blueberry-kush p{
   font-size: 4vw;
 }
-#lemon-diesel p{
+
+#strawberry-fields{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(234,0,41);
+  background: linear-gradient(180deg, rgba(234,0,41,1) 0%, rgba(248,154,186,1) 100%);
+}
+
+#strawberry-fields p{
   font-size: 4vw;
 }
-#lime-haze p{
-  font-size: 4vw;
+
+
+#mango-sunset{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(147,213,0);
+  background: linear-gradient(180deg, rgba(147,213,0,1) 0%, rgba(255,144,21,1) 100%);
 }
+
 #mango-sunset p{
   font-size: 4vw;
 }
+
+#watermelon-mimosa{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(244,76,127);
+  background: linear-gradient(180deg, rgba(244,76,127,1) 0%, rgba(112,212,75,1) 100%);
+}
+
+#watermelon-mimosa p{
+  font-size: 4vw;
+}
+
+#pink-lychee{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(237,64,169);
+  background: linear-gradient(180deg, rgba(237,64,169,1) 0%, rgba(77,0,140,1) 100%);
+}
+
+#pink-lychee p{
+  font-size: 4vw;
+}
+
+#peach-driver{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(248,154,186);
+  background: linear-gradient(180deg, rgba(248,154,186,1) 0%, rgba(255,182,0,1) 100%);
+}
+
 #peach-driver p{
   font-size: 4vw;
 }
 
+#orange-tangie{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(255,71,19);
+  background: linear-gradient(180deg, rgba(255,71,19,1) 0%, rgba(255,191,60,1) 100%);
+}
 
+#orange-tangie p{
+  font-size: 4vw;
+}
+
+#lemon-diesel{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(255,232,0);
+  background: linear-gradient(180deg, rgba(255,232,0,1) 0%, rgba(0,160,223,1) 100%);
+}
+
+#lemon-diesel p{
+  font-size: 7805vw;
+}
+
+#lime-haze{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(147,213,0);
+  background: linear-gradient(180deg, rgba(147,213,0,1) 0%, rgba(0,180,81,1) 100%);
+}
+
+#lime-haze p{
+  font-size: 4vw;
+}
+
+#pineapple-express{
+  height: 780vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(114,191,68);
+  background: linear-gradient(180deg, rgba(114,191,68,1) 0%, rgba(253,217,0,1) 100%);
+}
+
+#pineapple-express p{
+  font-size: 4vw;
+}
 
  
 
@@ -570,12 +694,13 @@ h1, h3{
   position: absolute;
   z-index: 3;}
 
-.pl-05{
-  position: relative;
-  top: 0;
-  z-index: 1;
-  width:50rem;
-  filter: blur(3px);
+.pl-05{;
+position: relative;
+top: 0;
+right: 0;
+z-index: 1;
+height: 100vh;
+filter: blur(3px);
 }
 
 .pink-wrapper-text-2 p{
@@ -659,6 +784,9 @@ h1, h3{
 }
 
 .paragraph-wrapper-main{
+  display: flex;
+  justify-content: center;
+  width: 100vw;
   overflow: hidden;
 }
 
