@@ -201,12 +201,12 @@ gsap.to(".ml-03", {
     ease: "sine.inOut"
 });
 
-gsap.to(".ml-bar", {
-    duration: 1.5,
-    y: -10,
-    repeat: -1,
-    yoyo: true,
-    ease: "sine.inOut"
-});
+// gsap.to(".ml-bar", {
+//     duration: 1.5,
+//     y: -10,
+//     repeat: -1,
+//     yoyo: true,
+//     ease: "sine.inOut"
+// });
 
 

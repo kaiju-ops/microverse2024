@@ -893,8 +893,8 @@ overflow: hidden;
 }
 
 .micro-reel-inner{
-  height:80%;
-  width:70%;
+  height:90vh;
+  width:90vw;
   background-color: #333;
   overflow: hidden;
   border-radius: 1.5rem;
@@ -1406,6 +1406,7 @@ pointer-events: none;
 
 #mainline-block p{
   color: white;
+  font-size: 4vw;
 }
 
 .ml-wrapper{
@@ -1540,7 +1541,7 @@ align-items: center;
 
 .flex-grid-halfs{
   display: flex;
-  gap: 1rem;
+  gap: 2rem;
   flex-direction: column;
   justify-content: space-between;
 }

@@ -12725,13 +12725,14 @@ _gsap.gsap.to(".ml-03", {
   yoyo: true,
   ease: "sine.inOut"
 });
-_gsap.gsap.to(".ml-bar", {
-  duration: 1.5,
-  y: -10,
-  repeat: -1,
-  yoyo: true,
-  ease: "sine.inOut"
-});
+
+// gsap.to(".ml-bar", {
+//     duration: 1.5,
+//     y: -10,
+//     repeat: -1,
+//     yoyo: true,
+//     ease: "sine.inOut"
+// });
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12757,7 +12758,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "58479" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "61011" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
