@@ -974,13 +974,14 @@ img.quick-01{
 
 #live-flavors{
  width: 100%;
- height: 320vh;
+ height: 360vh;
  display: flex;
  overflow: hidden;
  position: absolute;
  z-index: 1;
  flex-direction: column;
  align-content: center;
+ justify-content: space-evenly;
  gap: 1em;
 }
 
