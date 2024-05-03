@@ -185,13 +185,13 @@ scene6.to(".ml-03",{yPercent:-28, rotate:10, scale:0.9}, 0)
 scene6.from("#mainline-spec",{opacity:0,}, 0);
 scene6.to(".ml-02",{yPercent:-20}, 0);
 
-gsap.to(".ml-04", {
-    duration: 1.5,
-    y: -20,
-    repeat: -1,
-    yoyo: true,
-    ease: "sine.inOut"
-});
+// gsap.to(".ml-04", {
+//     duration: 1.5,
+//     y: -20,
+//     repeat: -1,
+//     yoyo: true,
+//     ease: "sine.inOut"
+// });
 
 gsap.to(".ml-03", {
     duration: 1.5,
