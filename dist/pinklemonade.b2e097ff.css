@@ -13,7 +13,7 @@ p{
 #pink-lemonade{
   height: 900vh;
   width: 100vw;
-  overflow: hidden;
+  overflow-x: hidden;
   justify-content: center;
   background: rgb(228,64,151);
   background: linear-gradient(to bottom, rgba(228,64,151,1) 0%, rgba(255,214,0,1) 100%);
