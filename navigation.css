@@ -262,7 +262,7 @@ button:visited { } /* Maybe less so */
 
   .container:hover{
   backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(5px);
+  transform: translate3d(0, 0, 0);
   transition: 0.5s;
 }
 
