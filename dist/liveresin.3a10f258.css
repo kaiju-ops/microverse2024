@@ -942,7 +942,7 @@ img.lr-packaging{
 
 .flex-grid-halfs .ml-product {
   width: 100%;
-  padding: 0 1em;
+  padding: 0 1rem;
 }
 
 img.quick-01{
@@ -1354,7 +1354,6 @@ padding: 0 1rem;
   height:100vh;
   width: 100vw;
   overflow: hidden;
-  background-color: red;
   object-fit: cover;
 }
 
