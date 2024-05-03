@@ -133,7 +133,7 @@ class MyHeader extends HTMLElement {
                 </div>
             </div>
              <div class="discover item">
-                <div class="col-1"><p class = "discover-p" >// &nbsp;&nbsp; flavors</p></div>
+                <div class="col-3"><p class = "discover-p" >// &nbsp;&nbsp; flavors</p></div>
                 <div class="col-2">
                     <div class="link"><a href="strawberryfields.html">strawberry fields</a></div>
                     <div class="link"><a href="mangosunset.html">mango sunset</a></div>
