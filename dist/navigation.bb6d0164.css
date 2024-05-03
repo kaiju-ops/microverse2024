@@ -266,7 +266,11 @@ button:visited { } /* Maybe less so */
   transition: 0.5s;
 }
 
-  .col-1 {
+ .col-3{
+  flex:2;
+ }
+ 
+ .col-1 {
     flex: 2;
   }
   .col-2 .link a {
