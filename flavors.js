@@ -72,9 +72,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
 var tl = gsap.timeline({ defaults: { duration: .725, ease: "power2.inOut" } });
 tl.fromTo(".mb-01", { scale:0.3, opacity:1, delay:1}, {scale:1, opacity:0, delay:1}, "<") //child tweens will inherit the duration and from the parent timeline!
-.from(".pl-b2", { opacity:0, scale:1.4},)
-.from(".pl-b1", { opacity:0, scale:3,},)
-.from(".pl-01", { rotate:25, opacity:0, yPercent:-10,scale:1.8 },)
+// .from(".pl-b2", { opacity:0, scale:1.4},)
+// .from(".pl-b1", { opacity:0,},)
+// .from(".pl-01", { rotate:25, opacity:0, yPercent:-10,scale:1.8 },)
 .to(".pl-01", {y:-10, repeat:-1, yoyo:true, ease:"since.inOut"}, 0)
 
 const scene7 = gsap.timeline({
@@ -331,7 +331,7 @@ mm.add("(max-width: 599px)", () => {
   },
 });
 
-pink.fromTo(".pl-02",{opacity:0}, {scale:1.4, opacity:1, x:-240, duration:1,ease: "power2.inOut"}, 0);
+pink.fromTo(".pl-02",{opacity:0}, {scale:1.4, opacity:1,duration:1,ease: "power2.inOut"}, 0);
 pink.fromTo(".pl-b3",{opacity:0,}, {opacity:1,duration:2, ease: "power2.inOut"});
 pink.fromTo(".pink-wrapper-text",{opacity:0}, {opacity:1,ease: "power2.inOut", duration:1},);
 pink.fromTo(".pink-wrapper-text",{opacity:1}, {opacity:0},);

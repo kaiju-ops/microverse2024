@@ -25,13 +25,9 @@ h1{
   overflow: hidden;
   justify-content: center;
   background: rgb(0,51,161);
+  font-size: 1.25vw;
   background: linear-gradient(180deg, rgba(0,51,161,1) 0%, rgba(60,180,229,1) 100%);
 }
-
-#blueberry-kush p{
-  font-size: 1.25vw;
-}
-
 
 #strawberry-fields{
   height: 900vh;
@@ -226,7 +222,7 @@ h1{
 .pl-05{
   position: relative;
   right: -170px;
-  width:70rem;
+  width:50rem;
 }
 
 .pl-06{
@@ -301,6 +297,7 @@ right: -5rem;
     align-content: center;
     justify-content: space-around;
     align-items: center;
+    overflow: hidden;
     height: 100vh;
     width: 100vw;
 }
@@ -325,6 +322,7 @@ right: -5rem;
     width: 100vw;
     flex-direction: column;
     align-items: flex-end;
+    overflow: hidden;
     justify-content: center;
     flex-wrap: wrap;
 }
@@ -336,6 +334,7 @@ right: -5rem;
     flex-wrap: nowrap;
     align-content: flex-start;
     justify-content: space-around;
+    overflow: hidden;
     gap: 1em;
     width: 30%;
 }
@@ -346,6 +345,7 @@ right: -5rem;
     flex-wrap: nowrap;
     align-content: flex-start;
     justify-content: space-around;
+    overflow: hidden;
     gap: 1em;
     width: 50%;
 }
@@ -360,6 +360,8 @@ right: -5rem;
 .flex-wrapper-right{
   display: flex;
   justify-content: flex-end;
+  overflow: hidden;
+  width: 100vw;
 }
 
 .flex-wrapper-left{
@@ -388,8 +390,6 @@ right: -5rem;
   width: 500px;
 
 }
-
-
 
 /* CSS */
 .button-23 {
@@ -440,14 +440,29 @@ right: -5rem;
 
 
 
-
-
-
 @media (min-width: 320px) and (max-width: 800px) {
 
  #strawberry-fields p{
-  font-size: 3vw;
+  font-size: 4vw;
 }
+#blueberry-kush p{
+  font-size: 4vw;
+}
+#lemon-diesel p{
+  font-size: 4vw;
+}
+#lime-haze p{
+  font-size: 4vw;
+}
+#mango-sunset p{
+  font-size: 4vw;
+}
+#peach-driver p{
+  font-size: 4vw;
+}
+
+
+
  
 
 h1, h3{
@@ -548,16 +563,16 @@ h1, h3{
     align-items: center;
     height: 100vh;
     width: 100vw;
+    overflow: hidden;
 }
 
 #text-sec3{
-  position: relative;
-    z-index: 3;}
+  position: absolute;
+  z-index: 3;}
 
 .pl-05{
-  position: absolute;
+  position: relative;
   top: 0;
-  right: -400px;
   z-index: 1;
   width:50rem;
   filter: blur(3px);
@@ -589,9 +604,8 @@ h1, h3{
 
 
 .pl-02{
-  position: absolute;
-  height: 80vh;
-  right: -400px;
+  position: relative;
+  height: 100vh;
   z-index: 2;
   filter: blur(1px);
 }
@@ -617,6 +631,18 @@ h1, h3{
    width: 90vw;
  }
 
+ .flex-wrapper-right{
+  display: flex;
+  justify-content: flex-end;
+  overflow: hidden;
+  width: 100vw;
+}
+
+.flex-wrapper-left{
+  display: flex;
+  justify-content: flex-start;
+}
+
  .text-wrapper-center{;
     position: absolute;
     text-align: center;
@@ -631,6 +657,12 @@ h1, h3{
     align-items: center;
     gap: 1em;
 }
+
+.paragraph-wrapper-main{
+  overflow: hidden;
+}
+
+
 
 
 }

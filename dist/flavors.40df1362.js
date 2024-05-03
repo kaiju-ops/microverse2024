@@ -12535,18 +12535,10 @@ tl.fromTo(".mb-01", {
   opacity: 0,
   delay: 1
 }, "<") //child tweens will inherit the duration and from the parent timeline!
-.from(".pl-b2", {
-  opacity: 0,
-  scale: 1.4
-}).from(".pl-b1", {
-  opacity: 0,
-  scale: 3
-}).from(".pl-01", {
-  rotate: 25,
-  opacity: 0,
-  yPercent: -10,
-  scale: 1.8
-}).to(".pl-01", {
+// .from(".pl-b2", { opacity:0, scale:1.4},)
+// .from(".pl-b1", { opacity:0,},)
+// .from(".pl-01", { rotate:25, opacity:0, yPercent:-10,scale:1.8 },)
+.to(".pl-01", {
   y: -10,
   repeat: -1,
   yoyo: true,
@@ -13156,7 +13148,6 @@ mm.add("(max-width: 599px)", function () {
   }, {
     scale: 1.4,
     opacity: 1,
-    x: -240,
     duration: 1,
     ease: "power2.inOut"
   }, 0);
@@ -13343,7 +13334,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "61011" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "50882" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
