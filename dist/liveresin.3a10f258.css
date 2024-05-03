@@ -8,6 +8,7 @@
 
 body{
   font-size: 1vw;
+  overflow-x: hidden;
   font-family: Poppins;
   background-color: black;
   --fs-sm: clamp(0.8rem, 0.17vi + 0.76rem, 0.89rem);
@@ -853,6 +854,10 @@ gap: 1rem;
 /* --------------------- MOBILE STYLES -------------------- */
 
 @media (max-width: 799px) {
+
+.desktop{
+  display: none;
+}
 
 #liveresin-block p{
   color: white;
