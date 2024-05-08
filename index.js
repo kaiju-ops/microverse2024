@@ -63,9 +63,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
 const tl1 = gsap.timeline({
   scrollTrigger:{
-    scrub:3,
+    scrub:1.6,
     trigger:"#micro-welcome",
-    start:"top center",
+    start:"top top",
     end:"bottom +=1000",
   },
 });

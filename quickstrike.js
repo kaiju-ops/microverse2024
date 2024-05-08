@@ -140,16 +140,16 @@ gsap.to(".wiggle", {
     ease: "sine.inOut"
 });
 
-const hero = gsap.timeline({
-  scrollTrigger:{
-    scrub:1,
-    trigger:"#quick-strike",
-    start:"top top",
-    end:"bottom 50%",
-  },
-});
+// const hero = gsap.timeline({
+//   scrollTrigger:{
+//     scrub:1,
+//     trigger:"#quick-strike",
+//     start:"top top",
+//     end:"bottom 50%",
+//   },
+// });
 
-hero.to(".quick-01",{opacity:0,scale:1.8});
+// hero.to(".quick-01",{opacity:0,scale:1.8});
 
 
 const quick = gsap.timeline({

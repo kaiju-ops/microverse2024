@@ -12515,9 +12515,9 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 var tl1 = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 3,
+    scrub: 1.6,
     trigger: "#micro-welcome",
-    start: "top center",
+    start: "top top",
     end: "bottom +=1000"
   }
 });
@@ -12758,7 +12758,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "61011" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "49874" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

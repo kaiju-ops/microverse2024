@@ -29,7 +29,6 @@ gsap.ticker.add((time)=>{
 
 gsap.ticker.lagSmoothing(0)
 
-
 let mm = gsap.matchMedia();
 
 mm.add("(min-width: 800px)", () => {

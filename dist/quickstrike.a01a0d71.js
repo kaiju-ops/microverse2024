@@ -12581,18 +12581,18 @@ _gsap.gsap.to(".wiggle", {
   yoyo: true,
   ease: "sine.inOut"
 });
-var hero = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 1,
-    trigger: "#quick-strike",
-    start: "top top",
-    end: "bottom 50%"
-  }
-});
-hero.to(".quick-01", {
-  opacity: 0,
-  scale: 1.8
-});
+
+// const hero = gsap.timeline({
+//   scrollTrigger:{
+//     scrub:1,
+//     trigger:"#quick-strike",
+//     start:"top top",
+//     end:"bottom 50%",
+//   },
+// });
+
+// hero.to(".quick-01",{opacity:0,scale:1.8});
+
 var quick = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 1.6,
@@ -12907,7 +12907,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "61011" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "49874" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
