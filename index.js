@@ -10,6 +10,11 @@ import Highway from '@dogstudio/highway';
 
 gsap.registerPlugin(ScrollTrigger,ScrollToPlugin,EaselPlugin);
 
+// For Live Projects
+window.addEventListener('load',function(){
+  document.querySelector('body').classList.add("loaded")  
+});
+
 
 const lenis = new Lenis({
 	lerp:0.07,
@@ -66,7 +71,7 @@ const tl1 = gsap.timeline({
     scrub:1.6,
     trigger:"#micro-welcome",
     start:"top top",
-    end:"bottom +=1000",
+    end:"bottom 100%",
   },
 });
 

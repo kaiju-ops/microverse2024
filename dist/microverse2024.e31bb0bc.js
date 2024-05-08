@@ -12472,6 +12472,11 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 // Import Highway
 
 _gsap.gsap.registerPlugin(_ScrollTrigger.ScrollTrigger, _ScrollToPlugin.ScrollToPlugin, _EaselPlugin.EaselPlugin);
+
+// For Live Projects
+window.addEventListener('load', function () {
+  document.querySelector('body').classList.add("loaded");
+});
 var lenis = new _lenis.default({
   lerp: 0.07,
   duration: 1.2
@@ -12518,7 +12523,7 @@ var tl1 = _gsap.gsap.timeline({
     scrub: 1.6,
     trigger: "#micro-welcome",
     start: "top top",
-    end: "bottom +=1000"
+    end: "bottom 100%"
   }
 });
 tl1.from(".intro", {
@@ -12758,7 +12763,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "49874" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "63788" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

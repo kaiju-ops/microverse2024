@@ -19,6 +19,14 @@
 	</head>
 	<body>
 
+		 <div class="loader-wrapper">
+                <div class="loader">
+                    <img src="assets/mv-01.gif">
+                </div>
+                 <div class="loader-section section-left"></div>
+                 <div class="loader-section section-right"></div>
+             </div>
+
 		<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
 		<div class="elfsight-app-e10cd472-eeb3-46c1-b05a-7b41873c5c9d" data-elfsight-app-lazy></div>
 		<my-header></my-header>
@@ -113,34 +121,45 @@
 				<img src ="assets/qs-block.png">
 			</div>
 		</section>
-		<section id="dual">
 
-			<img class = "dual-01" src="assets/dual-hero.png">
-			<div class ="dual-wrapper">
-			<img class = "dual-02" src="assets/dual-arcade.png">
-		  </div>
+		   <section id="dual-intro">
+                <script type="module" src="https://unpkg.com/@splinetool/viewer@1.2.8/build/spline-viewer.js"></script>
+                <spline-viewer url="https://prod.spline.design/0rbBVsZqGKUuVrj3/scene.splinecode"></spline-viewer>
+			</section>
 
-			<div id = "dual-details" class = "fade video-container-3">
-				<div class ="flex-ctn-3">
-				<div class = "fade flex-wrapper-3">
-					<h3 id ="text">CHOOSE STRAINS</h3>
-					<p>Micro bars are made with both novice and experienced vapers in mind. It’s as easy as opening the packaging and getting started with vaping; there is no learning curve. Because it is so simple—no settings or buttons—it is a preferred option for people switching from regular cigarettes
-					</p>
+            <section id = "dual-sec-1">
+				            <div class = "dual-arcade-container">
+					                   <div class ="dual-wrapper">
+					           <video class = "arcade-video" playsinline autoplay muted loop poster="assets/microversebg.jpg">
+							<source src="assets/dual-01.mp4" type="video/mp4">
+						</video>
+					</div>
+					
 				</div>
+            </section>
 
-				<div class = "fade flex-wrapper-3">
-					<h3 id ="text">BLEND FLAVORS</h3>
-					<p>Micro bars are made with both novice and experienced vapers in mind. It’s as easy as opening the packaging and getting started with vaping; there is no learning curve. Because it is so simple—no settings or buttons—it is a preferred option for people switching from regular cigarettes
-					</p>
-				</div>
-
-			</div>
-
-				<video playsinline autoplay muted loop poster="assets/dual-hero.png" id="vid4">
-					<source src="assets/dual-detail.mp4" type="video/mp4">
+			<section id = "dual-sec-2">
+				<div class = "fade video-container-3">
+					<div class ="flex-ctn-3">
+						<div class = "fade flex-wrapper-3">
+							<h3 id ="text">CHOOSE YOUR STRAIN</h3>
+							<p>
+								Select and choose your player. With multiple flavors in one perfectly engineered console, you can switch between strains or even blend both for a hybrid setting on every Dual product.
+							</p>
+						</div>
+						<div class = "fade flex-wrapper-3">
+							<h3 id ="text">BLEND FLAVORS</h3>
+							<p>
+								Can’t decide which path to take? You don’t have to. Leave the toggle in the middle to blend both strains for one sensational output. Two hits at this level will guarantee a high score.
+							</p>
+						</div>
+					</div>
+					<video playsinline autoplay muted loop poster="assets/dual-hero.png" id="detail-dual">
+						<source src="assets/dual-detail.mp4" type="video/mp4">
 					</video>
 				</div>
 			</section>
+
 
 			<section id ="map">
 				<div id='storerocket-widget' style='width:100%;' data-storerocket-env='p' data-storerocket-id='xk4Y9ME4Xa'><p style='text-align:center;font-size:13px;padding:10px;'>Store locator is loading from StoreRocket <a target='_blank' href='https://storerocket.io' style='font-size:13px;'>Store Locator App</a>..</p></div><script>(function(){var a=document.createElement('script');a.type='text/javascript';a.async=!0;a.src='https://cdn.storerocket.io/js/widget-mb.js';var b=document.getElementsByTagName('script')[0];b.parentNode.insertBefore(a,b);}());</script>

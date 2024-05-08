@@ -10,6 +10,11 @@ import Highway from '@dogstudio/highway';
 
 gsap.registerPlugin(ScrollTrigger,ScrollToPlugin,EaselPlugin);
 
+// For Live Projects
+window.addEventListener('load',function(){
+  document.querySelector('body').classList.add("loaded")  
+});
+
 
 const lenis = new Lenis({
 	lerp:0.07,
@@ -29,9 +34,12 @@ gsap.ticker.add((time)=>{
 
 gsap.ticker.lagSmoothing(0)
 
+
+
 let mm = gsap.matchMedia();
 
 mm.add("(min-width: 800px)", () => {
+
   // desktop setup code here...
 
   const dual = gsap.timeline({
