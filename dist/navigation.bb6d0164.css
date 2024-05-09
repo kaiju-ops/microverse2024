@@ -11,7 +11,7 @@
   align-items: flex-start;
 }
 
-.link a {
+a {
   text-decoration: none;
   color: #fff;
 }

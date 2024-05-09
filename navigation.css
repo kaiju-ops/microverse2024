@@ -55,7 +55,7 @@ button{
   transition: .5s;
 }
 
-a{
+.link a{
   text-decoration: none;
   color: white;
   transition: .5s;
@@ -68,7 +68,7 @@ a{
   color:rgba(255,255,255,255);
 }
 
-a:hover{
+.link a:hover{
   text-decoration: none;
   color:rgba(0,0,0,0);
   transition: .5s;
@@ -253,6 +253,16 @@ button:visited { } /* Maybe less so */
   gap: 2em;
 }
 
+.storerocket-result-website-link a{
+    display: inline-block !important;
+    font-size: 12px !important;
+    color: #fff !important;
+    font-weight: 600 !important;
+    background-color: #020202 !important;
+    border-radius: 2px !important;
+    padding: 3px 8px !important;
+}
+
 @media (max-width: 900px) {
 
   .container {
@@ -261,8 +271,11 @@ button:visited { } /* Maybe less so */
   }
 
   .container:hover{
-  backdrop-filter: blur(20px);
-  transform: translate3d(0, 0, 0);
+     -webkit-backdrop-filter: blur(20px);
+          backdrop-filter: blur(20px);
+  -webkit-transform: translate3d(0, 0, 0);
+          transform: translate3d(0, 0, 0);
+  -webkit-transition: 0.5s;
   transition: 0.5s;
 }
 
