@@ -104,16 +104,12 @@ const tl2 = gsap.timeline({
 
 tl2.from(".reel", {scale:1.5, y:100, opacity:0,stagger:.2, duration:1});
 
-
-
-
-
 const scene1 = gsap.timeline({
   scrollTrigger:{
-    scrub:8,
+    scrub:1.6,
     trigger:"#live-resin",
-    start:"top top",
-    end:"bottom +=1000",
+    start:"top center",
+    end:"bottom +=200",
   },
 });
 	scene1.from(".wrapper5", { opacity:0.5,yPercent: 10.6 });
@@ -138,19 +134,6 @@ const scene2 = gsap.timeline({
 scene2.to(".qs-02", { yPercent: 185, rotate:-45, ease: "power1.in" }, 0);
 scene2.to(".qs-01", { y: -300, scale:1, ease: "power1.in" }, 0);
 scene2.to(".qs-03", { yPercent: -30, ease: "power1.in" }, 0);
-
-const scene3 = gsap.timeline({
-  scrollTrigger:{
-    scrub:3,
-    trigger:"#dual",
-    start:"top bottom",
-    end:"bottom +=1000",
-  },
-});
-
-scene3.from(".fade",{opacity:0, stagger:0.1, ease: "power1.in"}, "<");
-scene3.to(".dual-02",{scale:1.3,ease: "power1.in" }, 0);
-scene3.to(".dual-01", {scale:0.9}, 0);
 
 
 const scene4 = gsap.timeline({

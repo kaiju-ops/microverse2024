@@ -177,3 +177,26 @@ class MyHeader extends HTMLElement {
 }
 
 customElements.define('my-header', MyHeader)
+
+
+
+class MyLoader extends HTMLElement {
+	connectedCallback() {
+		this.innerHTML =
+
+		`
+	<div class="loader-wrapper">
+                <div class="loader">
+                    <img  class= "intro microverse" src="assets/mv-01.gif">
+                </div>
+                 <div class="loader-section section-left"></div>
+                 <div class="loader-section section-right"></div>
+             </div>
+
+    `
+
+	}
+}
+
+customElements.define('my-loader', MyLoader)
+

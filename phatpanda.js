@@ -10,6 +10,11 @@ import Highway from '@dogstudio/highway';
 
 gsap.registerPlugin(ScrollTrigger,ScrollToPlugin,EaselPlugin);
 
+// For Live Projects
+window.addEventListener('load',function(){
+  document.querySelector('body').classList.add("loaded")  
+});
+
 
 const lenis = new Lenis({
   lerp:0.07,

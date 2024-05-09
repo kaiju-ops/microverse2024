@@ -10,6 +10,11 @@ import Highway from '@dogstudio/highway';
 
 gsap.registerPlugin(ScrollTrigger,ScrollToPlugin,EaselPlugin);
 
+// For Live Projects
+window.addEventListener('load',function(){
+  document.querySelector('body').classList.add("loaded")  
+});
+
 
 const lenis = new Lenis({
 	lerp:0.07,
@@ -94,7 +99,6 @@ resin.from(".block-lr",{opacity:0, y:100, stagger:0.2}, 0);
 const resin2 = gsap.timeline({
   scrollTrigger:{
     scrub:1.6,
-    markers:true,
     trigger:"#live-flavors",
     start:"top 35%",
     end:"bottom 100%",

@@ -150,6 +150,22 @@ var MyHeader = /*#__PURE__*/function (_HTMLElement) {
   return MyHeader;
 }( /*#__PURE__*/_wrapNativeSuper(HTMLElement));
 customElements.define('my-header', MyHeader);
+var MyLoader = /*#__PURE__*/function (_HTMLElement2) {
+  _inherits(MyLoader, _HTMLElement2);
+  var _super2 = _createSuper(MyLoader);
+  function MyLoader() {
+    _classCallCheck(this, MyLoader);
+    return _super2.apply(this, arguments);
+  }
+  _createClass(MyLoader, [{
+    key: "connectedCallback",
+    value: function connectedCallback() {
+      this.innerHTML = "\n\t<div class=\"loader-wrapper\">\n                <div class=\"loader\">\n                    <img  class= \"intro microverse\" src=\"assets/mv-01.gif\">\n                </div>\n                 <div class=\"loader-section section-left\"></div>\n                 <div class=\"loader-section section-right\"></div>\n             </div>\n\n    ";
+    }
+  }]);
+  return MyLoader;
+}( /*#__PURE__*/_wrapNativeSuper(HTMLElement));
+customElements.define('my-loader', MyLoader);
 },{}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -175,7 +191,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "63788" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "54792" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

@@ -12583,10 +12583,10 @@ tl2.from(".reel", {
 });
 var scene1 = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 8,
+    scrub: 1.6,
     trigger: "#live-resin",
-    start: "top top",
-    end: "bottom +=1000"
+    start: "top center",
+    end: "bottom +=200"
   }
 });
 scene1.from(".wrapper5", {
@@ -12644,26 +12644,6 @@ scene2.to(".qs-01", {
 scene2.to(".qs-03", {
   yPercent: -30,
   ease: "power1.in"
-}, 0);
-var scene3 = _gsap.gsap.timeline({
-  scrollTrigger: {
-    scrub: 3,
-    trigger: "#dual",
-    start: "top bottom",
-    end: "bottom +=1000"
-  }
-});
-scene3.from(".fade", {
-  opacity: 0,
-  stagger: 0.1,
-  ease: "power1.in"
-}, "<");
-scene3.to(".dual-02", {
-  scale: 1.3,
-  ease: "power1.in"
-}, 0);
-scene3.to(".dual-01", {
-  scale: 0.9
 }, 0);
 var scene4 = _gsap.gsap.timeline({
   scrollTrigger: {
@@ -12763,7 +12743,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "63788" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "54792" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
