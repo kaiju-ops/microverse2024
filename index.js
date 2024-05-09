@@ -124,15 +124,15 @@ const scene1 = gsap.timeline({
 
 const scene2 = gsap.timeline({
   scrollTrigger:{
-    scrub:1.6,
+    scrub:3,
     trigger:"#quick-strike",
     start:"top center",
-    end:"bottom bottom",
+    end:"bottom 100%",
   },
 });
 
 scene2.to(".qs-02", { yPercent: 185, rotate:-45, ease: "power1.in" }, 0);
-scene2.to(".qs-01", { y: -300, scale:1, ease: "power1.in" }, 0);
+scene2.to(".qs-01", { y: -200, scale:1, ease: "power1.in" }, 0);
 scene2.to(".qs-03", { yPercent: -30, ease: "power1.in" }, 0);
 
 

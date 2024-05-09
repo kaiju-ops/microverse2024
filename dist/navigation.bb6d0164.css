@@ -298,8 +298,8 @@ button:visited { } /* Maybe less so */
     font-size:12px !important;
   }
 
-  .logo{
-    width: 80px !important;
+  #micro_svg{
+    width: 60px !important;
   }
 
   .fa{
