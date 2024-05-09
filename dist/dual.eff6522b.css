@@ -58,7 +58,7 @@ video{
 h1{
   color: white;
   font-weight: 800;
-  font-size: 8rem;
+  font-size: 8vw;
   text-transform: uppercase;
 }
 
@@ -66,7 +66,7 @@ h1{
 h3{
   color: white;
   font-weight: 800;
-  font-size: 4rem;
+  font-size: 3.325vw;
   text-transform: uppercase;
   line-height: 1.225em;
 }
@@ -74,7 +74,7 @@ h3{
 h4{
   color: white;
   font-weight: 200;
-  font-size: 1.725rem;
+  font-size: 3vwm;
   text-transform: uppercase;
   line-height: 1.525em;
 }
@@ -247,7 +247,7 @@ html.lenis, html.lenis body {
   transition: all .3s 1s ease-out;
 }
 
-#dual-intro{
+#dual{
   position:relative;
   width: 100%;
   height:100vh;
@@ -612,13 +612,14 @@ html.lenis, html.lenis body {
   height: 16em;
 }
 
-p{
-  font-size: 1vw;
-}
 
-h3{
-  font-size: 3.225vw;
-}
+
+
+
+
+
+@media (min-width: 800px){
+
 
 .hero-sec-p{
   display: flex;
@@ -665,9 +666,13 @@ h3{
 }
 
 
-@media (max-width: 800px) {
 
-.hero-block-slug {
+}
+
+
+@media (max-width: 799px) {
+
+.hero-block-slug{
   width: 100%;
   text-align: center;
 }
@@ -688,7 +693,7 @@ h3{
     align-content: center;
 }
 
-.hero-sec-p p {
+.hero-sec-p p{
   display: none;
 }
 
@@ -701,9 +706,17 @@ p{
   font-size: 4vw;
 }
 
-h3{
-  font-size: 7.225vw;
+h1{
+  font-size:13vw;
 }
+h3{
+  font-size: 7vw;
+}
+
+h4{
+  font-size: 4vw;
+}
+
 
 .flex-ctn-3{
   position: relative;
