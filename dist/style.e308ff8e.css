@@ -242,6 +242,18 @@ html.lenis, html.lenis body {
   transition: all .3s 1s ease-out;
 }
 
+.welcome-p{
+color: #FFF;
+text-align: center;
+text-shadow: 0px 4px 40px #1D69FF;
+font-family: Poppins;
+font-size: 3.225vw;
+font-style: normal;
+text-transform: uppercase;
+font-weight: 600;
+line-height: normal;
+}
+
 /*-------DESKTOP STYLES---------*/
 
 
@@ -954,7 +966,7 @@ align-items: center;
   align-items: center;
   align-content: center;
   justify-content: center;
-  height: 200vh;
+  height: 100vh;
   width: 100vw;
   overflow: hidden;
 }
@@ -1066,6 +1078,21 @@ align-items: center;
   display: none !important;
 }
 
+#contact{
+  display: flex;
+  height: 110vh;
+  width: 100vw;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+
+#detail-dual{
+height: 100vh;
+}
+
+
 }
 /*-------END STYLES---------*/
 
@@ -1075,6 +1102,17 @@ align-items: center;
 
 
 @media (max-width:799px){
+
+#contact{
+  display: flex;
+  height: 140vh;
+  width: 100vw;
+  padding: 0 0.125rem;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
 
 .dual-wrapper{
   display: flex;
