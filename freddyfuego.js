@@ -91,7 +91,7 @@ hero.to(".hero-title",{opacity:0,scale:1.8});
 
 const resin = gsap.timeline({
   scrollTrigger:{
-    scrub:1.2,
+    scrub:1.8,
     pin:true,
     ease:"none",
     trigger:"#freddy-story",

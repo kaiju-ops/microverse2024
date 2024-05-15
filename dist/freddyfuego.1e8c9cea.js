@@ -12539,7 +12539,7 @@ hero.to(".hero-title", {
 });
 var resin = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 1.2,
+    scrub: 1.8,
     pin: true,
     ease: "none",
     trigger: "#freddy-story",
@@ -12617,7 +12617,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "50147" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60289" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
