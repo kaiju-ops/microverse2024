@@ -181,13 +181,13 @@ scene6.to(".ml-02",{yPercent:-20}, 0);
 //     ease: "sine.inOut"
 // });
 
-gsap.to(".ml-03", {
-    duration: 1.5,
-    y: -20,
-    repeat: -1,
-    yoyo: true,
-    ease: "sine.inOut"
-});
+// gsap.to(".ml-03", {
+//     duration: 1.5,
+//     y: -20,
+//     repeat: -1,
+//     yoyo: true,
+//     ease: "sine.inOut"
+// });
 
 // gsap.to(".ml-bar", {
 //     duration: 1.5,
