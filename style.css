@@ -100,6 +100,22 @@ html.lenis, html.lenis body {
   }
 }
 
+#storerocket-widget {
+    font-size: 1rem;
+    min-height: 500px;
+    position: relative;
+    overflow: hidden;
+    visibility: visible !important;
+    width: 100%;
+    border: solid 1px #323232 !important;
+    background: #121212;
+    padding: 0;
+    text-align: left;
+    box-sizing: border-box;
+    font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
 .storerocket-result-website-link a{
     display: inline-block !important;
     font-size: 12px !important;
@@ -108,6 +124,179 @@ html.lenis, html.lenis body {
     background-color: #020202 !important;
     border-radius: 2px !important;
     padding: 3px 8px !important;
+}
+
+#storerocket-search {
+    position: relative;
+    height: 70px;
+    background: #121212 !important;
+    width: 100%;
+    padding: 14px 20px;
+    border-bottom: solid 1px #282828 !important;
+    z-index: 16;
+}
+
+#storerocket-widget .storerocket-query .storerocket-search-field {
+    font-weight: 600;
+    font-size: 13px;
+    line-height: normal;
+    height: 40px;
+    padding: 0 35px 0 35px;
+    border: none;
+    color: #eee!important;
+    background: #282828 !important;
+    width: 100%;
+}
+
+#storerocket-widget .storerocket-dropdown .storerocket-dropdown-item:hover {
+    background: #333 !important;
+}
+
+#storerocket-widget .storerocket-dropdown {
+    z-index: 500;
+    position: absolute;
+    margin-top: 5px;
+    top: 100%;
+    color: white !important;
+    background: #282828 !important;
+    padding: 6px 10px;
+    box-shadow: 0 8px 17px rgba(0, 0, 0, .1);
+    border-radius: 2px;
+    min-width: 180px;
+    opacity: 0;
+    pointer-events: none !important;
+    transform: scale(.95);
+    transition-property: transform, opacity;
+    transition-duration: .25s;
+}
+
+.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip {
+    align-self: center;
+    border-bottom: none;
+    border-top-color: #282828 !important;
+}
+
+.mapboxgl-popup-content {
+    position: relative;
+    color: white;
+    background: #282828 !important;
+    border-radius: 3px;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 15%);
+    padding: 15px 20px 15px;
+    pointer-events: auto;
+}
+
+.storerocket-popup-name {
+    color: #fff !important;
+    display: block;
+    font-size: 15px;
+    line-height: 24px;
+    font-weight: 600;
+    padding-right: 60px;
+}
+
+.storerocket-popup-address {
+    margin-top: 10px;
+    margin-bottom: 8px;
+    display: block;
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 300;
+    color: #fff !important;
+}
+
+.storerocket-popup-buttons-get-directions {
+    color: #c6c6c6 !important;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.storerocket-popup-phone, .storerocket-popup-email, .storerocket-popup-url {
+    font-weight: 500;
+    color: #fff !important;
+    font-size: 13px;
+}
+
+.storerocket-spinner-ripple {
+    text-decoration: none;
+    color: #fff;
+    width: 6px;
+    height: 6px;
+    background: #2ea2f6 !important;
+    margin: 0 auto;
+    border-radius: 9999px;
+    -webkit-animation: ripple 1s linear infinite;
+    animation: ripple 1s linear infinite;
+}
+
+#storerocket-widget .storerocket-radius-button, #storerocket-widget .storerocket-filters-button, #storerocket-widget .storerocket-submit-location-button {
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    padding: 0 15px;
+    font-weight: 500;
+    color: #d4d3d3 !important;
+    background: #282828 !important;
+    border: none;
+    outline: none !important;
+    font-size: 13px;
+}
+
+#storerocket-panel {
+    overflow: hidden !important;
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 35%;
+    float: left;
+    background: #121212 !important;
+    z-index: 14;
+    min-height: 500px;
+    box-shadow: 6px 0 42px rgba(0, 0, 0, 0.1);
+}
+
+.storerocket-result {
+    overflow: hidden;
+    padding: 15px 30px 15px 15px;
+    position: relative;
+    cursor: pointer;
+    background: #282828 !important;
+    box-shadow: 0 7px 15px 0 rgba(0, 0, 0, 0.03);
+    border-radius: 3px;
+    margin: 10px 0;
+    display: flex;
+}
+
+.storerocket-result-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #d4d3d3 !important;
+}
+
+.storerocket-result-address {
+    margin-top: 10px;
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 300;
+    color: #b3b3b3 !important;
+}
+
+.storerocket-result-phone {
+    margin-top: 10px;
+    font-size: 12px;
+    line-height: normal;
+    font-weight: 300;
+    color: #b3b3b3 !important;
+}
+
+#storerocket-widget .storerocket-result-website-link {
+    display: inline-block;
+    font-size: 12px;
+    color: #fff;
+    font-weight: 600;
+    background-color: #007bff !important;
+    border-radius: 2px;
+    padding: 3px 8px;
 }
 
 /* Preloader

@@ -171,7 +171,7 @@ button:visited { } /* Maybe less so */
   backdrop-filter: blur(0px);
   transition: 0.5s;
   clip-path: polygon(0 0, 0 125px, 100% 125px, 100% 0);
-  z-index: 8;
+  z-index: 1000;
 }
 
 .container:hover{

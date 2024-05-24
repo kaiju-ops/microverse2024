@@ -363,17 +363,21 @@
 }
 
 .bs-img-1{
+  position: absolute;
   width: 50%;
+  z-index: 1;
 }
 
 .bs-img-2{
   position: absolute;
-  width: 60%;
+  width: 90vh;
+  z-index: 2;
 }
 
 .bs-img-3{
   position: absolute;
   width: 50vh;
+  z-index: 3;
 }
 
 .aa-img-1{

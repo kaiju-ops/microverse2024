@@ -12618,80 +12618,89 @@ quick.from(".qs-img-3", {
 }), 0;
 var quick2 = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 1.2,
+    scrub: 6,
     pin: true,
     ease: "none",
     trigger: "#quickstrike-block",
     start: "top top",
-    end: "bottom +=100"
+    end: "+=3000"
   }
 });
 quick2.from("#quickstrike-block", {
   opacity: 0,
-  duration: 1
+  duration: 2
 });
 quick2.from(".block-lr", {
   opacity: 0,
   y: 100,
-  stagger: 0.2
+  stagger: 0.2,
+  duration: 2
 });
 quick2.from(".block-lr-2", {
   opacity: 0,
-  y: 100
+  y: 100,
+  duration: 2
 });
 quick2.to(".lr-wrapper", {
   opacity: 0,
-  y: 100
+  y: 100,
+  duration: 2
 });
 quick2.from(".block-video", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 });
 quick2.from(".block-video-p", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 });
 quick2.to(".block-video", {
-  duration: 1
+  duration: 2
 });
 quick2.to("#quickstrike-block", {
   opacity: 0,
-  duration: 1
+  duration: 2
 });
 var quick3 = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 1.2,
+    scrub: 4,
     pin: true,
     ease: "none",
     trigger: "#qs-section-01",
     start: "top top",
-    end: "100%"
+    end: "+=3000"
   }
 });
 quick3.from(".qs-vid-1", {
   opacity: 0,
-  duration: 1
+  duration: 2
 });
 quick3.from(".qs-section-header", {
   opacity: 0,
-  duration: 1
+  duration: 2
 });
 quick3.from(".qs-section-p", {
   opacity: 0,
-  y: 100
+  y: 100,
+  duration: 2
 });
 quick3.from(".qs-vid-2", {
   opacity: 0,
-  y: 100
+  y: 100,
+  duration: 2
 });
 quick2.to(".qs-vid-2", {
-  duration: 1
+  duration: 2
 });
 quick3.from(".qs-vid-3", {
   opacity: 0,
-  y: 100
+  y: 100,
+  duration: 2
 });
 quick3.from(".qs-vid-4", {
   opacity: 0,
-  y: 100
+  y: 100,
+  duration: 2
 });
 var quick4 = _gsap.gsap.timeline({
   scrollTrigger: {
@@ -12741,47 +12750,47 @@ quick4.to(".df-content-1", {
 });
 var quick5 = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 1.2,
+    scrub: 4,
     pin: true,
     ease: "none",
     trigger: ".bs-content-1",
     start: "top top",
-    end: "bottom +=500"
+    end: "+=1000"
   }
 });
 quick5.to(".bs-img-1", {
   scale: 0.5,
-  duration: 1
+  duration: 2
 });
 quick5.from(".bs-img-2", {
   opacity: 0,
-  duration: 1
+  duration: 4
 });
 quick5.to(".bs-img-1", {
   opacity: 0,
-  duration: 1
+  duration: 2
 });
 quick5.from(".bs-img-3", {
   opacity: 0,
-  duration: 1
+  duration: 2
 });
 quick5.to(".bs-img-2", {
   opacity: 0,
-  duration: 1
+  duration: 2
 }, "-=1");
 var quick6 = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 1.2,
+    scrub: 2,
     pin: true,
     ease: "none",
     trigger: "#qs-highlight-2",
-    start: "top 35%",
-    end: "bottom bottom"
+    start: "top top",
+    end: "bottom +=100"
   }
 });
 quick6.from(".qs-content-img-6", {
   opacity: 0,
-  duration: 1
+  duration: 2
 });
 var quick7 = _gsap.gsap.timeline({
   scrollTrigger: {
@@ -12912,7 +12921,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "57364" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60526" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
