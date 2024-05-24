@@ -804,7 +804,6 @@ gap: 1rem;
   align-items: center;
   overflow: hidden;
   pointer-events: none;
-  text-align: center;
   background-position: center;
   background-size: cover;
   background-image: url("/6544097.2b39cd26.jpg");
@@ -832,6 +831,11 @@ gap: 1rem;
   background:black;
   border-radius:1.875rem;
   border: 1px solid #2f2a2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: center;
+  flex-wrap:wrap ;
 }
 
 .gif-container img{
@@ -1062,8 +1066,9 @@ gap: 1rem;
   flex-direction: row;
   flex-wrap:wrap;
   width: 100vw;
-  padding: 0 2rem;
+  padding: 0 4rem;
   gap: .725rem;
+  align-items: center;
 }
 
 .column{

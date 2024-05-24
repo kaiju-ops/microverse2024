@@ -1005,6 +1005,8 @@ align-items: center;
 .mainline-battery{
   display: flex;
   justify-content: center;
+  align-items: center;
+  color: white;
   height: 100vh;
 }
 
@@ -1286,6 +1288,23 @@ align-items: center;
 
 #detail-dual{
 height: 100vh;
+}
+
+.row{
+  display: flex;
+  flex-direction: row;
+  flex-wrap:wrap;
+  width: 100vw;
+  padding: 0 2rem;
+  gap: .725rem;
+}
+
+.column{
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex:1;
+  gap: .725rem;
 }
 
 

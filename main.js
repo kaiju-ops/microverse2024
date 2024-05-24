@@ -130,6 +130,8 @@ class MyHeader extends HTMLElement {
                     <div class="link"><a href="quickstrike.html">quickstrike</a></div>
                     <div class="link"><a href="liveresin.html">live resin</a></div>
                     <div class="link"><a href="dual.html">dual</a></div>
+                    <div class="link"><a href="index.html#contact">contact</a></div>
+                    <div class="link"><a href="index.html#map">Find us</a></div>
                 </div>
             </div>
              <div class="discover item">
