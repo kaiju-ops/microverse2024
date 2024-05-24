@@ -130,8 +130,6 @@ class MyHeader extends HTMLElement {
                     <div class="link"><a href="quickstrike.html">quickstrike</a></div>
                     <div class="link"><a href="liveresin.html">live resin</a></div>
                     <div class="link"><a href="dual.html">dual</a></div>
-                    <div class="link"><a href="index.html#contact">contact</a></div>
-                    <div class="link"><a href="index.html#map">Find us</a></div>
                 </div>
             </div>
              <div class="discover item">
@@ -155,11 +153,11 @@ class MyHeader extends HTMLElement {
             <div class="connect item">
                 <div class="col-3"><p class = "discover-p" >// &nbsp;&nbsp; connect</p></div>
                 <div class="col-2">
-                    <span class="link" ><a href="#">twitter</a></span>
+                     <span class="link" ><a href="index.html#contact">contact</a></span>
                     <span class="discover-p" >&nbsp;/&nbsp;</span>
-                    <span class="link" ><a href="https://www.instagram.com/microbar.us/">instagram</a></span>
+                    <span class="link" ><a href="index.html#map">find us</a></span>
                     <span class="discover-p" >&nbsp;/&nbsp;</span>
-                    <span class="link" ><a href="#">youtube</a></span>
+                    <span class="link" ><a target=”_blank” href="https://www.instagram.com/microbar.us/">instagram</a></span>
                 </div>
             </div>
             <div class="legal item">
