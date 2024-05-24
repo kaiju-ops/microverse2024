@@ -979,7 +979,8 @@ overflow: hidden;
 display: flex;
 position: absolute;
 z-index: 2;
-width: 90%;
+width: 50vw;
+gap: 2rem;
 height: 100%;
 flex-direction: column;
 flex-wrap: nowrap;
@@ -999,6 +1000,12 @@ align-items: center;
   overflow: hidden;
   pointer-events: none;
 
+}
+
+.mainline-battery{
+  display: flex;
+  justify-content: center;
+  height: 100vh;
 }
 
 .ml-01{
@@ -1026,7 +1033,7 @@ align-items: center;
 }
 .ml-04{
   position: absolute;
-  top: 70%;
+  top: 60%;
   left: 50%;
   transform: translate(-50%, -50%);
   pointer-events: none;
