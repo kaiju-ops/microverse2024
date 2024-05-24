@@ -875,7 +875,6 @@ gap: 1rem;
   align-items: center;
   overflow: hidden;
   pointer-events: none;
-  text-align: center;
   background-position: center;
   background-size: cover;
   background-image: url("/000LG.4ba60000.jpg");
@@ -923,10 +922,9 @@ gap: 1rem;
   align-items: center;
   overflow: hidden;
   pointer-events: none;
-  text-align: center;
   background-position: center;
   background-size: cover;
-  background-image: url("/freddy-01.2a9b8d30.png");
+  background-image: url("/000LG.4ba60000.jpg");
 }
 
 #fullspec-story{
@@ -939,10 +937,9 @@ gap: 1rem;
   align-items: center;
   overflow: hidden;
   pointer-events: none;
-  text-align: center;
   background-position: center;
   background-size: cover;
-  background-image: url("/fullspec-01.9c34c3d4.png");
+  background-image: url("/000LG.4ba60000.jpg");
 }
 /*#liveresin-block:after {
   content: "";

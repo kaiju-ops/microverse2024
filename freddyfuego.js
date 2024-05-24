@@ -85,38 +85,38 @@ const hero = gsap.timeline({
   },
 });
 
-hero.to(".hero-title",{opacity:0,scale:1.8});
+hero.to(".hero-title",{opacity:0, y:200});
 
 
 
 const resin = gsap.timeline({
   scrollTrigger:{
-    scrub:1.8,
+    scrub:3,
     pin:true,
     ease:"none",
     trigger:"#freddy-story",
     start:"top top",
-    end:"bottom +=100",
+    end:"+=3000",
   },
 });
 
-resin.from("#freddy-story",{opacity:0,duration:1});
-resin.from(".block-lr",{opacity:0, y:100, stagger:0.2});
-resin.from(".block-lr-2",{opacity:0, y:100,});
-resin.to(".lr-wrapper",{opacity:0, y:100,});
-resin.from(".block-video",{opacity:0,});
-resin.to(".block-video",{duration:1});
+resin.from("#freddy-story",{opacity:0,duration:2});
+resin.from(".block-lr",{opacity:0, y:100, stagger:0.2,duration:2});
+resin.from(".block-lr-2",{opacity:0, y:100,duration:2});
+resin.to(".lr-wrapper",{opacity:0, y:100,duration:2});
+resin.from(".block-video",{opacity:0,duration:2});
+resin.to(".block-video",{duration:2});
 
 const resin3 = gsap.timeline({
   scrollTrigger:{
     pin:true,
-    scrub:1.6,
+    scrub:3,
     trigger:"#lr-section-03",
     start:"top top",
-    end:"bottom top",
+    end:"+=3000",
   },
 });
 
-resin3.from("#lr-section-03",{opacity:0,}, 0);
-resin3.from(".lr-img-2",{opacity:0, y:100, ease:"none"});
-resin3.to("#lr-section-03",{opacity:0, duration:1, ease:"none"});
+resin3.from("#lr-section-03",{opacity:0,duration:2}, 0);
+resin3.from(".lr-img-2",{opacity:0, y:100, ease:"none",duration:2});
+resin3.to("#lr-section-03",{opacity:0, duration:1, ease:"none",duration:2});

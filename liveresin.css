@@ -875,7 +875,6 @@ gap: 1rem;
   align-items: center;
   overflow: hidden;
   pointer-events: none;
-  text-align: center;
   background-position: center;
   background-size: cover;
   background-image: url("assets/000LG.jpg");
@@ -923,10 +922,9 @@ gap: 1rem;
   align-items: center;
   overflow: hidden;
   pointer-events: none;
-  text-align: center;
   background-position: center;
   background-size: cover;
-  background-image: url("assets/freddy-01.png");
+  background-image: url("assets/000LG.jpg");
 }
 
 #fullspec-story{
@@ -939,10 +937,9 @@ gap: 1rem;
   align-items: center;
   overflow: hidden;
   pointer-events: none;
-  text-align: center;
   background-position: center;
   background-size: cover;
-  background-image: url("assets/fullspec-01.png");
+  background-image: url("assets/000LG.jpg");
 }
 /*#liveresin-block:after {
   content: "";

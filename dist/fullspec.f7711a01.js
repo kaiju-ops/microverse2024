@@ -12469,8 +12469,10 @@ var _ScrollToPlugin = require("gsap/ScrollToPlugin");
 var _EaselPlugin = require("gsap/EaselPlugin");
 var _highway = _interopRequireDefault(require("@dogstudio/highway"));
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-// Import Highway
-
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); } // Import Highway
 _gsap.gsap.registerPlugin(_ScrollTrigger.ScrollTrigger, _ScrollToPlugin.ScrollToPlugin, _EaselPlugin.EaselPlugin);
 
 // For Live Projects
@@ -12527,10 +12529,10 @@ _gsap.gsap.from(".phat1", {
 });
 var hero = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 1,
+    scrub: 2,
     trigger: "#phat-panda-hero",
     start: "top top",
-    end: "bottom 50%"
+    end: "+=1000"
   }
 });
 hero.to(".hero-title", {
@@ -12539,59 +12541,65 @@ hero.to(".hero-title", {
 });
 var resin = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 1.2,
+    scrub: 2,
     pin: true,
     ease: "none",
     trigger: "#fullspec-story",
     start: "top top",
-    end: "bottom +=100"
+    end: "+=1000"
   }
 });
 resin.from("#fullspec-story", {
   opacity: 0,
-  duration: 1
+  duration: 2
 });
 resin.from(".block-lr", {
   opacity: 0,
   y: 100,
-  stagger: 0.2
+  stagger: 0.2,
+  duration: 2
 });
 resin.from(".block-lr-2", {
   opacity: 0,
-  y: 100
+  y: 100,
+  duration: 2
 });
 resin.to(".lr-wrapper", {
   opacity: 0,
-  y: 100
+  y: 100,
+  duration: 2
 });
 resin.from(".block-video", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 });
 resin.to(".block-video", {
-  duration: 1
+  duration: 2
 });
 var resin3 = _gsap.gsap.timeline({
   scrollTrigger: {
     pin: true,
-    scrub: 1.6,
+    scrub: 3,
     trigger: "#lr-section-03",
     start: "top top",
-    end: "bottom top"
+    end: "+=3000"
   }
 });
 resin3.from("#lr-section-03", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 }, 0);
 resin3.from(".lr-img-2", {
   opacity: 0,
   y: 100,
-  ease: "none"
+  ease: "none",
+  duration: 2
 });
-resin3.to("#lr-section-03", {
+resin3.to("#lr-section-03", _defineProperty({
   opacity: 0,
   duration: 1,
   ease: "none"
-});
+}, "duration", 2));
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12617,7 +12625,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60526" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "57038" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

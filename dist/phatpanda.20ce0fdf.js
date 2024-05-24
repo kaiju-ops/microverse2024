@@ -12527,10 +12527,10 @@ _gsap.gsap.from(".phat1", {
 });
 var hero = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 1,
+    scrub: 2,
     trigger: "#phat-panda-hero",
     start: "top top",
-    end: "bottom +=100"
+    end: "+=1000"
   }
 });
 hero.to(".hero-title", {
@@ -12557,10 +12557,10 @@ resin.from(".block-lr", {
 var resin2 = _gsap.gsap.timeline({
   scrollTrigger: {
     pin: true,
-    scrub: 1.6,
+    scrub: 3,
     trigger: "#lr-section-03",
     start: "top top",
-    end: "bottom top"
+    end: "+=3000"
   }
 });
 resin2.from("#lr-section-03", {
@@ -12574,14 +12574,14 @@ resin2.fromTo(".lr-p-3", {
   scale: 1,
   y: 0,
   ease: "none",
-  duration: 1
+  duration: 2
 });
 resin2.to(".lr-p-3", {
   duration: 1
 }, 0);
 resin2.to(".lr-p-3", {
   opacity: 0,
-  duration: 1
+  duration: 2
 });
 resin2.to(".bg-img-2", {
   opacity: 0
@@ -12593,7 +12593,7 @@ resin2.from(".bg-img-3", {
 resin2.from(".lr-img-1", {
   opacity: 0,
   y: 100,
-  duration: 1,
+  duration: 2,
   ease: "none"
 });
 resin2.from(".lr-img-2", {
@@ -12604,7 +12604,7 @@ resin2.from(".lr-img-2", {
 resin2.to(".lr-img-1", {
   opacity: 0,
   y: -100,
-  duration: 1,
+  duration: 2,
   ease: "none"
 });
 resin2.from(".bg-img-4", {
@@ -12614,13 +12614,13 @@ resin2.from(".bg-img-4", {
 resin2.from(".lr-img-3", {
   opacity: 0,
   y: 100,
-  duration: 1,
+  duration: 2,
   ease: "none"
 });
 resin2.to(".lr-img-3", {
   opacity: 0,
   y: -100,
-  duration: 1,
+  duration: 2,
   ease: "none"
 });
 resin2.from(".bg-img-5", {
@@ -12663,7 +12663,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60526" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "65521" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
