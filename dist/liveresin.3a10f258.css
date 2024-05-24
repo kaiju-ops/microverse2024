@@ -1076,6 +1076,10 @@ gap: 1rem;
   gap: .725rem;
 }
 
+.center{
+  align-items: center;
+}
+
 }
 
 /* --------------------- MOBILE STYLES -------------------- */
