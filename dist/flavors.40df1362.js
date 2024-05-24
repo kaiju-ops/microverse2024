@@ -12578,31 +12578,38 @@ var sec2 = _gsap.gsap.timeline({
     ease: "power2.inOut",
     trigger: "#pink-sec2",
     start: "top top",
-    end: "bottom 100%"
+    end: "+=3000"
   }
 });
 sec2.from(".pink-wrapper-text", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 });
 sec2.from(".pl-02", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 });
 sec2.to(".pink-wrapper-text", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 });
 sec2.from(".pink-wrapper-text", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 });
 sec2.to(".pl-02", {
   x: -400,
   rotate: 25,
-  scale: 1.1
+  scale: 1.1,
+  duration: 2
 }, "-=1");
 sec2.from(".pink-wrapper-text-2", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 });
 sec2.to("#pink-sec2", {
-  opacity: 0
+  opacity: 0,
+  duration: 2
 });
 var sec3 = _gsap.gsap.timeline({
   scrollTrigger: {
@@ -12720,7 +12727,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "51781" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62252" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

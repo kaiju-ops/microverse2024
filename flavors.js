@@ -112,17 +112,17 @@ const sec2 = gsap.timeline({
     ease: "power2.inOut",
     trigger:"#pink-sec2",
     start:"top top",
-    end:"bottom 100%",
+    end:"+=3000",
   },
 });
 
-sec2.from(".pink-wrapper-text",{opacity:0},);
-sec2.from(".pl-02",{opacity:0},);
-sec2.to(".pink-wrapper-text",{opacity:0},);
-sec2.from(".pink-wrapper-text",{opacity:0},);
-sec2.to(".pl-02",{x:-400, rotate:25, scale:1.1},"-=1");
-sec2.from(".pink-wrapper-text-2", {opacity:0,},);
-sec2.to("#pink-sec2", {opacity:0,},);
+sec2.from(".pink-wrapper-text",{opacity:0,duration:2},);
+sec2.from(".pl-02",{opacity:0,duration:2},);
+sec2.to(".pink-wrapper-text",{opacity:0,duration:2},);
+sec2.from(".pink-wrapper-text",{opacity:0,duration:2},);
+sec2.to(".pl-02",{x:-400, rotate:25, scale:1.1,duration:2},"-=1");
+sec2.from(".pink-wrapper-text-2", {opacity:0,duration:2},);
+sec2.to("#pink-sec2", {opacity:0,duration:2},);
 
 const sec3 = gsap.timeline({
   scrollTrigger:{

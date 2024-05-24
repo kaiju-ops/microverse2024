@@ -12529,15 +12529,15 @@ _gsap.gsap.from(".phat1", {
 });
 var hero = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 2,
+    scrub: 1,
     trigger: "#phat-panda-hero",
     start: "top top",
-    end: "+=1000"
+    end: "bottom 50%"
   }
 });
 hero.to(".hero-title", {
   opacity: 0,
-  scale: 1.8
+  y: 200
 });
 var resin = _gsap.gsap.timeline({
   scrollTrigger: {
@@ -12625,7 +12625,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "57038" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62252" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
