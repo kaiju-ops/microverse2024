@@ -63,7 +63,7 @@ const dual2 = gsap.timeline({
     ease:"none",
     trigger:"#dual-sec-3",
     start:"top top",
-    end:"bottom 35%",
+    end:"+=3000",
   },
 });
 
@@ -98,7 +98,7 @@ const dual3 = gsap.timeline({
     ease:"none",
     trigger:"#dual-sec-4",
     start:"top top",
-    end:"bottom 35%%",
+    end:"+=3000",
   },
 });
 
@@ -122,7 +122,7 @@ const dual4 = gsap.timeline({
     ease:"none",
     trigger:"#dual-sec-5",
     start:"top top",
-    end:"bottom 35%%",
+    end:"+=3000",
   },
 });
 
@@ -147,7 +147,7 @@ const dual5 = gsap.timeline({
     ease:"none",
     trigger:"#dual-sec-6",
     start:"top top",
-    end:"bottom 35%%",
+    end:"+=3000",
   },
 });
 
@@ -190,7 +190,7 @@ const dual2 = gsap.timeline({
     ease:"none",
     trigger:"#dual-sec-3",
     start:"top top",
-    end:"bottom 35%",
+    end:"+=3000",
   },
 });
 
@@ -224,7 +224,7 @@ const dual3 = gsap.timeline({
     ease:"none",
     trigger:"#dual-sec-4",
     start:"top top",
-    end:"bottom 35%%",
+    end:"+=3000",
   },
 });
 
@@ -248,7 +248,7 @@ const dual4 = gsap.timeline({
     ease:"none",
     trigger:"#dual-sec-5",
     start:"top top",
-    end:"bottom 35%%",
+    end:"+=3000",
   },
 });
 
@@ -273,7 +273,7 @@ const dual5 = gsap.timeline({
     ease:"none",
     trigger:"#dual-sec-6",
     start:"top top",
-    end:"bottom 35%%",
+    end:"+=3000",
   },
 });
 

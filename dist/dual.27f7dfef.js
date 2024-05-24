@@ -12518,7 +12518,7 @@ mm.add("(min-width: 800px)", function () {
       ease: "none",
       trigger: "#dual-sec-3",
       start: "top top",
-      end: "bottom 35%"
+      end: "+=3000"
     }
   });
 
@@ -12581,7 +12581,7 @@ mm.add("(min-width: 800px)", function () {
       ease: "none",
       trigger: "#dual-sec-4",
       start: "top top",
-      end: "bottom 35%%"
+      end: "+=3000"
     }
   });
   dual3.from("#dual-sec-4", {
@@ -12635,7 +12635,7 @@ mm.add("(min-width: 800px)", function () {
       ease: "none",
       trigger: "#dual-sec-5",
       start: "top top",
-      end: "bottom 35%%"
+      end: "+=3000"
     }
   });
   dual4.from("#dual-sec-5", {
@@ -12692,7 +12692,7 @@ mm.add("(min-width: 800px)", function () {
       ease: "none",
       trigger: "#dual-sec-6",
       start: "top top",
-      end: "bottom 35%%"
+      end: "+=3000"
     }
   });
   dual5.from("#dual-sec-6", {
@@ -12765,7 +12765,7 @@ mm.add("(max-width: 799px)", function () {
       ease: "none",
       trigger: "#dual-sec-3",
       start: "top top",
-      end: "bottom 35%"
+      end: "+=3000"
     }
   });
 
@@ -12828,7 +12828,7 @@ mm.add("(max-width: 799px)", function () {
       ease: "none",
       trigger: "#dual-sec-4",
       start: "top top",
-      end: "bottom 35%%"
+      end: "+=3000"
     }
   });
   dual3.from("#dual-sec-4", {
@@ -12882,7 +12882,7 @@ mm.add("(max-width: 799px)", function () {
       ease: "none",
       trigger: "#dual-sec-5",
       start: "top top",
-      end: "bottom 35%%"
+      end: "+=3000"
     }
   });
   dual4.from("#dual-sec-5", {
@@ -12939,7 +12939,7 @@ mm.add("(max-width: 799px)", function () {
       ease: "none",
       trigger: "#dual-sec-6",
       start: "top top",
-      end: "bottom 35%%"
+      end: "+=3000"
     }
   });
   dual5.from("#dual-sec-6", {
@@ -13009,7 +13009,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "63990" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "63460" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
