@@ -613,14 +613,13 @@ html.lenis, html.lenis body {
   height: 16em;
 }
 
-#dual-prod{
+.dual-battery{
   display: flex;
-  align-items: center;
-  align-content: center;
   justify-content: center;
+  align-items: center;
+  color: white;
+  overflow: clip;
   height: 100vh;
-  width: 100vw;
-  overflow: hidden;
 }
 
 #dual-prod h3{
@@ -637,8 +636,8 @@ html.lenis, html.lenis body {
   flex-direction: row;
   flex-wrap:wrap;
   width: 100vw;
+  padding: 0 2rem;
   gap: .725rem;
-  align-items: center;
 }
 
 .column{
@@ -646,12 +645,24 @@ html.lenis, html.lenis body {
   flex-direction: column;
   flex-basis: 100%;
   flex:1;
-  gap: .725rem;
+  gap: 1.325rem;
 }
 
+.center{
+  align-items: center;
+}
+
+.dual-battery-img-1{
+  width: 1000px;
+  position: relative;
+  bottom: -200px;
+}
+
+.dual-battery-img-2{
+  width: 850px;
+}
 
 @media (min-width: 800px){
-
 
 .hero-sec-p{
   display: flex;
@@ -702,6 +713,52 @@ html.lenis, html.lenis body {
 
 
 @media (max-width: 799px) {
+
+.pd-sm{
+  padding-top:8rem;
+}
+
+.center{
+  align-items: center;
+}
+
+.dual-battery{
+  display: flex;
+  color: white;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  overflow: clip;
+}
+
+
+.dual-battery-img-1{
+  width: 500px;
+  position: relative;
+}
+
+.dual-battery-img-2{
+  width: 100vw;
+}
+
+.column{
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex:1;
+  gap: .325rem;
+}
+
+.row {
+  display: flex;
+  align-content: center;
+  width: 100vw;
+  padding: 0 2rem;
+  gap: .725rem;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
 
 .hero-block-slug{
   width: 100%;
