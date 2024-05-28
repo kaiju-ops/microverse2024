@@ -990,7 +990,7 @@ align-items: center;
 }
 
 #mainline-spec{
-  height: 250vh;
+  height: 240vh;
   width: 100vw;
   position: relative;
   display: flex;
@@ -1000,14 +1000,6 @@ align-items: center;
   overflow: hidden;
   pointer-events: none;
 
-}
-
-.mainline-battery{
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: white;
-  height: 100vh;
 }
 
 .ml-01{
@@ -1323,6 +1315,25 @@ height: 100vh;
   align-items: center;
 }
 
+.mainline-battery{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  height: 100vh;
+  overflow: clip;
+}
+
+.mainline-battery-img-1{
+  width: 600px;
+  position: relative;
+  bottom: -300px;
+}
+
+.mainline-battery-img-2{
+  width: 600px;
+}
+
 }
 /*-------END STYLES---------*/
 
@@ -1332,6 +1343,57 @@ height: 100vh;
 
 
 @media (max-width:799px){
+
+.pd-sm{
+  margin-top:4rem;
+}
+
+.pd-sm-bm{
+  margin-bottom:4rem;
+}
+
+.center{
+  align-items: center;
+}
+
+.mainline-battery{
+  display: flex;
+  color: white;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  overflow: clip;
+}
+
+
+.mainline-battery-img-1{
+  width: 320px;
+  position: relative;
+  bottom: 0;
+}
+
+.mainline-battery-img-2{
+  width: 100%;
+}
+
+.column{
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex:1;
+  gap: 1.325rem;
+}
+
+.row {
+  display: flex;
+  align-content: center;
+  width: 100vw;
+  padding: 0 1rem;
+  gap: .725rem;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
 
 #contact{
   display: flex;
@@ -2018,7 +2080,7 @@ align-items: center;
 }
 
 #mainline-spec{
-  height: 200vh;
+  height: 100vh;
   width: 100vw;
   position: relative;
   display: flex;
@@ -2035,7 +2097,7 @@ align-items: center;
   top: 0;
   left: 0;
   width: 100%;
-  height: 160vh;
+  height: 90vh;
   object-fit: cover;
   pointer-events: none;
 }
@@ -2060,16 +2122,12 @@ align-items: center;
 .mainline-wrapper{
   position: absolute;
   bottom: 0;
-  height: 50vh;
+  height: 45vh;
   width: 100vw;
 }
 
 .ml-04{
-  position: absolute;
-  top: 0;
-  left: 50%;
   width: 100vw;
-  transform: translate(-50%, -50%);
   pointer-events: none;
 }
 
@@ -2102,7 +2160,7 @@ align-items: center;
 
 
 #mainline-grid{
-  height: 1020vh;
+  height: 1050vh;
   width: 100vw;
   display: flex;
   grid-template-columns: 1fr;

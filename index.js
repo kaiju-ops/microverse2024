@@ -173,6 +173,18 @@ scene6.to(".ml-03",{yPercent:-28, rotate:10, scale:0.9}, 0)
 scene6.from("#mainline-spec",{opacity:0,}, 0);
 scene6.to(".ml-02",{yPercent:-20}, 0);
 
+
+const details = gsap.timeline({
+  scrollTrigger:{
+    scrub:2,
+    trigger:"#mainline-airflow",
+    start:"top top",
+    end:"+=500",
+  },
+});
+
+details.from(".row",{opacity:0, y:200,stagger:0.5,duration:2}); 
+
 // gsap.to(".ml-04", {
 //     duration: 1.5,
 //     y: -20,

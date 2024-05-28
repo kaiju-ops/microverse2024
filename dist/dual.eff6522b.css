@@ -715,7 +715,7 @@ html.lenis, html.lenis body {
 @media (max-width: 799px) {
 
 .pd-sm{
-  padding-top:4rem;
+  margin-top:4rem;
 }
 
 .center{

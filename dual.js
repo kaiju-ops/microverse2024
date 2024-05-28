@@ -290,3 +290,15 @@ dual5.from(".dual-6-ca",{opacity:0, duration:1},);
 
 
 });
+
+
+const details = gsap.timeline({
+  scrollTrigger:{
+    scrub:2,
+    trigger:".dual-battery",
+    start:"top top",
+    end:"+=500",
+  },
+});
+
+details.from(".row",{opacity:0, y:200,stagger:0.5,duration:2}); 

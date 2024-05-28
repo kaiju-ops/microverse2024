@@ -12694,6 +12694,20 @@ scene6.from("#mainline-spec", {
 scene6.to(".ml-02", {
   yPercent: -20
 }, 0);
+var details = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 2,
+    trigger: "#mainline-airflow",
+    start: "top top",
+    end: "+=500"
+  }
+});
+details.from(".row", {
+  opacity: 0,
+  y: 200,
+  stagger: 0.5,
+  duration: 2
+});
 
 // gsap.to(".ml-04", {
 //     duration: 1.5,
@@ -12743,7 +12757,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "59611" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "53071" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
