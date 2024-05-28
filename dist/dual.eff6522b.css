@@ -715,7 +715,7 @@ html.lenis, html.lenis body {
 @media (max-width: 799px) {
 
 .pd-sm{
-  padding-top:8rem;
+  padding-top:4rem;
 }
 
 .center{
@@ -725,7 +725,7 @@ html.lenis, html.lenis body {
 .dual-battery{
   display: flex;
   color: white;
-  height: 100vh;
+  height: 120vh;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
@@ -734,8 +734,9 @@ html.lenis, html.lenis body {
 
 
 .dual-battery-img-1{
-  width: 500px;
+  width: 800px;
   position: relative;
+  bottom: 0;
 }
 
 .dual-battery-img-2{
@@ -747,14 +748,14 @@ html.lenis, html.lenis body {
   flex-direction: column;
   flex-basis: 100%;
   flex:1;
-  gap: .325rem;
+  gap: 1.325rem;
 }
 
 .row {
   display: flex;
   align-content: center;
   width: 100vw;
-  padding: 0 2rem;
+  padding: 0 1rem;
   gap: .725rem;
   flex-direction: column;
   flex-wrap: wrap;
