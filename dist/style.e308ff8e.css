@@ -443,18 +443,58 @@ font-weight: 600;
 line-height: normal;
 }
 
+/*.column{
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex:1;
+  gap: 1.325rem;
+}
+
+.row {
+  display: flex;
+  align-content: center;
+  width: 100vw;
+  padding: 0 1rem;
+  gap: .725rem;
+  flex-direction: column;
+  flex-wrap: wrap;
+}*/
+
 /*-------DESKTOP STYLES---------*/
 
 
 @media (min-width:800px){
 
 
+/*.column{
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex:1;
+  gap: 1.325rem;
+}
+
+.row {
+  display: flex;
+  align-content: center;
+  width: 100vw;
+  padding: 0 1rem;
+  gap: .725rem;
+  flex-direction: column;
+  flex-wrap: wrap;
+}*/
+
+
 .wrapper{
   bottom: 0;
+  width: 98vw;
   position: absolute;
   z-index: 1;
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  align-content: center;
   pointer-events: none;
 }
 

@@ -115,7 +115,7 @@ class MyHeader extends HTMLElement {
 </svg></a>
 </div>
             <div class="logo-bar">
-                <div class="tagline"><button class = "menu" ><a href="https://www.instagram.com/microbar.us/"><i class="fa fa-instagram" style="font-size:36px; color:white;"></i></a></button></div>
+                <div class="tagline"><button class = "menu" ><a target = "_blank" href="https://www.instagram.com/microbar.us/"><i class="fa fa-instagram" style="font-size:36px; color:white;"></i></a></button></div>
                 <div class="toggle"><button class = "menu" ><i class="fa fa-bars" style="font-size:36px;color:white;"></i></button></div>
             </div>
         </div>
