@@ -828,9 +828,6 @@ gap: 1rem;
 .gif-container{
   width: 41.5625rem;
   height: 20.375rem;
-  background:black;
-  border-radius:1.875rem;
-  border: 1px solid #2f2a2a;
   display: flex;
   align-items: center;
   justify-content: center;
