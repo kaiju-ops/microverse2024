@@ -1258,6 +1258,8 @@ align-items: center;
 .flex-wrapper-3{
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
   color: white;
   width: 40%;
 }
