@@ -1485,7 +1485,7 @@ height: 100vh;
   align-items: center;
   align-content: center;
   justify-content: center;
-  height: 120vh;
+  height: 130vh;
   width: 100vw;
   overflow: hidden;
 }
@@ -1515,6 +1515,8 @@ height: 100vh;
 }
 .flex-wrapper-3{
   display: flex;
+  align-items: flex-start;
+  gap: .325rem;
   flex-direction: column;
   color: white;
   width: 100%;
