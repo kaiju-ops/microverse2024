@@ -714,8 +714,12 @@ html.lenis, html.lenis body {
 
 @media (max-width: 799px) {
 
+.loader img{
+  height: 50%;
+}
+
 .pd-sm{
-  margin-top:4rem;
+  padding-top:4rem;
 }
 
 .center{
