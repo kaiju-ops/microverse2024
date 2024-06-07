@@ -112,7 +112,7 @@ const sec2 = gsap.timeline({
     ease: "power2.inOut",
     trigger:"#pink-sec2",
     start:"top top",
-    end:"+=3000",
+    end:"bottom +=500",
   },
 });
 
@@ -126,16 +126,15 @@ sec2.to("#pink-sec2", {opacity:0,duration:2},);
 
 const sec3 = gsap.timeline({
   scrollTrigger:{
-    scrub:3,
+    scrub:2,
     pin:true,
     trigger:"#pink-sec3",
     start:"top top",
-    end:"bottom +=400",
+    end:"+=1000",
   },
 });
 
-sec3.from("#pink-sec3", {opacity:0,});
-sec3.fromTo("#text-sec3",{opacity:0}, {opacity:1, y:-20, duration:1,});
+sec3.from(".pink-wrapper-text-3", {opacity:0,duration:1});
 
 const sec4 = gsap.timeline({
   scrollTrigger:{
