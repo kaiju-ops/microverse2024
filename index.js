@@ -12,7 +12,7 @@ gsap.registerPlugin(ScrollTrigger,ScrollToPlugin,EaselPlugin);
 
 // For Live Projects
 window.addEventListener('load',function(){
-  document.querySelector('body').classList.add("loaded")  
+document.querySelector('body').classList.add("loaded")  
 });
 
 
