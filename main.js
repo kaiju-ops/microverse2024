@@ -147,6 +147,7 @@ class MyHeader extends HTMLElement {
                     <div class="link"><a href="lemondiesel.html">lemon diesel</a></div>
                     <div class="link"><a href="limehaze.html">lime sorbet haze</a></div>
                     <div class="link"><a href="pineappleexpress.html">pineapple express</a></div>
+                    <div class="link"><a href="apricotjelly.html">apricot jelly</a></div>
                 </div>
             </div>
             <div class="connect item">
