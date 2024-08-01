@@ -60,6 +60,10 @@
   background: rgb(198,29,39);
   background: linear-gradient(0deg, rgba(198,29,39,1) 0%, rgba(50,5,8,1) 100%);
 }
+.rocket-popz{
+  background: rgb(228,0,43);
+  background: linear-gradient(180deg, rgba(228,0,43,1) 0%, rgba(0,163,224,1) 100%);
+}
 
 #title-bg-slush{
   background-image: url("/slush-b1.b3e0a276.png");
@@ -116,6 +120,17 @@
   z-index: 2;
 }
 
+#title-bg-rocket{
+  background-image: url("/rp-b1.7f906e13.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 2;
+}
+
 .qs-img-1{
   max-height: 800px;
 }
@@ -124,6 +139,10 @@
 }
 .qs-img-3{
   max-width: 80%;
+}
+
+.qs-img-rp{
+  width: 90%;
 }
 
 
@@ -323,6 +342,15 @@
   width: 100vw;
 }
 
+.rp-content-1{
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
 .qs-content-2{
   position: absolute;
   display: flex;
@@ -375,6 +403,24 @@
 }
 
 .bs-img-3{
+  position: absolute;
+  width: 50vh;
+  z-index: 3;
+}
+
+.rp-img-1{
+  position: absolute;
+  width: 20%;
+  z-index: 1;
+}
+
+.rp-img-2{
+  position: absolute;
+  width: 50vh;
+  z-index: 2;
+}
+
+.rp-img-3{
   position: absolute;
   width: 50vh;
   z-index: 3;

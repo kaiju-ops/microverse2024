@@ -114,6 +114,14 @@ gsap.from("#title-bg-zhirley", {
     ease: "sine.inOut"
 });
 
+gsap.from("#title-bg-rocket", {
+    duration: 1.8,
+    opacity:0,
+    stagger:0.2,
+    y: 30,
+    ease: "sine.inOut"
+});
+
 gsap.from(".qs-img-1", {
     duration: 1.8,
     opacity:0,
@@ -310,4 +318,22 @@ const apple = gsap.timeline({
 
 apple.to(".aa-img-1",{scale:0.5, opacity:0, duration:2});
 apple.from(".aa-img-2",{opacity:0, duration:2});
+
+
+const rocket = gsap.timeline({
+  scrollTrigger:{
+    scrub:4,
+    pin:true,
+    ease:"none",
+    trigger:".rp-content-1",
+    start:"top top",
+    end:"+=1000",
+  },
+});
+
+rocket.to(".rp-img-1",{scale:0.5, rotate:10, duration:2});
+rocket.from(".rp-img-2",{opacity:0, duration:4});
+rocket.to(".rp-img-1",{opacity:0, duration:2});
+rocket.from(".rp-img-3",{opacity:0, duration:2});
+rocket.to(".rp-img-2",{opacity:0, duration:2},"-=1");
 

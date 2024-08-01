@@ -117,11 +117,62 @@ parcelRequire = (function (modules, cache, entry, globalName) {
   }
 
   return newRequire;
-})({"quickstrike.css":[function(require,module,exports) {
+})({"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/bundle-url.js":[function(require,module,exports) {
+var bundleURL = null;
+function getBundleURLCached() {
+  if (!bundleURL) {
+    bundleURL = getBundleURL();
+  }
+  return bundleURL;
+}
+function getBundleURL() {
+  // Attempt to find the URL of the current script and use that as the base URL
+  try {
+    throw new Error();
+  } catch (err) {
+    var matches = ('' + err.stack).match(/(https?|file|ftp|chrome-extension|moz-extension):\/\/[^)\n]+/g);
+    if (matches) {
+      return getBaseURL(matches[0]);
+    }
+  }
+  return '/';
+}
+function getBaseURL(url) {
+  return ('' + url).replace(/^((?:https?|file|ftp|chrome-extension|moz-extension):\/\/.+)?\/[^/]+(?:\?.*)?$/, '$1') + '/';
+}
+exports.getBundleURL = getBundleURLCached;
+exports.getBaseURL = getBaseURL;
+},{}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/css-loader.js":[function(require,module,exports) {
+var bundle = require('./bundle-url');
+function updateLink(link) {
+  var newLink = link.cloneNode();
+  newLink.onload = function () {
+    link.remove();
+  };
+  newLink.href = link.href.split('?')[0] + '?' + Date.now();
+  link.parentNode.insertBefore(newLink, link.nextSibling);
+}
+var cssTimeout = null;
+function reloadCSS() {
+  if (cssTimeout) {
+    return;
+  }
+  cssTimeout = setTimeout(function () {
+    var links = document.querySelectorAll('link[rel="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      if (bundle.getBaseURL(links[i].href) === bundle.getBundleURL()) {
+        updateLink(links[i]);
+      }
+    }
+    cssTimeout = null;
+  }, 50);
+}
+module.exports = reloadCSS;
+},{"./bundle-url":"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/bundle-url.js"}],"quickstrike.css":[function(require,module,exports) {
 var reloadCSS = require('_css_loader');
 module.hot.dispose(reloadCSS);
 module.hot.accept(reloadCSS);
-},{"./assets/slush-b1.png":[["slush-b1.b3e0a276.png","assets/slush-b1.png"],"assets/slush-b1.png"],"./assets/df-b1.png":[["df-b1.18ea24a2.png","assets/df-b1.png"],"assets/df-b1.png"],"./assets/aa-b1.png":[["aa-b1.ea1fe178.png","assets/aa-b1.png"],"assets/aa-b1.png"],"./assets/sc-b1.png":[["sc-b1.53a221b2.png","assets/sc-b1.png"],"assets/sc-b1.png"],"./assets/zt-b1.png":[["zt-b1.ea849831.png","assets/zt-b1.png"],"assets/zt-b1.png"],"./assets/slush-b2.png":[["slush-b2.a4f5b9ed.png","assets/slush-b2.png"],"assets/slush-b2.png"],"./assets/df-pattern.png":[["df-pattern.a2fa6ee7.png","assets/df-pattern.png"],"assets/df-pattern.png"],"./assets/aa-pattern.png":[["aa-pattern.78442390.png","assets/aa-pattern.png"],"assets/aa-pattern.png"],"./assets/sc-pattern.png":[["sc-pattern.c4e17c6a.png","assets/sc-pattern.png"],"assets/sc-pattern.png"],"./assets/zt-pattern.png":[["zt-pattern.0a809546.png","assets/zt-pattern.png"],"assets/zt-pattern.png"],"./assets/bs-b1-mobile.png":[["bs-b1-mobile.af2d1cdc.png","assets/bs-b1-mobile.png"],"assets/bs-b1-mobile.png"],"./assets/df-b1-mobile.png":[["df-b1-mobile.758aff9f.png","assets/df-b1-mobile.png"],"assets/df-b1-mobile.png"],"./assets/aa-b1-mobile.png":[["aa-b1-mobile.10330f58.png","assets/aa-b1-mobile.png"],"assets/aa-b1-mobile.png"],"./assets/sc-b2.png":[["sc-b2.2861e8d6.png","assets/sc-b2.png"],"assets/sc-b2.png"],"./assets/sc-b1-mobile.png":[["sc-b1-mobile.d48c79ba.png","assets/sc-b1-mobile.png"],"assets/sc-b1-mobile.png"],"./assets/zt-b1-mobile.png":[["zt-b1-mobile.2e9433b4.png","assets/zt-b1-mobile.png"],"assets/zt-b1-mobile.png"],"_css_loader":"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/css-loader.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
+},{"./assets/slush-b1.png":[["slush-b1.b3e0a276.png","assets/slush-b1.png"],"assets/slush-b1.png"],"./assets/df-b1.png":[["df-b1.18ea24a2.png","assets/df-b1.png"],"assets/df-b1.png"],"./assets/aa-b1.png":[["aa-b1.ea1fe178.png","assets/aa-b1.png"],"assets/aa-b1.png"],"./assets/sc-b1.png":[["sc-b1.53a221b2.png","assets/sc-b1.png"],"assets/sc-b1.png"],"./assets/zt-b1.png":[["zt-b1.ea849831.png","assets/zt-b1.png"],"assets/zt-b1.png"],"./assets/rp-b1.png":[["rp-b1.7f906e13.png","assets/rp-b1.png"],"assets/rp-b1.png"],"./assets/slush-b2.png":[["slush-b2.a4f5b9ed.png","assets/slush-b2.png"],"assets/slush-b2.png"],"./assets/df-pattern.png":[["df-pattern.a2fa6ee7.png","assets/df-pattern.png"],"assets/df-pattern.png"],"./assets/aa-pattern.png":[["aa-pattern.78442390.png","assets/aa-pattern.png"],"assets/aa-pattern.png"],"./assets/sc-pattern.png":[["sc-pattern.c4e17c6a.png","assets/sc-pattern.png"],"assets/sc-pattern.png"],"./assets/zt-pattern.png":[["zt-pattern.0a809546.png","assets/zt-pattern.png"],"assets/zt-pattern.png"],"./assets/bs-b1-mobile.png":[["bs-b1-mobile.af2d1cdc.png","assets/bs-b1-mobile.png"],"assets/bs-b1-mobile.png"],"./assets/df-b1-mobile.png":[["df-b1-mobile.758aff9f.png","assets/df-b1-mobile.png"],"assets/df-b1-mobile.png"],"./assets/aa-b1-mobile.png":[["aa-b1-mobile.10330f58.png","assets/aa-b1-mobile.png"],"assets/aa-b1-mobile.png"],"./assets/sc-b2.png":[["sc-b2.2861e8d6.png","assets/sc-b2.png"],"assets/sc-b2.png"],"./assets/sc-b1-mobile.png":[["sc-b1-mobile.d48c79ba.png","assets/sc-b1-mobile.png"],"assets/sc-b1-mobile.png"],"./assets/zt-b1-mobile.png":[["zt-b1-mobile.2e9433b4.png","assets/zt-b1-mobile.png"],"assets/zt-b1-mobile.png"],"_css_loader":"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/css-loader.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
 var OldModule = module.bundle.Module;
@@ -146,7 +197,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60869" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60002" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
@@ -290,4 +341,5 @@ function hmrAcceptRun(bundle, id) {
     return true;
   }
 }
-},{}]
+},{}]},{},["../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js"], null)
+//# sourceMappingURL=/quickstrike.f3280b5e.js.map
