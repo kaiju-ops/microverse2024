@@ -355,3 +355,21 @@ bloodorange.from(".bo-img-2",{opacity:0, scale:0.5, duration:1});
 bloodorange.from(".bo-img-3",{opacity:0, scale:0.5, duration:2});
 bloodorange.to(".bo-img-2",{opacity:0,});
 
+const water = gsap.timeline({
+  scrollTrigger:{
+    scrub:4,
+    pin:true,
+    ease:"none",
+    trigger:".cw-content-1",
+    start:"top top",
+    end:"+=1000",
+  },
+});
+
+water.to(".cw-img-1",{scale:0.5, rotate:10, duration:2});
+water.from(".cw-vid-bg",{opacity:0, duration:1}, "-=1");
+water.from(".cw-img-2",{opacity:0, duration:4});
+water.to(".cw-img-1",{opacity:0, duration:2});
+water.from(".cw-img-3",{opacity:0, duration:2});
+water.to(".cw-img-2",{opacity:0, duration:2},"-=1");
+

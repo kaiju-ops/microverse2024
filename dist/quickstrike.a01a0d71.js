@@ -12947,6 +12947,41 @@ bloodorange.from(".bo-img-3", {
 bloodorange.to(".bo-img-2", {
   opacity: 0
 });
+var water = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 4,
+    pin: true,
+    ease: "none",
+    trigger: ".cw-content-1",
+    start: "top top",
+    end: "+=1000"
+  }
+});
+water.to(".cw-img-1", {
+  scale: 0.5,
+  rotate: 10,
+  duration: 2
+});
+water.from(".cw-vid-bg", {
+  opacity: 0,
+  duration: 1
+}, "-=1");
+water.from(".cw-img-2", {
+  opacity: 0,
+  duration: 4
+});
+water.to(".cw-img-1", {
+  opacity: 0,
+  duration: 2
+});
+water.from(".cw-img-3", {
+  opacity: 0,
+  duration: 2
+});
+water.to(".cw-img-2", {
+  opacity: 0,
+  duration: 2
+}, "-=1");
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
