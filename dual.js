@@ -163,6 +163,45 @@ dual5.to(".dual-6-fb",{opacity:0, duration:1},);
 dual5.from(".dual-6-ca",{opacity:0, duration:1},);
 
 
+const dual7 = gsap.timeline({
+  scrollTrigger:{
+    scrub:3,
+    pin:true,
+    ease:"none",
+    trigger:"#dual-sec-7",
+    start:"top top",
+    end:"+=3000",
+  },
+});
+
+dual7.from("#dual-sec-7",{opacity:0,duration:2});
+dual7.from(".dual-7",{opacity:0, duration:2});
+dual7.from(".dual-7-ground",{y:100,duration:2}, "-=1");
+dual7.to(".dual-7-bar",{y:100,opacity:0, duration:2},);
+dual7.from(".dual-7-blister",{y:100,opacity:0,duration:2});
+dual7.to(".dual-7-ground",{y:220,duration:1,opactiy:0},);
+dual7.to(".dual-7-blister",{opacity:0},);
+
+const dual8 = gsap.timeline({
+  scrollTrigger:{
+    scrub:3,
+    pin:true,
+    ease:"none",
+    trigger:"#dual-sec-8",
+    start:"top top",
+    end:"+=3000",
+  },
+});
+
+dual8.from("#dual-sec-8",{opacity:0,duration:2});
+dual8.from(".dual-8",{opacity:0, duration:2});
+dual8.from(".dual-8-ground",{y:100,duration:2}, "-=1");
+dual8.to(".dual-8-bar",{y:100,opacity:0, duration:2},);
+dual8.from(".dual-8-blister",{y:100,opacity:0,duration:2});
+dual8.to(".dual-8-ground",{y:220,duration:1,opactiy:0},);
+dual8.to(".dual-8-blister",{opacity:0},);
+
+
 });
 
 mm.add("(max-width: 799px)", () => {
@@ -263,7 +302,6 @@ dual4.from(".dual-5-fb",{opacity:0},);
 dual4.to(".dual-5-fb",{opacity:0, duration:1},);
 dual4.from(".dual-5-ca",{opacity:0, duration:1},);
 dual4.to(".dual-5-blister",{opacity:0},);
-
 dual4.to("#dual-sec-5",{opacity:0},);
 
 const dual5 = gsap.timeline({
@@ -289,7 +327,31 @@ dual5.to(".dual-6-fb",{opacity:0, duration:1},);
 dual5.from(".dual-6-ca",{opacity:0, duration:1},);
 
 
+const dual7 = gsap.timeline({
+  scrollTrigger:{
+    scrub:3,
+    pin:true,
+    ease:"none",
+    trigger:"#dual-sec-7",
+    start:"top top",
+    end:"+=3000",
+  },
 });
+
+dual7.from("#dual-sec-7",{opacity:0,duration:2});
+dual7.from(".dual-7",{opacity:0, duration:2});
+dual7.from(".dual-7-ground",{y:100,duration:2}, "-=1");
+dual7.to(".dual-7-bar",{y:100,opacity:0, duration:2},);
+dual7.from(".dual-7-blister",{y:100,opacity:0,duration:2});
+dual7.to(".dual-7-ground",{y:220,duration:1,opactiy:0},);
+dual7.to(".dual-7-blister",{opacity:0},);
+
+
+});
+
+
+
+
 
 
 const details = gsap.timeline({

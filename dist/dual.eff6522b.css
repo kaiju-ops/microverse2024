@@ -430,6 +430,78 @@ html.lenis, html.lenis body {
   100% {background-position: 0% 0%}
 }
 
+#dual-sec-7{
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: rgb(255,183,0);
+  background: linear-gradient(180deg, rgba(255,183,0,1) 0%, rgba(239,75,129,1) 100%);
+}
+
+#dual-sec-7:before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-image: url('/dual-clouds.573a417c.png');
+  background-repeat: no-repeat;
+  animation-name: backgroundEffect4;
+  animation-duration: 15s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes backgroundEffect5 {
+  0% {background-position: 0% 0%}
+  25% {background-position: 30% 10%}
+  50% {background-position: 0 30%}
+  75% {background-position: 30% 30%}
+  100% {background-position: 0% 0%}
+}
+
+#dual-sec-8{
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: rgb(0,178,162);
+  background: linear-gradient(180deg, rgba(0,178,162,1) 0%, rgba(255,173,0,1) 100%);
+}
+
+#dual-sec-8:before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-image: url('/dual-clouds.573a417c.png');
+  background-repeat: no-repeat;
+  animation-name: backgroundEffect4;
+  animation-duration: 15s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes backgroundEffect6 {
+  0% {background-position: 0% 0%}
+  25% {background-position: 30% 10%}
+  50% {background-position: 0 30%}
+  75% {background-position: 30% 30%}
+  100% {background-position: 0% 0%}
+}
+
+
+
 #dual-end{
   display: flex;
   align-items: center;
@@ -513,10 +585,18 @@ html.lenis, html.lenis body {
   height: 120%;
 }
 
-
 .dual-6-bar{
   height: 150%;
 }
+
+.dual-7-bar{
+  height: 110%;
+}
+
+.dual-7-blister{
+  height: 110%;
+}
+
 
 .dual-wrapper{
   display: flex;
@@ -571,7 +651,7 @@ html.lenis, html.lenis body {
 }
 
 .dual-ca{
-  top:0;
+  bottom:-20px;
 }
 
 .dual-fb{

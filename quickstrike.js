@@ -340,20 +340,22 @@ rocket.to(".rp-img-2",{opacity:0, duration:2},"-=1");
 
 const bloodorange = gsap.timeline({
   scrollTrigger:{
-    scrub:1.2,
+    scrub:4,
     pin:true,
     ease:"none",
     trigger:".bo-content-1",
     start:"top top",
-    end:"bottom +=500",
+    end:"+=1000",
   },
 });
 
-bloodorange.to(".bo-img-1",{scale:0.5, opacity:0, duration:1});
+bloodorange.to(".bo-img-1",{scale:0.5, rotate:10, duration:2});
 bloodorange.from(".bo-vid-bg",{opacity:0, duration:1}, "-=1");
-bloodorange.from(".bo-img-2",{opacity:0, scale:0.5, duration:1});
-bloodorange.from(".bo-img-3",{opacity:0, scale:0.5, duration:2});
-bloodorange.to(".bo-img-2",{opacity:0,});
+bloodorange.from(".bo-img-2",{opacity:0, duration:4});
+bloodorange.to(".bo-img-1",{opacity:0, duration:2});
+bloodorange.from(".bo-img-3",{opacity:0, duration:2});
+bloodorange.to(".bo-img-2",{opacity:0, duration:2},"-=1");
+
 
 const water = gsap.timeline({
   scrollTrigger:{

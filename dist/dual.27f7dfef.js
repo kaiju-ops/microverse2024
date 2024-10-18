@@ -12736,6 +12736,86 @@ mm.add("(min-width: 800px)", function () {
     opacity: 0,
     duration: 1
   });
+  var dual7 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 3,
+      pin: true,
+      ease: "none",
+      trigger: "#dual-sec-7",
+      start: "top top",
+      end: "+=3000"
+    }
+  });
+  dual7.from("#dual-sec-7", {
+    opacity: 0,
+    duration: 2
+  });
+  dual7.from(".dual-7", {
+    opacity: 0,
+    duration: 2
+  });
+  dual7.from(".dual-7-ground", {
+    y: 100,
+    duration: 2
+  }, "-=1");
+  dual7.to(".dual-7-bar", {
+    y: 100,
+    opacity: 0,
+    duration: 2
+  });
+  dual7.from(".dual-7-blister", {
+    y: 100,
+    opacity: 0,
+    duration: 2
+  });
+  dual7.to(".dual-7-ground", {
+    y: 220,
+    duration: 1,
+    opactiy: 0
+  });
+  dual7.to(".dual-7-blister", {
+    opacity: 0
+  });
+  var dual8 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 3,
+      pin: true,
+      ease: "none",
+      trigger: "#dual-sec-8",
+      start: "top top",
+      end: "+=3000"
+    }
+  });
+  dual8.from("#dual-sec-8", {
+    opacity: 0,
+    duration: 2
+  });
+  dual8.from(".dual-8", {
+    opacity: 0,
+    duration: 2
+  });
+  dual8.from(".dual-8-ground", {
+    y: 100,
+    duration: 2
+  }, "-=1");
+  dual8.to(".dual-8-bar", {
+    y: 100,
+    opacity: 0,
+    duration: 2
+  });
+  dual8.from(".dual-8-blister", {
+    y: 100,
+    opacity: 0,
+    duration: 2
+  });
+  dual8.to(".dual-8-ground", {
+    y: 220,
+    duration: 1,
+    opactiy: 0
+  });
+  dual8.to(".dual-8-blister", {
+    opacity: 0
+  });
 });
 mm.add("(max-width: 799px)", function () {
   // mobile setup code here...
@@ -12983,6 +13063,46 @@ mm.add("(max-width: 799px)", function () {
     opacity: 0,
     duration: 1
   });
+  var dual7 = _gsap.gsap.timeline({
+    scrollTrigger: {
+      scrub: 3,
+      pin: true,
+      ease: "none",
+      trigger: "#dual-sec-7",
+      start: "top top",
+      end: "+=3000"
+    }
+  });
+  dual7.from("#dual-sec-7", {
+    opacity: 0,
+    duration: 2
+  });
+  dual7.from(".dual-7", {
+    opacity: 0,
+    duration: 2
+  });
+  dual7.from(".dual-7-ground", {
+    y: 100,
+    duration: 2
+  }, "-=1");
+  dual7.to(".dual-7-bar", {
+    y: 100,
+    opacity: 0,
+    duration: 2
+  });
+  dual7.from(".dual-7-blister", {
+    y: 100,
+    opacity: 0,
+    duration: 2
+  });
+  dual7.to(".dual-7-ground", {
+    y: 220,
+    duration: 1,
+    opactiy: 0
+  });
+  dual7.to(".dual-7-blister", {
+    opacity: 0
+  });
 });
 var details = _gsap.gsap.timeline({
   scrollTrigger: {
@@ -13023,7 +13143,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "60869" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "52505" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

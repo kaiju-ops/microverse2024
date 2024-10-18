@@ -12917,18 +12917,18 @@ rocket.to(".rp-img-2", {
 }, "-=1");
 var bloodorange = _gsap.gsap.timeline({
   scrollTrigger: {
-    scrub: 1.2,
+    scrub: 4,
     pin: true,
     ease: "none",
     trigger: ".bo-content-1",
     start: "top top",
-    end: "bottom +=500"
+    end: "+=1000"
   }
 });
 bloodorange.to(".bo-img-1", {
   scale: 0.5,
-  opacity: 0,
-  duration: 1
+  rotate: 10,
+  duration: 2
 });
 bloodorange.from(".bo-vid-bg", {
   opacity: 0,
@@ -12936,17 +12936,20 @@ bloodorange.from(".bo-vid-bg", {
 }, "-=1");
 bloodorange.from(".bo-img-2", {
   opacity: 0,
-  scale: 0.5,
-  duration: 1
+  duration: 4
+});
+bloodorange.to(".bo-img-1", {
+  opacity: 0,
+  duration: 2
 });
 bloodorange.from(".bo-img-3", {
   opacity: 0,
-  scale: 0.5,
   duration: 2
 });
 bloodorange.to(".bo-img-2", {
-  opacity: 0
-});
+  opacity: 0,
+  duration: 2
+}, "-=1");
 var water = _gsap.gsap.timeline({
   scrollTrigger: {
     scrub: 4,
@@ -13007,7 +13010,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "54248" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "51772" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
