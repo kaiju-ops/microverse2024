@@ -298,12 +298,12 @@ const zhirley = gsap.timeline({
   },
 });
 
-zhirley.to(".zt-img-1",{scale:0.5, duration:1});
+zhirley.to(".zt-img-1",{scale:0.5, opacity:0, duration:1});
 zhirley.from(".zt-vid-bg",{opacity:0, duration:1}, "-=1");
-zhirley.to(".zt-img-1",{opacity:0, duration:1});
 zhirley.from(".zt-img-2",{opacity:0, scale:0.5, duration:1});
-zhirley.from(".zt-img-3",{opacity:0, scale:0.5, duration:1});
-zhirley.to(".zt-img-2",{opacity:0, duration:1}, "-=1");
+zhirley.from(".zt-img-3",{opacity:0, scale:0.5, duration:2});
+zhirley.to(".zt-img-2",{opacity:0,});
+
 
 const apple = gsap.timeline({
   scrollTrigger:{
@@ -336,4 +336,22 @@ rocket.from(".rp-img-2",{opacity:0, duration:4});
 rocket.to(".rp-img-1",{opacity:0, duration:2});
 rocket.from(".rp-img-3",{opacity:0, duration:2});
 rocket.to(".rp-img-2",{opacity:0, duration:2},"-=1");
+
+
+const bloodorange = gsap.timeline({
+  scrollTrigger:{
+    scrub:1.2,
+    pin:true,
+    ease:"none",
+    trigger:".bo-content-1",
+    start:"top top",
+    end:"bottom +=500",
+  },
+});
+
+bloodorange.to(".bo-img-1",{scale:0.5, opacity:0, duration:1});
+bloodorange.from(".bo-vid-bg",{opacity:0, duration:1}, "-=1");
+bloodorange.from(".bo-img-2",{opacity:0, scale:0.5, duration:1});
+bloodorange.from(".bo-img-3",{opacity:0, scale:0.5, duration:2});
+bloodorange.to(".bo-img-2",{opacity:0,});
 

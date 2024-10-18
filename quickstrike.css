@@ -36,6 +36,15 @@
   overflow: hidden;
 }
 
+#bo-highlight{
+  height:200vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
  p{
   font-size: 1.125vw;
 }
@@ -64,6 +73,16 @@
   background: rgb(228,0,43);
   background: linear-gradient(180deg, rgba(228,0,43,1) 0%, rgba(0,163,224,1) 100%);
 }
+.blood-orange{
+  background: rgb(250,70,22);
+  background: linear-gradient(0deg, rgba(250,70,22,1) 0%, rgba(0,0,0,1) 100%);
+}
+
+.cucumber-water{
+  background: rgb(151,215,0);
+  background: linear-gradient(180deg, rgba(151,215,0,1) 0%, rgba(239,255,200,1) 100%);
+}
+
 
 #title-bg-slush{
   background-image: url("assets/slush-b1.png");
@@ -122,6 +141,28 @@
 
 #title-bg-rocket{
   background-image: url("assets/rp-b1.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 2;
+}
+
+#title-bg-blood{
+  background-image: url("assets/bo-b1.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 2;
+}
+
+#title-bg-water{
+  background-image: url("assets/cw-b1.png");
   background-position: center;
   background-size: cover;
   display: flex;
@@ -210,6 +251,26 @@
   background-repeat: no-repeat;
   z-index: 1;
   background-image: url('assets/zt-pattern.png');
+}
+
+.qs-pattern-bg-bo{
+  height: 230vh;
+  width: 100vw;
+  position: absolute;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  z-index: 1;
+  background-image: url('assets/bo-pattern.png');
+}
+
+.qs-pattern-bg-cw{
+  height: 230vh;
+  width: 100vw;
+  position: absolute;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  z-index: 1;
+  background-image: url('assets/cw-pattern.png');
 }
 
 .qs-hero{
@@ -360,6 +421,8 @@
   width: 100vw;
 }
 
+
+
 .qs-content-img{
   max-width: 50%;
 }
@@ -440,6 +503,9 @@
   width: 80%;
 }
 
+/* --------------------- ZHIRLEY -------------------- */
+
+
 .sc-img-1{
   position: absolute;
 }
@@ -453,6 +519,8 @@
   position: absolute;
   width: 30vw;
 }
+
+/* --------------------- ZHIRLEY -------------------- */
 
 .zt-img-1{
   position: absolute;
@@ -472,6 +540,58 @@
   z-index: 2;
   width:50%
 }
+
+.zt-img-3{
+  position: absolute;
+  z-index: 2;
+  width:30vw;
+}
+
+/* --------------------- BLOOD ORANGE -------------------- */
+
+
+.bo-content-1{
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.bo-vid-bg{
+  position: absolute;
+  width: 100vw;
+  height:100vh;
+  z-index:1;
+}
+
+
+.bo-img-1{
+  position: absolute;
+  z-index: 2;
+  width: 50%;
+}
+
+.bo-vid-bg{
+  position: absolute;
+  width: 100vw;
+  height:100vh;
+  z-index:1;
+}
+
+.bo-img-2{
+  position: absolute;
+  z-index: 2;
+  width:100%
+}
+
+.bo-img-3{
+  position: absolute;
+  z-index: 2;
+  width:30vw;
+}
+
 
 
 
@@ -661,6 +781,29 @@
   width: 100vw;
   z-index: 1;
 }
+
+#title-bg-blood-mobile{
+  background-image: url("assets/bo-b1-mobile.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 1;
+}
+
+#title-bg-water-mobile{
+  background-image: url("assets/cw-b1-mobile.png");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  z-index: 1;
+}
+
 
 
 .qs-pattern-bg{
