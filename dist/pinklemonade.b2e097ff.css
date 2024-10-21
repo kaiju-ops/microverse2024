@@ -159,6 +159,19 @@ h1{
   font-size: 1.25vw;
 }
 
+
+#hawaiian-punch{
+  height: 820vh;
+  width: 100vw;
+  overflow: hidden;
+  justify-content: center;
+  background: rgb(0,166,200);
+  background: linear-gradient(180deg, rgba(0,166,200,1) 0%, rgba(119,197,213,1) 100%);
+}
+#hawaiian-punch p{
+  font-size: 1.25vw;
+}
+
 #pink-intro{
   height: 100vh;
   width: 100vw;
@@ -240,6 +253,10 @@ width: 800px;
 position:relative ;
 bottom: -5rem;
 right: -5rem;
+}
+
+.pl-07{
+  width:32rem;
 }
 
 #pink-sec2{
