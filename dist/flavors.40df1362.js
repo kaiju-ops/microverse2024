@@ -12696,6 +12696,79 @@ sec4.fromTo("#cta", {
   duration: 1,
   ease: "power2.inOut"
 });
+var bhp1 = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 2,
+    pin: true,
+    trigger: "#bhp-sec1",
+    start: "top top",
+    end: "+=2000"
+  }
+});
+bhp1.from("#bhp-text-1", {
+  opacity: 0,
+  duration: 1
+});
+bhp1.fromTo("#bhp-img-1", {
+  display: 'block',
+  opacity: 0,
+  autoAlpha: 0
+}, {
+  display: 'none',
+  autoAlpha: 1,
+  duration: 1
+});
+bhp1.fromTo("#bhp-img-2", {
+  display: 'none',
+  autoAlpha: 0
+}, {
+  display: 'block',
+  autoAlpha: 1,
+  duration: 1
+});
+var bhp2 = _gsap.gsap.timeline({
+  scrollTrigger: {
+    scrub: 2,
+    pin: true,
+    trigger: "#bhp-sec2",
+    start: "top top",
+    end: "center+=1000 51%"
+  }
+});
+bhp2.fromTo("#bhp-vid1", {
+  opacity: 0,
+  scale: 1.5
+}, {
+  opacity: 1,
+  scale: 1,
+  duration: 1
+});
+bhp2.fromTo("#bhp-cta", {
+  opacity: 0
+}, {
+  opacity: 1,
+  y: -20,
+  duration: 1
+});
+bhp2.fromTo("#bhp-vid2", {
+  opacity: 0,
+  scale: 1.5
+}, {
+  opacity: 1,
+  scale: 1,
+  duration: 1
+});
+
+// bhp.fromTo(".pl-06",{opacity:0}, {scale:1, opacity:1, y:20, duration:1,ease: "power2.inOut"});
+// bhp.fromTo("#text-sec4",{opacity:0}, {opacity:1, y:-20, duration:1,});
+// bhp.to(".pl-06",{duration:1});
+// bhp.to(".pl-06",{opacity:0, duration:1});
+// bhp.to("#text-sec4",{y:-20, opacity:0, duration:1});
+// bhp.fromTo(".pl-07",{opacity:0}, {scale:1, opacity:1, duration:1,ease: "power2.inOut"});
+// bhp.to(".pl-07",{y:-20, opacity:0, duration:1});
+// bhp.fromTo(".pl-08",{opacity:0}, {scale:1, opacity:1, duration:1,ease: "power2.inOut"});
+// bhp.to(".pl-08",{y:20, opacity:0, duration:1});
+// bhp.fromTo("#cta",{opacity:0}, {scale:1, opacity:1, y:20, duration:1,ease: "power2.inOut"});
 },{"gsap":"node_modules/gsap/index.js","locomotive-scroll":"node_modules/locomotive-scroll/dist/locomotive-scroll.esm.js","@studio-freight/lenis":"node_modules/@studio-freight/lenis/dist/lenis.mjs","gsap/ScrollTrigger":"node_modules/gsap/ScrollTrigger.js","gsap/ScrollToPlugin":"node_modules/gsap/ScrollToPlugin.js","gsap/EaselPlugin":"node_modules/gsap/EaselPlugin.js","@dogstudio/highway":"node_modules/@dogstudio/highway/build/highway.module.js"}],"../../../.nvm/versions/node/v21.2.0/lib/node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
@@ -12721,7 +12794,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "62483" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "55069" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];

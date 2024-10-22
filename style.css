@@ -461,6 +461,19 @@ line-height: normal;
   flex-wrap: wrap;
 }*/
 
+.video-container-bhp{
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.video-container-bhp video{
+  min-width: 100%;
+  min-height: 100%;
+  position: absolute;
+}
+
 /*-------DESKTOP STYLES---------*/
 
 
@@ -543,6 +556,19 @@ overflow: hidden;
   min-width: 100%;
   min-height: 100%;
   filter: blur(30px);
+  position: absolute;
+}
+
+.video-container-bhp{
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.video-container-bhp video{
+  min-width: 100%;
+  min-height: 100%;
   position: absolute;
 }
 

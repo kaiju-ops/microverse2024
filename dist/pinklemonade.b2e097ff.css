@@ -7,7 +7,7 @@ h1{
 }
 
 #pink-lemonade{
-  height: 770vh;
+  height: 800vh;
   width: 100vw;
   overflow-x: hidden;
   justify-content: center;
@@ -161,7 +161,7 @@ h1{
 
 
 #hawaiian-punch{
-  height: 820vh;
+  height: 746vh;
   width: 100vw;
   overflow: hidden;
   justify-content: center;
@@ -353,6 +353,51 @@ right: -5rem;
     overflow: hidden;
     justify-content: center;
     flex-wrap: wrap;
+}
+
+.bhp-text-1{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    overflow: clip;
+}
+
+.bhp-wrapper-text-1{
+    display: flex;
+    position: absolute;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    overflow: clip;
+}
+
+.bhp-wrapper-text-2{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    overflow: clip;
+}
+
+#bhp-text{
+  color: white;
+}
+
+#bhp-text-1{
+  color: white;
 }
 
 

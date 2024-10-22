@@ -157,3 +157,50 @@ sec4.fromTo(".pl-08",{opacity:0}, {scale:1, opacity:1, duration:1,ease: "power2.
 sec4.to(".pl-08",{y:20, opacity:0, duration:1});
 sec4.fromTo("#cta",{opacity:0}, {scale:1, opacity:1, y:20, duration:1,ease: "power2.inOut"});
 
+const bhp1 = gsap.timeline({
+  scrollTrigger:{
+    scrub:2,
+    pin:true,
+    trigger:"#bhp-sec1",
+    start:"top top",
+    end:"+=2000",
+  },
+});
+
+bhp1.from("#bhp-text-1", {opacity:0,duration:1});
+bhp1.fromTo("#bhp-img-1",{display:'block', opacity:0, autoAlpha:0}, {display:'none', autoAlpha:1, duration:1,});
+bhp1.fromTo("#bhp-img-2",{display:'none', autoAlpha:0}, {display:'block', autoAlpha:1, duration:1,});
+
+
+
+
+const bhp2 = gsap.timeline({
+  scrollTrigger:{
+    scrub:2,
+    pin:true,
+    trigger:"#bhp-sec2",
+    start:"top top",
+    end:"center+=1000 51%",
+  },
+});
+
+bhp2.fromTo("#bhp-vid1",{opacity:0, scale:1.5}, {opacity:1, scale:1, duration:1,});
+bhp2.fromTo("#bhp-cta",{opacity:0}, {opacity:1, y:-20, duration:1,});
+bhp2.fromTo("#bhp-vid2",{opacity:0, scale:1.5}, {opacity:1, scale:1, duration:1,});
+
+
+
+
+
+
+// bhp.fromTo(".pl-06",{opacity:0}, {scale:1, opacity:1, y:20, duration:1,ease: "power2.inOut"});
+// bhp.fromTo("#text-sec4",{opacity:0}, {opacity:1, y:-20, duration:1,});
+// bhp.to(".pl-06",{duration:1});
+// bhp.to(".pl-06",{opacity:0, duration:1});
+// bhp.to("#text-sec4",{y:-20, opacity:0, duration:1});
+// bhp.fromTo(".pl-07",{opacity:0}, {scale:1, opacity:1, duration:1,ease: "power2.inOut"});
+// bhp.to(".pl-07",{y:-20, opacity:0, duration:1});
+// bhp.fromTo(".pl-08",{opacity:0}, {scale:1, opacity:1, duration:1,ease: "power2.inOut"});
+// bhp.to(".pl-08",{y:20, opacity:0, duration:1});
+// bhp.fromTo("#cta",{opacity:0}, {scale:1, opacity:1, y:20, duration:1,ease: "power2.inOut"});
+
