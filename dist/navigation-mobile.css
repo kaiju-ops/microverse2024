@@ -1,0 +1,1168 @@
+/* ==========================================================================
+   1. NAVIGATION
+   ========================================================================== */
+
+::placeholder {
+  font-family: "Poppins";
+  font-weight: 400;
+}
+
+.btn {
+  display: flex;
+  gap: 0.5em;
+  align-items: flex-start;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+i {
+  color: #000;
+}
+
+input {
+  font-family: "Poppins";
+  font-weight: 400;
+  border: none;
+  outline: none;
+  background: #fff;
+  padding: 0.25em 0.75em 0.3em 0.75em;
+}
+
+button {
+  background-color: transparent;
+  border: 1px solid rgb(209, 213, 219);
+  border-radius: 0.5rem;
+  box-sizing: border-box;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  padding: 1rem 3rem;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  transition: background-color 0.5s;
+}
+
+button:active {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* Make the whole "Learn more" button tappable, not just its text */
+.button-39,
+.button-23 {
+  position: relative;
+}
+
+.button-39 a::after,
+.button-23 a::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.menu {
+  border: 0;
+  padding: 1rem 1.25rem;
+}
+
+.link {
+  position: relative;
+  top: 40px;
+  opacity: 0;
+}
+
+.link a {
+  background: linear-gradient(to right, crimson, pink, springgreen);
+  background-size: 200% 200%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: #fff;
+  transition: color 0.2s ease-in-out;
+}
+
+@keyframes rainbow {
+  0% { background-position: left; }
+  50% { background-position: right; }
+  100% { background-position: left; }
+}
+
+.btn span {
+  padding: 0.3em 0.4em;
+  background: #fff;
+  clip-path: polygon(0 0, 100% 0, 100% 30%, 100% 70%, 80% 100%, 30% 100%, 0 100%, 0% 30%);
+  font-size: 12px;
+}
+
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  clip-path: polygon(0 0, 0 125px, 100% 125px, 100% 0);
+  transition: background-color 0.5s;
+  z-index: 1000;
+  pointer-events: none; /* the invisible header strip no longer blocks taps */
+}
+
+.container a,
+.container button {
+  pointer-events: auto;
+}
+
+.container.is-open {
+  pointer-events: auto;
+  background: rgba(0, 0, 0, 0.6);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+
+.logo-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 125px;
+  padding: 0 3em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  z-index: 2;
+}
+
+.logo {
+  width: 100px;
+  margin: 0;
+}
+
+.logo a {
+  display: block;
+}
+
+.logo-bar {
+  display: flex;
+  width: 100%;
+  font-family: "Poppins";
+  font-weight: 400;
+  padding: 1rem;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 2rem;
+}
+
+.overlay {
+  position: absolute;
+  top: 125px;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 125px);
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  visibility: hidden; /* closed menu can't be reached by keyboard */
+}
+
+.is-open .overlay {
+  visibility: visible;
+}
+
+html.menu-open,
+html.menu-open body {
+  overflow: hidden;
+}
+
+.whitespace {
+  display: none;
+}
+
+.item {
+  display: flex;
+  border-top: 1px dashed #fff;
+  padding: 1em;
+  font-family: "Poppins";
+  font-weight: 400;
+}
+
+/* No divider directly under the header */
+.whitespace + .item {
+  border-top: 0;
+}
+
+.item-span { margin-left: 1em; }
+.col-1 { flex: 2; }
+.col-2 { flex: 4; }
+.col-3 { flex: 1; }
+
+.buy,
+.connect,
+.legal,
+.newsletter {
+  flex: 1 0 auto;
+}
+
+.discover { flex: 10 0 auto; }
+.discover-a { flex: 8 0 auto; }
+
+.discover .col-2 a {
+  font-family: "Poppins";
+  text-transform: uppercase;
+  line-height: 2.325rem;
+  font-size: 42px;
+}
+
+.buy .col-2 {
+  display: flex;
+  width: 100%;
+  gap: 2em;
+}
+
+.storerocket-result-website-link a {
+  display: inline-block !important;
+  font-size: 12px !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  background-color: #020202 !important;
+  border-radius: 2px !important;
+  padding: 3px 8px !important;
+}
+
+/* Hover styles only where there is a real pointer; they "stick" on phones */
+@media (hover: hover) {
+  button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .link a:hover {
+    color: transparent;
+    animation: rainbow 2s ease-in-out infinite;
+  }
+}
+
+/* Laptops and tablets: the 42px links overflow a short window */
+@media (min-width: 901px) and (max-width: 1400px), (min-width: 901px) and (max-height: 950px) {
+  .discover .col-2 a {
+    font-size: clamp(1.125rem, 2vw, 1.75rem);
+    line-height: 1.35;
+  }
+}
+
+@media (max-width: 900px) {
+  .container.is-open {
+    background: rgba(0, 0, 0, 0.88);
+  }
+
+  .logo-container {
+    height: 100px;
+    padding: 0 1rem;
+  }
+
+  #micro_svg {
+    width: 60px;
+    display: block;
+  }
+
+  .fa {
+    font-size: 22px !important;
+  }
+
+  .logo-bar {
+    padding: 0;
+    gap: 0.5rem;
+  }
+
+  .overlay {
+    top: 100px;
+    height: calc(100% - 100px);
+    padding-bottom: 2rem;
+    padding-bottom: calc(2rem + env(safe-area-inset-bottom));
+  }
+
+  .item,
+  .discover,
+  .connect,
+  .legal {
+    flex: none;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+    padding: 1rem;
+  }
+
+  .item .col-1,
+  .item .col-3 {
+    flex: 0 0 100%;
+    padding-bottom: 0.25rem;
+    font-size: 0.875rem;
+  }
+
+  .item .col-2 {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .item .link a,
+  .discover .col-2 a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 0.9375rem;
+    line-height: 1.25;
+  }
+
+  .connect .col-2,
+  .legal .col-2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}
+
+/* ==========================================================================
+   2. EVERY SCREEN SIZE
+   ========================================================================== */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* "clip" stops sideways scroll without breaking pinned sections */
+@supports (overflow-x: clip) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+}
+
+/* Flavor pages: fixed 770-820vh heights cut off the last pinned scene.
+   Let the content and ScrollTrigger's spacers set the height. */
+#pink-lemonade,
+#blueberry-kush,
+#strawberry-fields,
+#mango-sunset,
+#watermelon-mimosa,
+#pink-lychee,
+#peach-driver,
+#orange-tangie,
+#lemon-diesel,
+#lime-haze,
+#pineapple-express,
+#apricot-jelly,
+#hawaiian-punch {
+  height: auto;
+}
+
+#bhp-sec1,
+#bhp-sec2 {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* overflow:hidden only clips absolutely positioned art if the section is
+   positioned; without this, rotated products widen the page */
+#pink-intro,
+#pink-sec2,
+#pink-sec3,
+#pink-sec4,
+#qs-intro {
+  position: relative;
+}
+
+/* Tablets and small laptops */
+@media (min-width: 800px) and (max-width: 1199px) {
+  #mainline-grid {
+    height: auto;
+  }
+
+  .ml-bar {
+    height: auto;
+    max-width: 100%;
+    max-height: 440px;
+  }
+
+  .liveresin-p,
+  .homepage-p,
+  .ml-product p,
+  .pink-wrapper-text p,
+  .paragraph-wrapper p,
+  .paragraph-wrapper-3 p {
+    font-size: 1rem !important;
+  }
+
+  .wrapper3 {
+    height: auto;
+  }
+
+  .pl-1,
+  .pl-2 {
+    width: 45%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .dual-wrapper {
+    width: 88vw;
+    height: auto;
+    aspect-ratio: 69 / 43;
+  }
+
+  .mainline-battery-img-1,
+  .mainline-battery-img-2,
+  .dual-battery-img-1,
+  .dual-battery-img-2 {
+    width: 100%;
+    max-width: 600px;
+  }
+
+  .gif-container {
+    width: 100%;
+    height: auto;
+  }
+
+  .gif-container img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* ==========================================================================
+   3. PHONES AND SMALL TABLETS
+   On phones 100vh is the screen WITHOUT the address bar. Full-bleed scenes
+   keep it so no gap shows while pinned; anything holding text now grows with
+   its content, and bottom-anchored text is lifted clear of the bar.
+   ========================================================================== */
+
+@media (max-width: 799px) {
+
+  /* ---------- Type ---------- */
+
+  p,
+  .homepage-p,
+  .liveresin-p,
+  #mainline-block p,
+  #quickstrike-block p,
+  .ml-product p,
+  .pink-wrapper-text-2 p {
+    font-size: clamp(0.9375rem, 4vw, 1.125rem);
+    line-height: 1.5;
+  }
+
+  #pink-lemonade p,
+  #blueberry-kush p,
+  #strawberry-fields p,
+  #mango-sunset p,
+  #watermelon-mimosa p,
+  #pink-lychee p,
+  #peach-driver p,
+  #orange-tangie p,
+  #lemon-diesel p,
+  #lime-haze p,
+  #pineapple-express p,
+  #apricot-jelly p,
+  #hawaiian-punch p {
+    font-size: clamp(0.9375rem, 4vw, 1.125rem);
+    line-height: 1.5;
+  }
+
+  h1 {
+    font-size: clamp(2.25rem, 12vw, 4.5rem);
+    line-height: 1.05;
+  }
+
+  h3,
+  .wrapper5 h3 {
+    font-size: clamp(1.75rem, 8vw, 3.25rem);
+    line-height: 1.12;
+  }
+
+  h4 {
+    font-size: clamp(1rem, 4.5vw, 1.5rem);
+    line-height: 1.3;
+  }
+
+  .ml-product h3 {
+    font-size: clamp(1.625rem, 7vw, 2.5rem);
+  }
+
+  .welcome-p {
+    font-size: clamp(1.125rem, 5vw, 1.75rem);
+    line-height: 1.35;
+  }
+
+  /* ---------- Shared ---------- */
+
+  .loader img {
+    width: min(70vw, 320px);
+    height: auto;
+  }
+
+  /* iOS ignores or stutters on fixed backgrounds */
+  #mainline,
+  #dual,
+  #quick-strike,
+  .bg-img {
+    background-attachment: scroll;
+  }
+
+  /* 3D scenes were catching touches and trapping the page scroll */
+  spline-viewer {
+    pointer-events: none;
+  }
+
+  /* 517px blurs are very slow on phones; a gradient gives the same glow */
+  #mainline-block:before {
+    filter: none;
+    background-image: radial-gradient(circle at 0 50%, rgba(128, 0, 255, 0.35), rgba(0, 0, 0, 0) 70%);
+    width: 60%;
+  }
+
+  #mainline-block:after {
+    filter: none;
+    background-image: radial-gradient(circle at 100% 50%, rgba(255, 0, 128, 0.35), rgba(0, 0, 0, 0) 70%);
+    width: 60%;
+  }
+
+  .row {
+    width: 100%;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+
+  .column {
+    flex: none;
+    width: 100%;
+  }
+
+  /* Titles pinned to the bottom of the screen: clear the address bar */
+  .hero-sec-p,
+  .dual-sec-p {
+    width: 100%;
+    height: auto;
+    padding: 4rem 1rem 2rem;
+    padding-bottom: calc(2rem + 100vh - 100svh);
+  }
+
+  /* ---------- Home ---------- */
+
+  #micro-welcome {
+    position: relative;
+    height: auto;
+    padding-bottom: 4rem;
+  }
+
+  .micro-block {
+    padding-top: 7rem;
+  }
+
+  .micro-block p {
+    width: 100%;
+  }
+
+  .microverse {
+    width: min(90vw, 22.75rem);
+    height: auto;
+  }
+
+  .micro-02 {
+    width: 100%;
+    padding: 2rem 1rem;
+  }
+
+  .wrapper2 {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .wrapper3 {
+    height: auto;
+    bottom: 0;
+    padding: 0 0.5rem;
+  }
+
+  .pl-1,
+  .pl-2 {
+    width: 48%;
+    height: 30vh;
+    object-fit: contain;
+  }
+
+  #live-resin {
+    height: auto;
+    padding-bottom: 5rem;
+  }
+
+  .wrapper5 {
+    width: 100%;
+    padding: 14rem 1rem 0;
+  }
+
+  #FFT {
+    width: auto;
+    height: 110px;
+  }
+
+  .wrapper6 {
+    top: 0;
+    width: 100%;
+    margin: 4rem 0;
+    gap: 1rem;
+  }
+
+  .gold-01,
+  .chrome-01,
+  .rose-01 {
+    height: clamp(120px, 40vw, 200px);
+  }
+
+  .flex-ctn {
+    height: auto;
+    padding: 4rem 0;
+  }
+
+  .flex-wrapper {
+    width: 100%;
+  }
+
+  #quick-strike {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .qs-02 {
+    top: 0;
+    margin-top: 200px;
+    height: 380px;
+  }
+
+  .flex-ctn-2 {
+    bottom: 0;
+    height: auto;
+    width: 100%;
+  }
+
+  .flex-ctn-2 img {
+    width: 100%;
+    height: 130vh;
+    object-fit: cover;
+  }
+
+  .flex-wrapper-2 {
+    width: 100%;
+  }
+
+  .dual-wrapper {
+    width: min(92vw, 34rem);
+    height: auto;
+    aspect-ratio: 16 / 10;
+    border-radius: 20px;
+  }
+
+  .arcade-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+
+  #dual-sec-2 {
+    height: auto;
+  }
+
+  .flex-ctn-3 {
+    top: 0;
+    height: auto;
+    padding: 5rem 0 2rem;
+    gap: 1.5rem;
+  }
+
+  .flex-wrapper-3 {
+    gap: 0.75rem;
+  }
+
+  #detail-dual {
+    width: 100vw;
+    height: 100vh;
+    height: 100svh;
+    object-fit: cover;
+  }
+
+  #map {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  #contact {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 4rem 0.75rem;
+  }
+
+  /* ---------- Mainline / Dual ---------- */
+
+  #mainline-airflow,
+  .mainline-battery,
+  .dual-battery {
+    height: auto;
+    min-height: 0;
+    padding: 4rem 0;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 2rem;
+  }
+
+  .mainline-battery-img-1,
+  .mainline-battery-img-2,
+  .dual-battery-img-1,
+  .dual-battery-img-2 {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    align-self: center;
+  }
+
+  .ml-02 {
+    max-width: 100%;
+  }
+
+  #mainline-grid {
+    width: 100%;
+    height: auto;
+    padding: 4rem 0;
+    gap: 4rem;
+  }
+
+  .flex-grid-halfs {
+    gap: 4rem;
+  }
+
+  .flex-grid-halfs .ml-product {
+    width: 100%;
+    padding: 0 1rem;
+  }
+
+  .ml-bar,
+  .fs-bar {
+    width: auto;
+    max-width: 100%;
+    height: 300px;
+    object-fit: contain;
+  }
+
+  .dual-bar,
+  .dual-blister,
+  .dual-ca {
+    height: 90vh;
+    height: 90svh;
+    max-width: none;
+  }
+
+  .dual-fb {
+    width: 100vw;
+    height: auto;
+  }
+
+  /* ---------- Live Resin and collabs ---------- */
+
+  #liveresin-block {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    padding: 6rem 0 4rem;
+  }
+
+  #liveresin-block .row {
+    padding: 0 1rem;
+  }
+
+  #liveresin-block .fa {
+    font-size: 1.25rem !important;
+  }
+
+  .row-wrapper {
+    width: 100%;
+    height: auto;
+    padding-bottom: 2rem;
+  }
+
+  .row-wrapper img {
+    max-width: 80%;
+  }
+
+  .column h5 {
+    margin-top: 0.75rem;
+  }
+
+  /* Was absolute, so it sat outside the page's height */
+  #live-flavors {
+    position: relative;
+    height: auto;
+    gap: 0;
+  }
+
+  #panda-block {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 4rem 0;
+  }
+
+  #phat-block,
+  #fullspec-story,
+  #freddy-story {
+    min-height: 100vh;
+  }
+
+  /* White text on light parchment was hard to read */
+  #freddy-story {
+    background-color: #5a5a5a;
+    background-blend-mode: multiply;
+  }
+
+  #phat-block .row,
+  #fullspec-story .row,
+  #freddy-story .row {
+    position: relative;
+    align-items: center;
+  }
+
+  img.block-lr-2 {
+    width: auto;
+    max-width: 90%;
+    max-height: 42vh;
+    object-fit: contain;
+  }
+
+  /* ---------- Flavor pages ---------- */
+
+  .pl-01 {
+    max-width: min(100vw, 25rem);
+    max-height: 80vh;
+    object-fit: contain;
+  }
+
+  .pl-sm-1 {
+    object-fit: cover;
+  }
+
+  .pl-02 {
+    filter: none;
+  }
+
+  .pink-wrapper-text {
+    flex-wrap: nowrap;
+    width: 100%;
+    padding: 7rem 1.5rem 3rem;
+  }
+
+  .pink-wrapper-text-2 {
+    height: 100vh;
+    height: 100svh;
+    padding: 6rem 0 1.5rem;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .paragraph-wrapper,
+  .paragraph-wrapper-3 {
+    width: 100%;
+    padding: 0 1.5rem;
+  }
+
+  .pl-06 {
+    width: 130vw;
+    max-width: none;
+    right: 0;
+    bottom: 0;
+  }
+
+  .pl-07,
+  .pl-08 {
+    width: 90vw;
+    max-height: 80vh;
+    object-fit: contain;
+  }
+
+  .text-wrapper-center {
+    width: 100%;
+    padding: 0 1rem;
+    flex-wrap: nowrap;
+  }
+
+  .bhp-wrapper-text-1 {
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    width: 100%;
+    padding: 6rem 0 2rem;
+  }
+
+  #bhp-text-1 {
+    flex: none;
+  }
+
+  #bhp-img-1 img,
+  #bhp-img-2 img {
+    display: block;
+    max-width: 100vw;
+    max-height: 45vh;
+    margin: 0 auto;
+    object-fit: contain;
+  }
+
+  .video-container-bhp video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* ---------- Quickstrike flavor pages ---------- */
+
+  .qs-vid-container {
+    height: auto;
+    flex-wrap: nowrap;
+    gap: 0.75rem;
+    padding: 0 1rem 2rem;
+    padding-bottom: calc(2rem + 100vh - 100svh);
+  }
+
+  .qs-content-img-6 {
+    object-fit: cover;
+  }
+
+  /* Rocket Popz, Blood Orange and Cucumber Water only had desktop styles */
+  #bo-highlight,
+  #cw-highlight,
+  #zt-highlight {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .rp-content-1,
+  .bo-content-1,
+  .cw-content-1 {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .bo-vid-bg,
+  .cw-vid-bg {
+    position: absolute;
+    z-index: 1;
+    width: 100vw;
+    height: 100vh;
+  }
+
+  .rp-img-1,
+  .rp-img-2,
+  .rp-img-3,
+  .bo-img-1,
+  .bo-img-2,
+  .bo-img-3,
+  .cw-img-1,
+  .cw-img-2,
+  .cw-img-3 {
+    position: absolute;
+    z-index: 2;
+    width: 90vw;
+    max-height: 80vh;
+    object-fit: contain;
+  }
+
+  .rocket-popz {
+    background: linear-gradient(180deg, rgb(228, 0, 43) 0%, rgb(0, 163, 224) 100%);
+  }
+
+  .blood-orange {
+    background: linear-gradient(0deg, rgb(250, 70, 22) 0%, rgb(0, 0, 0) 100%);
+  }
+
+  .cucumber-water {
+    background: linear-gradient(180deg, rgb(151, 215, 0) 0%, rgb(239, 255, 200) 100%);
+  }
+
+  .qs-pattern-bg-bo,
+  .qs-pattern-bg-cw {
+    position: absolute;
+    z-index: 1;
+    width: 100vw;
+    height: 230vh;
+    background-size: 100%;
+    background-repeat: no-repeat;
+  }
+
+  .qs-pattern-bg-bo {
+    background-image: url("/bo-pattern.977f3547.png");
+  }
+
+  .qs-pattern-bg-cw {
+    background-image: url("/cw-pattern.41c89937.png");
+  }
+}
+
+/* Short phones (iPhone SE and similar) */
+@media (max-width: 799px) and (max-height: 640px) {
+  .pink-wrapper-text-2 {
+    padding: 4.5rem 0 1rem;
+    gap: 0.75rem;
+  }
+
+  .pink-wrapper-text-2 .paragraph-wrapper {
+    flex-shrink: 0;
+  }
+
+  .pink-wrapper-text-2 .paragraph-wrapper p {
+    font-size: 0.8125rem;
+    line-height: 1.4;
+  }
+
+  .pl-04 {
+    width: 8rem;
+  }
+
+  .bhp-wrapper-text-1 {
+    padding-top: 5rem;
+    gap: 0.75rem;
+  }
+
+  #bhp-text-1 h3 {
+    font-size: 1.5rem;
+  }
+
+  #bhp-img-1 img,
+  #bhp-img-2 img {
+    max-height: 34vh;
+  }
+}
+
+/* Phones held sideways */
+@media (max-width: 950px) and (max-height: 500px) and (orientation: landscape) {
+  .logo-container {
+    height: 72px;
+  }
+
+  .overlay {
+    top: 72px;
+    height: calc(100% - 72px);
+  }
+
+  .hero-sec-p,
+  .dual-sec-p {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* ---------- Flavor pages: phones ---------- */
+
+html {
+  background: #000;
+}
+
+@media (max-width: 799px) {
+  /* Was 300vh, which left empty scrolling after the specs */
+  #pink-sec2 {
+    height: 100vh;
+  }
+
+  #cta {
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding: 2.5rem 3rem;
+  padding-bottom: calc(2.5rem + env(safe-area-inset-bottom));
+  background: #000;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.site-footer img {
+  display: block;
+  width: 90px;
+  height: auto;
+}
+
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.75rem;
+}
+
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 799px) {
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .site-footer nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+}
