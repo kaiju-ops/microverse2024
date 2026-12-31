@@ -885,6 +885,18 @@ html {
     filter: none;
   }
 
+  /* Landscape product photos (Mango Sunset): wait further to the right, so the
+     bar does not sit behind the flavor description. GSAP still centers it. */
+  .pl-02.wide-product {
+    position: absolute;
+    top: 16vh;
+    left: 80vw;
+    right: auto;
+    width: 150vw;
+    max-width: none;
+    height: auto;
+  }
+
   .pink-wrapper-text {
     flex-wrap: nowrap;
     width: 100%;
@@ -1419,5 +1431,13 @@ html {
     height: 100%;
     padding-bottom: calc(8rem + 100vh - 100svh);
     background-color: rgba(13, 13, 13, 0.26);
+  }
+}
+
+/* Blue Hawaiian Punch, desktop: the video section sits over the end of the
+   artwork section, so GSAP can fade one into the other */
+@media (min-width: 800px) {
+  #bhp-sec2 {
+    margin-top: -100vh;
   }
 }
