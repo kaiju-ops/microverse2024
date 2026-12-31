@@ -1376,3 +1376,38 @@ html {
     height: auto;
   }
 }
+
+/* ---------- "Dual airflow": device centered behind the copy on phones ---------- */
+@media (max-width: 799px) {
+  .flavor-stage .flex-wrapper-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+  }
+
+  .flavor-stage .pl-06 {
+    position: static;
+    flex: none;
+    width: auto;
+    height: auto;
+    max-width: 90vw;
+    max-height: 70vh;
+    max-height: 70svh;
+  }
+
+  /* Covers the whole stage with the same tint as the specs screen; the bottom
+     padding keeps the copy centered in the visible part of the screen */
+  .flavor-stage .pink-wrapper-text-4 {
+    flex-wrap: nowrap;
+    align-items: center;
+    height: 100%;
+    padding-bottom: calc(8rem + 100vh - 100svh);
+    background-color: rgba(13, 13, 13, 0.26);
+  }
+}
