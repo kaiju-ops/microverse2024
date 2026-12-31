@@ -1256,3 +1256,85 @@ html {
     box-shadow: none;
   }
 }
+
+/* ---------- Two-device artwork (Orange Tangie, Lime Sorbet Haze) ---------- */
+.pl-05.two-devices {
+  width: auto;
+  height: 86vh;
+  max-width: 50vw;
+  object-fit: contain;
+}
+
+@media (max-width: 799px) {
+  /* Devices on top, text underneath, so the text never covers the logos */
+  .flavor-stage .two-devices-scene {
+    justify-content: flex-start;
+    height: 100vh;
+    height: 100svh;
+    padding: 5.5rem 0 1.5rem;
+    gap: 1.25rem;
+  }
+
+  .two-devices-scene .paragraph-wrapper-main {
+    order: 1;
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  .two-devices-scene #text-sec3 {
+    order: 2;
+    position: relative;
+    flex: none;
+  }
+
+  .pl-05.two-devices {
+    width: auto;
+    max-width: 88vw;
+    height: 100%;
+    filter: none;
+  }
+}
+
+/* Smallest phones (320-375px wide, or very short screens): the two devices
+   fill the whole section as its background, with the text over them */
+@media (max-width: 375px), (max-width: 799px) and (max-height: 640px) {
+  .flavor-stage .two-devices-scene {
+    position: relative;
+    justify-content: flex-end;
+    height: 100%;
+    padding: 0 0 calc(1.75rem + 8rem + 100vh - 100svh);
+  }
+
+  .two-devices-scene .paragraph-wrapper-main {
+    position: absolute;
+    top: 4.5rem; /* clears the header logo */
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 4.5rem);
+    height: calc(100svh - 4.5rem);
+  }
+
+  .pl-05.two-devices {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Soft shading so white text stays readable over the devices */
+  .two-devices-scene::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 85%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.34) 45%, rgba(0, 0, 0, 0.42));
+    pointer-events: none;
+  }
+
+  .two-devices-scene #text-sec3 {
+    z-index: 3;
+  }
+}
