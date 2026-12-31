@@ -1106,11 +1106,6 @@ html {
 }
 
 @media (max-width: 799px) {
-  /* Was 300vh, which left empty scrolling after the specs */
-  #pink-sec2 {
-    height: 100vh;
-  }
-
   #cta {
     text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
   }
@@ -1164,5 +1159,100 @@ html {
     display: grid;
     grid-template-columns: 1fr 1fr;
     width: 100%;
+  }
+}
+
+
+/* ---------- Flavor pages on phones: one sticky stage ----------
+   See mobileStage() in flavors.js. The stage is taller than the screen so it
+   always fills the area behind Safari's floating address bar. */
+@media (max-width: 799px) {
+  .flavor-track {
+    position: relative;
+    height: calc(100vh + 8rem + var(--distance, 0px));
+  }
+
+  .flavor-stage {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    width: 100% !important;
+    height: calc(100vh + 8rem) !important;
+    overflow: hidden !important;
+  }
+
+  .flavor-stage > section {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  /* Art fills the whole stage */
+  .flavor-stage .pl-sm-1,
+  .flavor-stage .pink-wrapper-text-3,
+  .flavor-stage .pink-wrapper-text-2,
+  .flavor-stage .video-container-bhp {
+    height: 100%;
+  }
+
+  .flavor-stage .flex-wrapper-right {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Text and centered products stay inside the visible screen */
+  .flavor-stage .pink-wrapper-text,
+  .flavor-stage .pink-wrapper-text-4,
+  .flavor-stage .img-wrapper-center,
+  .flavor-stage .text-wrapper-center,
+  .flavor-stage .bhp-wrapper-text-1 {
+    top: 0;
+    left: 0;
+    height: 100vh;
+    height: 100svh;
+  }
+
+  .flavor-stage .pink-wrapper-text-2 {
+    top: 0;
+    left: 0;
+    padding-bottom: calc(1.5rem + 8rem + 100vh - 100svh);
+  }
+
+  .flavor-stage .pink-wrapper-text-3 {
+    padding-bottom: calc(8rem + 100vh - 100svh);
+  }
+
+  .flavor-stage #bhp-vid1,
+  .flavor-stage #bhp-vid2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .flavor-stage .bhp-cta {
+    z-index: 4;
+  }
+
+  /* Loader curtains slid off screen and briefly widened the page on iOS */
+  .loaded .loader-wrapper .loader-section.section-left {
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+  }
+
+  .loaded .loader-wrapper .loader-section.section-right {
+    transform: scaleX(0);
+    transform-origin: 100% 50%;
+  }
+
+  /* Faint boxes around the header icons */
+  .menu {
+    box-shadow: none;
   }
 }
