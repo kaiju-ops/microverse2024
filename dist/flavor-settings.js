@@ -10,18 +10,30 @@
 
    ScrollTrigger start / end, in plain words:
      start: "top top"  -> lock when the section's top reaches the screen's top
-     end:   "+=2600"   -> unlock after 2600px of scrolling
+     end:   "+=3800"   -> unlock after 3800px of scrolling
    ========================================================================== */
 
+// How strongly image and text move against each other in every scene.
+//   0 = simple fades   0.5 = subtle   1 = strong   1.5 = dramatic
+export const INTERACTION = {
+  strength: 1,
+};
+
+// Rhythm of every scene, in beats
+export const PACING = {
+  paragraph: 0.95, // gap between one paragraph fading in and the next
+  pause: 0.7,      // how long the finished section rests before the bar leads on
+};
+
 export const DESKTOP = {
-  nameAndSpecs: 2600, // flavor name -> product slides to center -> specs
-  sizeAndPuffs: 1000, // "Small size. Big puffs."
-  airflow: 1500,      // airflow -> packaging -> "Available now"
-  smoothing: 2,       // seconds the animation takes to catch up with the scroll
+  nameAndSpecs: 3800, // flavor name -> bar moves to center -> specs, one by one
+  sizeAndPuffs: 1500, // "Small size. Big puffs."
+  airflow: 3600,      // airflow -> packaging -> "Available now"
+  smoothing: 1,       // seconds the animation takes to catch up with the scroll
 };
 
 export const MOBILE = {
-  pixelsPerBeat: 380, // the whole page is one timeline; higher = slower
+  pixelsPerBeat: 330, // the whole page is one timeline; higher = slower
   smoothing: 0.5,
 };
 

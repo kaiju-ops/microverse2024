@@ -1164,7 +1164,7 @@ html {
 
 
 /* ---------- Flavor pages on phones: one sticky stage ----------
-   See mobileStage() in flavors.js. The stage is taller than the screen so it
+   Layout only; the animation is phonePage() in flavors.js. The stage is taller than the screen so it
    always fills the area behind Safari's floating address bar. */
 @media (max-width: 799px) {
   .flavor-track {
@@ -1336,5 +1336,43 @@ html {
 
   .two-devices-scene #text-sec3 {
     z-index: 3;
+  }
+}
+
+/* Lets text fly in without being clipped by its own box */
+.paragraph-wrapper {
+  overflow: visible;
+}
+
+/* White copy over bright products on phones */
+@media (max-width: 799px) {
+  .flavor-stage #text-sec3,
+  .flavor-stage #text-sec4,
+  .flavor-stage .pink-wrapper-text {
+    text-shadow: 0 1px 14px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* ---------- Layout for the bar-leads-the-way flow ---------- */
+#pink-sec2 {
+  height: 100vh; /* scroll length is set by the pin, not by the section */
+}
+
+@media (max-width: 799px) {
+  .flavor-stage {
+    background-size: 100% 400% !important;
+  }
+
+  /* Bar layout for the "Small size" scene: the whole bar at its natural
+     proportions, so no edge of the image is ever cut off as it moves */
+  .flavor-stage .paragraph-wrapper-main {
+    overflow: visible;
+  }
+
+  .flavor-stage .pl-05:not(.two-devices) {
+    flex: none;
+    width: 185vw;
+    max-width: none;
+    height: auto;
   }
 }
