@@ -1,8 +1,9 @@
 /* ==========================================================================
    FLAVOR LIST: the "See more flavors" panel at the bottom of each flavor page
    ==========================================================================
-   Each page promotes the flavor BELOW it in this list. The last one goes back
-   to the first. Move a line to change the order.
+   The panel opens with the flavor BELOW this page in the list (the last one goes
+   back to the first), then moves through the others in a random order. Move a
+   line to change which flavor comes first.
 
    To add a flavor, copy a line and fill in:
      page   the page's file name, without .html
@@ -10,6 +11,13 @@
      bar    the product image in the dist folder
      top    the page's color at the top
      bottom the page's color at the bottom                                     */
+
+// How the panel moves between flavors, in seconds
+export const DISCOVERY = {
+  change: true,     // false keeps the panel on the next flavor
+  hold: 3,          // how long each flavor stays
+  transition: 1.5,  // how long the change takes
+};
 
 export const FLAVORS = [
   { page: "blueberrykush",     name: "Blueberry Kush",      bar: "/bb-02.ca88592f.png",  top: "#0033a1", bottom: "#3cb4e5" },

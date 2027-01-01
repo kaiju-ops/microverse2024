@@ -1447,7 +1447,8 @@ html {
   }
 }
 
-/* ---------- "See more flavors": the next flavor, above the footer ---------- */
+/* ---------- "See more flavors": above the footer ----------
+   flavors.js builds this panel and moves it from flavor to flavor with GSAP */
 .next-flavor {
   position: relative;
   z-index: 2;
@@ -1456,11 +1457,12 @@ html {
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  padding: 7rem 3rem 3rem;
+  padding: 5rem 3rem;
   color: #fff;
   font-family: "Poppins", sans-serif;
   text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
-  background: linear-gradient(to bottom, var(--from) 0%, var(--top) 42%, var(--bottom) 100%);
+  background: var(--from);
+  overflow-x: clip;
 }
 
 /* Softens the join with the section above, so there is never a hard edge */
@@ -1475,32 +1477,72 @@ html {
   pointer-events: none;
 }
 
+.next-flavor-color {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(to bottom, var(--from) 0%, var(--top) 42%, var(--bottom) 100%);
+}
+
+/* The incoming color. GSAP grows --spread, and the soft edge of the mask lets
+   it bloom out from behind the bar */
+.next-flavor-bloom {
+  --origin: 70% 50%;
+  --spread: 0%;
+  --mask: radial-gradient(circle farthest-side at var(--origin), #000 calc(var(--spread) - 60%), transparent var(--spread));
+  visibility: hidden;
+  -webkit-mask-image: var(--mask);
+  mask-image: var(--mask);
+}
+
 .next-flavor-link {
   display: flex;
   flex: 1;
   flex-direction: row-reverse;
   align-items: center;
   justify-content: center;
-  gap: 8vw;
+  gap: 5vw;
   width: 100%;
   color: inherit;
   text-decoration: none;
 }
 
-.next-flavor-bar img {
+.next-flavor a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+/* Every bar shares one spot, so nothing jumps when one replaces another */
+.next-flavor-bar {
   display: block;
+}
+
+.next-flavor-float {
+  display: grid;
+  place-items: center;
+  width: 40vw;
+  height: 66vh;
+}
+
+.next-flavor-float img {
+  display: block;
+  grid-area: 1 / 1;
   width: auto;
   height: auto;
   max-width: 40vw;
   max-height: 66vh;
 }
 
+/* Fixed width, so long and short names keep the bar in the same place */
 .next-flavor-copy {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 1.25rem;
-  max-width: 36rem;
+  width: min(40vw, 40rem);
 }
 
 .next-flavor-label {
@@ -1510,11 +1552,19 @@ html {
   text-transform: uppercase;
 }
 
+/* Always two lines tall, so the button never moves */
 .next-flavor-name {
+  display: grid;
+  align-items: center;
+  min-height: 2.04em;
   font-size: clamp(2.5rem, 5.5vw, 5.5rem);
   font-weight: 700;
   line-height: 1.02;
   text-transform: uppercase;
+}
+
+.next-flavor-title {
+  grid-area: 1 / 1;
 }
 
 .next-flavor-button {
@@ -1526,34 +1576,28 @@ html {
   line-height: 20px;
 }
 
-.next-flavor-all {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: inherit;
-  font-size: 1rem;
-  font-weight: 500;
-  text-decoration: underline;
-  text-underline-offset: 0.3em;
-}
-
-.next-flavor a:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 4px;
-}
-
 @media (max-width: 799px) {
   .next-flavor {
     min-height: 100svh;
-    padding: 5rem 1.5rem 1.25rem;
+    padding: 5rem 1.5rem 2.5rem;
+  }
+
+  .next-flavor-bloom {
+    --origin: 50% 38%;
   }
 
   .next-flavor-link {
     flex-direction: column;
-    gap: 1.75rem;
+    gap: 1.25rem;
   }
 
-  .next-flavor-bar img {
+  .next-flavor-float {
+    width: 84vw;
+    height: 46vh;
+    height: 46svh;
+  }
+
+  .next-flavor-float img {
     max-width: 74vw;
     max-height: 46vh;
     max-height: 46svh;
@@ -1561,7 +1605,8 @@ html {
 
   .next-flavor-copy {
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.5rem;
+    width: 100%;
     text-align: center;
   }
 
