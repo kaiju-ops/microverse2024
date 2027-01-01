@@ -1343,22 +1343,6 @@ html {
     object-fit: cover;
   }
 
-  /* Soft shading so white text stays readable over the devices */
-  .two-devices-scene::after {
-    content: "";
-    position: absolute;
-    z-index: 2;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    height: 85%;
-    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.34) 45%, rgba(0, 0, 0, 0.42));
-    pointer-events: none;
-  }
-
-  .two-devices-scene #text-sec3 {
-    z-index: 3;
-  }
 }
 
 /* Lets text fly in without being clipped by its own box */
@@ -1434,10 +1418,162 @@ html {
   }
 }
 
+/* ---------- "Small size, big puffs": dimmed behind the copy on phones ---------- */
+@media (max-width: 799px) {
+  /* GSAP fades this in with the text through --shade (flavors.js) */
+  .flavor-stage #pink-sec3::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(13, 13, 13, 0.4);
+    opacity: var(--shade, 0);
+    pointer-events: none;
+  }
+
+  .flavor-stage #text-sec3 {
+    z-index: 2;
+  }
+}
+
 /* Blue Hawaiian Punch, desktop: the video section sits over the end of the
    artwork section, so GSAP can fade one into the other */
 @media (min-width: 800px) {
   #bhp-sec2 {
     margin-top: -100vh;
+  }
+}
+
+/* ---------- "See more flavors": the next flavor, above the footer ---------- */
+.next-flavor {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 7rem 3rem 3rem;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+  background: linear-gradient(to bottom, var(--from) 0%, var(--top) 42%, var(--bottom) 100%);
+}
+
+/* Softens the join with the section above, so there is never a hard edge */
+.next-flavor::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  left: 0;
+  height: 18vh;
+  background: linear-gradient(to top, var(--from), transparent);
+  pointer-events: none;
+}
+
+.next-flavor-link {
+  display: flex;
+  flex: 1;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 8vw;
+  width: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.next-flavor-bar img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 40vw;
+  max-height: 66vh;
+}
+
+.next-flavor-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  max-width: 36rem;
+}
+
+.next-flavor-label {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.next-flavor-name {
+  font-size: clamp(2.5rem, 5.5vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1.02;
+  text-transform: uppercase;
+}
+
+.next-flavor-button {
+  padding: 15px 30px;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.next-flavor-all {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.next-flavor a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 799px) {
+  .next-flavor {
+    min-height: 100svh;
+    padding: 5rem 1.5rem 1.25rem;
+  }
+
+  .next-flavor-link {
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  .next-flavor-bar img {
+    max-width: 74vw;
+    max-height: 46vh;
+    max-height: 46svh;
+  }
+
+  .next-flavor-copy {
+    align-items: center;
+    gap: 0.75rem;
+    text-align: center;
+  }
+
+  .next-flavor-label {
+    font-size: 0.9375rem;
+  }
+
+  .next-flavor-name {
+    font-size: clamp(1.75rem, 9vw, 2.75rem);
+  }
+
+  .next-flavor-button {
+    margin-top: 0.5rem;
   }
 }
