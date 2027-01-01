@@ -1622,3 +1622,102 @@ html {
     margin-top: 0.5rem;
   }
 }
+
+/* ---------- Pull to the next flavor (flavors.js) ---------- */
+/* The panel and footer. Once --runway makes the track longer, they stay lined
+   up with the bottom of the screen while the next flavor opens over them */
+.pull-track {
+  position: relative;
+  z-index: 2;
+}
+
+.pull-track::after {
+  content: "";
+  display: block;
+  height: var(--runway, 0);
+}
+
+.pull-end {
+  position: -webkit-sticky;
+  position: sticky;
+  top: calc(100vh - var(--end-height, 100vh));
+  top: calc(100dvh - var(--end-height, 100vh));
+}
+
+.pull-hint {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transform: translateX(-50%);
+}
+
+.pull-hint i {
+  position: relative;
+  display: block;
+  width: 5rem;
+  height: 2px;
+  background: #fff;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+/* The next flavor's first screen. It uses the same image classes as the real
+   page, so both pages place the product and fruit in exactly the same spot */
+.arrival {
+  --spread: 0px;
+  --mask: radial-gradient(circle at var(--x, 50%) var(--y, 50%), #000 calc(var(--spread) - var(--soft, 0px)), transparent var(--spread));
+  position: fixed;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  visibility: hidden;
+  background: linear-gradient(to bottom, var(--top) 0%, var(--bottom) 100%) 0 0 / 100% 800%;
+  pointer-events: none;
+  -webkit-mask-image: var(--mask);
+  mask-image: var(--mask);
+}
+
+@media (max-width: 799px) {
+  .arrival {
+    height: calc(100vh + 8rem);
+    background-size: 100% 400%;
+  }
+
+  .arrival .pl-sm-1 {
+    height: 100%;
+  }
+
+  .pull-track .next-flavor {
+    padding-bottom: 4.25rem;
+  }
+}
+
+/* Arriving from a pull: no loading screen or logo, the picture is already there */
+.arrived .loader-wrapper {
+  display: none;
+}
+
+.arrived .mb-01 {
+  opacity: 0;
+}
+
+/* Until the scenes are set up, show only the opening shot */
+.arrived:not(.scenes-ready) .flavor-stage > section:not(#pink-intro) {
+  clip-path: inset(50%);
+}
+
+@view-transition {
+  navigation: auto;
+}

@@ -17,6 +17,7 @@ export const DISCOVERY = {
   change: true,     // false keeps the panel on the next flavor
   hold: 3,          // how long each flavor stays
   transition: 1.5,  // how long the change takes
+  pull: true,       // keep scrolling past the end to open the flavor. false turns it off
 };
 
 export const FLAVORS = [
