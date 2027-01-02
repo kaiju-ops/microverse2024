@@ -1,23 +1,18 @@
 /* Runs in the <head> of every flavor page, before anything is drawn.
    When someone pulled past the end of another flavor page, this page's opening
-   shot is already on their screen, so skip the loading screen and the intro. */
+   shot is already on their screen, so skip the loading screen and the intro.
+   Its images come straight from the browser's cache (see _headers), so the new
+   page draws the same picture at once. Do not add a view transition on top: in
+   testing it flashed, and Safari can keep the old color behind the clock. */
 (function () {
-  var arrived = false;
   try {
     var page = window.location.pathname.split("/").pop().replace(".html", "");
     var note = (sessionStorage.getItem("microbar:arrive") || "").split("|");
     sessionStorage.removeItem("microbar:arrive");
-    arrived = note[0] === page && Date.now() - note[1] < 15000;
+    if (note[0] !== page || Date.now() - note[1] > 15000) return;
+    document.documentElement.classList.add("arrived");
+    // This page's color from the very first moment, also behind the phone's clock
+    document.documentElement.style.setProperty("--edge", note[2]);
+    document.documentElement.style.setProperty("--edge-bottom", note[2]);
   } catch (error) { /* private browsing: the normal loading screen shows */ }
-  if (arrived) document.documentElement.classList.add("arrived");
-
-  // Blend the two pages only for a pull, never for ordinary links
-  window.addEventListener("pagereveal", function (event) {
-    var blend = event.viewTransition;
-    if (!blend) return;
-    [blend.ready, blend.finished, blend.updateCallbackDone].forEach(function (step) {
-      if (step) step.catch(function () {}); // skipping is expected, not an error
-    });
-    if (!arrived) blend.skipTransition();
-  });
 })();

@@ -1657,6 +1657,17 @@ html {
   transform: translateX(-50%);
 }
 
+/* The arrow: two sides of a small square, turned */
+.pull-hint b {
+  display: none;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-bottom: -0.25rem;
+  border: solid #fff;
+  border-width: 3px 0 0 3px;
+  rotate: 45deg;
+}
+
 .pull-hint i {
   position: relative;
   display: block;
@@ -1699,8 +1710,77 @@ html {
     height: 100%;
   }
 
-  .pull-track .next-flavor {
-    padding-bottom: 4.25rem;
+  /* Flavor pages on phones end with the next flavor. The menu has every link
+     the footer has. Without the pull, the footer shows as usual */
+  .pull-end .site-footer {
+    display: none;
+  }
+
+  .pull-end .next-flavor {
+    padding-top: 4rem;
+    padding-bottom: calc(6.5rem + env(safe-area-inset-bottom));
+  }
+
+  .pull-end .next-flavor-float {
+    height: 42vh;
+    height: 42svh;
+  }
+
+  .pull-end .next-flavor-float img {
+    max-height: 42vh;
+    max-height: 42svh;
+  }
+
+  .pull-hint {
+    bottom: calc(1.5rem + env(safe-area-inset-bottom));
+    font-size: 1rem;
+  }
+
+  .pull-hint b {
+    display: block;
+  }
+}
+
+/* Phones and tablets: the next flavor waits behind this page, and the finger
+   lifts the page off it. Only whole layers move, which keeps it smooth */
+.arrival-sheet {
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.arrival-sheet .arrival {
+  position: relative;
+  visibility: inherit;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.pull-end {
+  z-index: 2;
+}
+
+/* A soft edge under the page, so it melts into the next one */
+@media (hover: none) and (pointer: coarse) {
+  .pull-end::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    height: 18vh;
+    margin-top: -1px;
+    background: linear-gradient(to bottom, var(--fade, #000), transparent);
+    pointer-events: none;
+    display: none; /* or it would make the page taller */
+  }
+
+  .pull-end.is-lifting::after {
+    display: block;
   }
 }
 
@@ -1718,6 +1798,44 @@ html {
   clip-path: inset(50%);
 }
 
-@view-transition {
-  navigation: auto;
+/* Phones: flavors.js keeps --edge on the color at the top of the screen, and
+   Safari uses it behind the clock and its toolbar */
+@media (max-width: 799px), (hover: none) and (pointer: coarse) {
+  html {
+    background-color: var(--edge-bottom, #000);
+  }
+
+  body {
+    background-color: var(--edge, #000);
+  }
+
+  .site-footer {
+    background-color: #000;
+  }
+}
+
+/* ---------- Floating fruit (flavors.js, flavor-fruit.js) ---------- */
+.fruit-layer {
+  position: fixed;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  pointer-events: none;
+}
+
+.fruit-layer img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none;
+  height: auto;
+}
+
+@media (max-width: 799px) {
+  .fruit-layer {
+    position: absolute;
+    height: 100%;
+  }
 }
