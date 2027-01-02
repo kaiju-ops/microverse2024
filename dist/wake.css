@@ -1,0 +1,23 @@
+/* Cursor wake experiment (wake.js) */
+.wake-canvas {
+  position: fixed;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  pointer-events: none;
+}
+
+/* The canvas draws these. They stay in the page for layout and GSAP */
+.wake-image {
+  clip-path: inset(50%);
+}
+
+/* Phones: part of the sticky stage, so it scrolls away together with it */
+@media (max-width: 799px) {
+  .wake-canvas {
+    position: absolute;
+    height: 100%;
+  }
+}
